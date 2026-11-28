@@ -1,0 +1,72 @@
+game,team,player,gp,pts,reb,ast,status
+ORL@WAS,ORL,Paolo Banchero,2,24.5,6.5,7.5,out
+ORL@WAS,ORL,Franz Wagner,17,24.2,7.0,8.1,active
+ORL@WAS,ORL,Desmond Bane,16,18.7,3.8,3.0,active
+ORL@WAS,ORL,Anthony Black,14,15.3,5.0,5.1,Q
+ORL@WAS,ORL,Tristan da Silva,15,14.2,3.6,1.5,active
+ORL@WAS,ORL,Wendell Carter Jr.,17,12.5,8.8,1.4,active
+ORL@WAS,ORL,Jalen Suggs,9,8.7,4.9,4.1,active
+ORL@WAS,WAS,Anthony Davis,17,25.6,10.1,2.0,out
+ORL@WAS,WAS,Kyshawn George,19,18.1,4.6,4.4,active
+ORL@WAS,WAS,Trae Young,19,17.1,2.6,8.9,active
+ORL@WAS,WAS,AJ Dybantsa,15,16.7,7.2,3.1,active
+ORL@WAS,WAS,Alex Sarr,18,11.0,6.6,1.6,active
+ORL@WAS,WAS,Bilal Coulibaly,18,7.1,4.2,0.7,active
+BKN@CHA,BKN,Julius Randle,17,21.9,6.1,4.6,active
+BKN@CHA,BKN,Michael Porter Jr.,16,19.1,7.1,1.8,active
+BKN@CHA,BKN,Nolan Traore,14,12.9,1.6,2.7,out
+BKN@CHA,BKN,Mikel Brown Jr.,13,11.9,2.0,3.6,active
+BKN@CHA,BKN,Danny Wolf,12,9.8,5.1,2.0,active
+BKN@CHA,BKN,Day'Ron Sharpe,17,8.9,7.6,4.1,active
+BKN@CHA,BKN,Moritz Wagner,17,9.5,3.1,1.5,out
+BKN@CHA,CHA,Brandon Miller,14,19.9,4.6,2.7,active
+BKN@CHA,CHA,Naz Reid,16,17.7,8.3,2.4,active
+BKN@CHA,CHA,Grayson Allen,13,14.9,3.1,3.3,Q
+BKN@CHA,CHA,Coby White,9,13.4,2.3,3.8,active
+BKN@CHA,CHA,Dennis Schroder,9,10.2,3.6,4.9,out
+BKN@CHA,CHA,Moussa Diabate,14,9.6,10.6,2.1,active
+IND@CHI,IND,Pascal Siakam,18,22.3,6.0,3.6,active
+IND@CHI,IND,Tyrese Haliburton,4,21.8,4.5,9.5,out
+IND@CHI,IND,Andrew Nembhard,15,16.0,2.4,7.3,active
+IND@CHI,IND,Kelly Oubre Jr.,17,12.1,3.4,1.1,active
+IND@CHI,IND,Obi Toppin,16,11.3,4.1,1.6,active
+IND@CHI,IND,Ivica Zubac,14,10.6,9.6,1.8,active
+IND@CHI,IND,Aaron Nesmith,16,10.4,3.3,2.1,active
+IND@CHI,CHI,Norman Powell,13,20.8,2.8,2.4,out
+IND@CHI,CHI,Caleb Wilson,10,18.9,6.2,1.9,out
+IND@CHI,CHI,Matas Buzelis,17,15.1,4.8,1.9,active
+IND@CHI,CHI,Jalen Smith,15,14.1,7.5,2.2,active
+IND@CHI,CHI,Tre Jones,17,11.1,2.2,4.0,active
+IND@CHI,CHI,Josh Giddey,17,10.4,6.1,9.4,Q
+IND@CHI,CHI,Buddy Hield,15,10.3,2.8,1.9,active
+OKC@MIL,OKC,Shai Gilgeous-Alexander,15,31.1,4.1,4.3,active
+OKC@MIL,OKC,Ajay Mitchell,13,17.7,3.8,3.6,active
+OKC@MIL,OKC,Jalen Williams,3,13.7,4.7,3.3,out
+OKC@MIL,OKC,Jared McCain,15,13.7,3.4,1.8,active
+OKC@MIL,OKC,Chet Holmgren,3,12.0,9.3,1.3,out
+OKC@MIL,OKC,Aday Mara,15,9.2,6.5,1.9,out
+OKC@MIL,OKC,Isaiah Hartenstein,15,8.4,11.0,3.9,active
+OKC@MIL,OKC,Alex Caruso,12,7.4,3.7,2.8,active
+OKC@MIL,MIL,Tyler Herro,18,22.3,4.4,4.6,out
+OKC@MIL,MIL,Jaime Jaquez Jr.,19,14.4,4.8,2.9,out
+OKC@MIL,MIL,Kyle Kuzma,18,12.6,5.1,2.3,out
+OKC@MIL,MIL,Brayden Burries,19,11.0,5.6,2.5,active
+OKC@MIL,MIL,Ryan Rollins,17,9.9,4.6,3.8,active
+OKC@MIL,MIL,Kel'el Ware,19,8.9,6.7,0.9,active
+OKC@MIL,MIL,Kasparas Jakucionis,18,8.2,2.5,3.3,out
+OKC@MIL,MIL,Myles Turner,17,7.9,6.3,2.7,active
+OKC@MIL,MIL,Nate Ament,17,7.6,3.1,0.5,active
+PHI@HOU,PHI,Tyrese Maxey,17,25.7,3.2,5.6,active
+PHI@HOU,PHI,Jaylen Brown,15,22.4,6.3,3.6,out
+PHI@HOU,PHI,Joel Embiid,14,20.4,8.9,4.1,out
+PHI@HOU,PHI,LeBron James,14,16.6,6.7,6.5,out
+PHI@HOU,PHI,VJ Edgecombe,17,13.6,6.4,4.2,active
+PHI@HOU,PHI,Anfernee Simons,18,10.7,1.8,1.2,active
+PHI@HOU,PHI,Jabari Walker,14,6.9,4.8,1.1,active
+PHI@HOU,PHI,Kentavious Caldwell-Pope,18,5.8,2.9,1.6,Q
+PHI@HOU,HOU,Alperen Sengun,17,22.0,9.3,7.2,active
+PHI@HOU,HOU,Kevin Durant,19,21.5,5.6,3.7,active
+PHI@HOU,HOU,Amen Thompson,18,16.4,7.1,3.3,active
+PHI@HOU,HOU,Jabari Smith Jr.,19,15.4,6.1,2.1,active
+PHI@HOU,HOU,Fred VanVleet,16,13.8,2.8,5.6,active
+PHI@HOU,HOU,Tari Eason,19,10.2,5.8,1.5,active
