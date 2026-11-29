@@ -1,0 +1,80 @@
+[
+ {
+  "away": "Orlando Magic",
+  "home": "Detroit Pistons",
+  "home_spread": -4.0,
+  "total": 205.5,
+  "tip": "6:00 PM ET",
+  "rest_away": 1,
+  "rest_home": 2,
+  "judgment_adj": 0,
+  "notes": "RotoWire composite DET -4 (FanDuel article DET -4.5). ORL on B2B (won at WAS 11/28); Banchero, Isaac, Porter Jr., Nelson, Penda out; Anthony Black expected starter (RotoWire) / day-to-day (ESPN). DET: Cade Cunningham, Duren, Okorie, Prince out; Duncan Robinson doubtful. DET ESPN stats snapshot 14 GP (stale by ~4 games). Home: FanDuel 'DET vs ORL' + Covers ('at home') + RotoWire order.",
+  "final_ats": "pass",
+  "final_reason": "no v3 lean (|residual| < 1.0)"
+ },
+ {
+  "away": "Atlanta Hawks",
+  "home": "New York Knicks",
+  "home_spread": -5.5,
+  "total": 218.5,
+  "tip": "6:00 PM ET",
+  "rest_away": 2,
+  "rest_home": 2,
+  "judgment_adj": 0,
+  "notes": "RotoWire composite NYK -5.5 (FanDuel -5.5, 217.5). ATL: Landale, McCollum, Newell, Gueye, Veesaar out. NYK: Drummond out; Hart out (RotoWire) / questionable (ESPN); Clarkson, McBride questionable; Anunoby listed out 11/27 by ESPN but RotoWire expected starter. Home: FanDuel 'NYK vs ATL' + RotoWire order.",
+  "final_ats": "pass",
+  "final_reason": "no v3 lean (|residual| < 1.0)"
+ },
+ {
+  "away": "New Orleans Pelicans",
+  "home": "Portland Trail Blazers",
+  "home_spread": -12.5,
+  "total": 228.0,
+  "tip": "6:00 PM ET",
+  "rest_away": 2,
+  "rest_home": 2,
+  "judgment_adj": 0,
+  "notes": "RotoWire composite POR -12.5 (FanDuel article POR -10.5: 2-pt move). NOP: Zion Williamson, Mathurin, Dejounte Murray out. POR: Lillard, Sharpe, Hansen, Krejci, R. Williams, Youngblood out; Ja Morant questionable (ESPN). Home: FanDuel 'POR vs NOP' + RotoWire order.",
+  "final_ats": "pass",
+  "final_reason": "no v3 lean (|residual| < 1.0)"
+ },
+ {
+  "away": "Denver Nuggets",
+  "home": "Toronto Raptors",
+  "home_spread": 2.5,
+  "total": 224.5,
+  "tip": "6:00 PM ET",
+  "rest_away": 2,
+  "rest_home": 2,
+  "judgment_adj": 0,
+  "notes": "RotoWire composite DEN -2.5 (FanDuel/Covers DEN -3.5). DEN: no injuries listed. TOR: Kawhi Leonard, RJ Barrett out; Quickley, Walter, Murray-Boyles questionable (Quickley/Walter expected starters). Home: FanDuel 'TOR vs DEN' + Covers ('Raptors 1-7 at home').",
+  "final_ats": "pass",
+  "final_reason": "pass on v3 TOR lean (+1.06): RJ Barrett (20.9 ppg, 14 GP) is out and his games built TOR's stats; Quickley and Walter questionable; line already moved a point toward TOR (DEN -3.5 to -2.5)."
+ },
+ {
+  "away": "Los Angeles Clippers",
+  "home": "Golden State Warriors",
+  "home_spread": -2.5,
+  "total": 215.5,
+  "tip": "8:30 PM ET",
+  "rest_away": 2,
+  "rest_home": 2,
+  "judgment_adj": 0,
+  "notes": "FanDuel GSW -2.5 (RotoWire line cut off). GSW: Curry (oblique), Porzingis, Moody, Butler out; Santos questionable. GSW rate stats left blank: ESPN snapshot only 8 of 19 GP. LAC: Beal, J. Miller, Niederhauser out; Ingram expected starter (1 GP this season). Home: FanDuel 'GSW vs LAC' + RotoWire order.",
+  "final_ats": "pass",
+  "final_reason": "no v3 lean (|residual| < 1.0)"
+ },
+ {
+  "away": "Minnesota Timberwolves",
+  "home": "Sacramento Kings",
+  "home_spread": 9.5,
+  "total": 220.0,
+  "tip": "9:00 PM ET",
+  "rest_away": 2,
+  "rest_home": 2,
+  "judgment_adj": 0,
+  "notes": "RotoWire composite MIN -9.5 (FanDuel -8.5, Covers -7.5: line moved toward MIN). MIN: Anthony Edwards, LaMelo Ball, DiVincenzo, J. Clark out; Gobert questionable. SAC: LaVine out (RotoWire) / questionable (ESPN), Raynaud, Simmons out. Home: FanDuel 'SAC vs MIN' + Covers ('visitors' = MIN backcourt absences).",
+  "final_ats": "pass",
+  "final_reason": "no v3 lean (|residual| < 1.0)"
+ }
+]
