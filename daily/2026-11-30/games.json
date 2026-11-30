@@ -1,0 +1,93 @@
+[
+ {
+  "away": "Denver Nuggets",
+  "home": "Detroit Pistons",
+  "home_spread": -2.5,
+  "total": 219.5,
+  "tip": "7:00 PM ET",
+  "rest_away": 1,
+  "rest_home": 1,
+  "judgment_adj": 0,
+  "notes": "FanDuel DET -2.5, RotoWire DET -2.5. Both on B2B (DEN lost at TOR 11/29; DET lost vs ORL 11/29). DEN: Murray, Braun, Gordon, DeRozan all questionable (RotoWire); S. Jones out. DET: Cunningham, Duren, Okorie, Prince out; D. Robinson, Huerter, Reed questionable. DEN ESPN stats 16 of 18 GP. Home: FanDuel 'Pistons vs. Nuggets' + RotoWire order/spread.",
+  "final_ats": "pass",
+  "final_reason": "no v3 lean (|residual| < 1.0)"
+ },
+ {
+  "away": "Washington Wizards",
+  "home": "Charlotte Hornets",
+  "home_spread": -3.5,
+  "total": 213.5,
+  "tip": "7:00 PM ET",
+  "rest_away": 2,
+  "rest_home": 2,
+  "judgment_adj": 0,
+  "notes": "FanDuel CHA -3.5, RotoWire CHA -3.5. WAS: Champagnie, Vukcevic, Watkins out. CHA: Knueppel, Schroder out. CHA shooting totals unverified (prior only). Home: FanDuel 'Hornets vs. Wizards' + RotoWire.",
+  "final_ats": "pass",
+  "final_reason": "pass on v3 CHA lean (+1.33): CHA shooting totals unverified, so CHA's shooting inputs are last season's prior, built with Kon Knueppel (out since 11/8, plus Schroder out); 4-14 CHA, edge too thin to trust."
+ },
+ {
+  "away": "Oklahoma City Thunder",
+  "home": "Brooklyn Nets",
+  "home_spread": 9.5,
+  "total": 225.5,
+  "tip": "7:30 PM ET",
+  "rest_away": 2,
+  "rest_home": 2,
+  "judgment_adj": 0,
+  "notes": "RotoWire OKC -9.5 (FanDuel overnight -8.5). OKC: Holmgren, J. Williams, Mara, Wallace, Topic, Sorber, Jaylin Williams out. BKN: Traore, M. Wagner out. Home: FanDuel 'Nets vs. Thunder' + RotoWire.",
+  "final_ats": "pass",
+  "final_reason": "no v3 lean (|residual| < 1.0)"
+ },
+ {
+  "away": "Los Angeles Lakers",
+  "home": "Houston Rockets",
+  "home_spread": -6.5,
+  "total": 221.5,
+  "tip": "7:30 PM ET",
+  "rest_away": 1,
+  "rest_home": 2,
+  "judgment_adj": 0,
+  "notes": "RotoWire HOU -6.5 (FanDuel overnight -7.5). LAL on B2B (won at MEM 11/29); no LAL injuries listed; FanDuel notes Doncic rest speculation only. HOU: I. Crawford out. Home: FanDuel 'Rockets vs. Lakers' + RotoWire.",
+  "final_ats": "pass",
+  "final_reason": "no v3 lean (|residual| < 1.0)"
+ },
+ {
+  "away": "Boston Celtics",
+  "home": "Dallas Mavericks",
+  "home_spread": 2.5,
+  "total": 219.5,
+  "tip": "8:00 PM ET",
+  "rest_away": 1,
+  "rest_home": 3,
+  "judgment_adj": 0,
+  "notes": "FanDuel BOS -2.5, RotoWire BOS -2/-2.5. BOS on B2B (lost at SAS 11/29). BOS: Paul George out, M. Robinson questionable. DAL: Lively, Lawal, de Larrea, Biberovic out; C. Martin doubtful; Gafford probable; Irving expected to start. BOS team rate stats left blank (ESPN mirrors stale, max 16 of 20 GP). DAL rest 3 assumed (last game Fri 11/27 per ESPN injury note). Home: FanDuel 'Mavericks vs. Celtics' + RotoWire.",
+  "final_ats": "pass",
+  "final_reason": "no v3 lean (|residual| < 1.0)"
+ },
+ {
+  "away": "San Antonio Spurs",
+  "home": "Milwaukee Bucks",
+  "home_spread": 8.5,
+  "total": 228.5,
+  "tip": "8:00 PM ET",
+  "rest_away": 1,
+  "rest_home": 2,
+  "judgment_adj": 0,
+  "notes": "RotoWire SAS -8.5; FanDuel overnight SAS -13.5 -> line moved ~5 pts on Wembanyama news. SAS on B2B (beat BOS 11/29). SAS: Wembanyama, Harper, T. Harris, Quaintance out; K. Johnson questionable. MIL: Turner, Jakucionis out; Jaquez questionable. MIL ESPN stats stale (12 of 21 GP) -> MIL rate stats blank. Home: FanDuel 'Bucks vs. Spurs' + RotoWire.",
+  "final_ats": "pass",
+  "final_reason": "no v3 lean (|residual| < 1.0)"
+ },
+ {
+  "away": "New Orleans Pelicans",
+  "home": "Sacramento Kings",
+  "home_spread": 1.5,
+  "total": 228.5,
+  "tip": "10:00 PM ET",
+  "rest_away": 1,
+  "rest_home": 1,
+  "judgment_adj": 0,
+  "notes": "RotoWire NOP -1.5 (FanDuel overnight NOP -2.5). Both on B2B (NOP lost at POR, SAC lost vs MIN 11/29). NOP: Murphy, D. Murray, H. Jones, Missi out; Mathurin probable. SAC: LaVine questionable; Simmons out for season. Home: FanDuel 'Kings vs. Pelicans' + RotoWire.",
+  "final_ats": "pass",
+  "final_reason": "no v3 lean (|residual| < 1.0)"
+ }
+]
