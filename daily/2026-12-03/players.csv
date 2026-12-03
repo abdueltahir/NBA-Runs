@@ -1,0 +1,46 @@
+game,team,player,gp,pts,reb,ast,status
+WAS@MIA,MIA,Giannis Antetokounmpo,19,28.4,12.8,5.2,active
+WAS@MIA,MIA,Bam Adebayo,20,18.8,8.4,3.5,active
+WAS@MIA,MIA,Davion Mitchell,20,16.7,2.4,8.8,active
+WAS@MIA,MIA,Klay Thompson,19,14.7,1.7,2.2,active
+WAS@MIA,MIA,Pelle Larsson,17,11.4,3.1,3.4,active
+WAS@MIA,MIA,Andrew Wiggins,20,8.8,2.9,1.6,active
+WAS@MIA,MIA,Bobby Portis,20,7.3,5.5,1.3,active
+WAS@MIA,WAS,Anthony Davis,9,25.7,9.7,2.0,active
+WAS@MIA,WAS,Trae Young,11,18.5,3.2,8.7,active
+WAS@MIA,WAS,Kyshawn George,11,17.9,4.4,4.9,active
+WAS@MIA,WAS,AJ Dybantsa,7,16.7,6.1,2.1,active
+WAS@MIA,WAS,Alex Sarr,10,9.9,7.2,1.8,active
+WAS@MIA,WAS,Tre Johnson,10,8.8,1.8,0.8,active
+WAS@MIA,WAS,Justin Champagnie,4,7.3,7.5,1.3,out
+CLE@CHI,CLE,Donovan Mitchell,11,22.8,4.8,5.5,active
+CLE@CHI,CLE,Evan Mobley,11,17.5,7.5,3.6,out
+CLE@CHI,CLE,James Harden,11,15.3,4.8,5.7,Q
+CLE@CHI,CLE,Jarrett Allen,9,13.1,7.7,1.2,active
+CLE@CHI,CLE,Meleek Thomas,8,13.0,2.6,1.3,active
+CLE@CHI,CLE,Peyton Watson,9,11.4,4.6,2.7,active
+CLE@CHI,CLE,Mario Hezonja,11,8.5,5.9,1.6,active
+CLE@CHI,CHI,Norman Powell,13,20.8,2.8,2.4,out
+CLE@CHI,CHI,Caleb Wilson,10,18.9,6.2,1.9,out
+CLE@CHI,CHI,Matas Buzelis,20,16.5,5.0,1.8,active
+CLE@CHI,CHI,Jalen Smith,17,14.5,7.4,2.4,active
+CLE@CHI,CHI,Tre Jones,20,11.7,2.3,4.6,active
+CLE@CHI,CHI,Buddy Hield,18,10.5,2.9,2.2,active
+CLE@CHI,CHI,Josh Giddey,19,10.2,6.3,9.4,active
+CLE@CHI,CHI,Nic Claxton,10,8.3,4.1,1.4,active
+UTA@POR,UTA,Keyonte George,11,20.4,4.5,6.5,active
+UTA@POR,UTA,Lauri Markkanen,8,18.0,6.8,2.0,out
+UTA@POR,UTA,Jaren Jackson Jr.,4,16.3,5.0,2.0,out
+UTA@POR,UTA,Darryn Peterson,12,16.3,4.0,3.9,active
+UTA@POR,UTA,Ace Bailey,12,13.3,6.6,1.9,active
+UTA@POR,UTA,Jaxson Hayes,11,8.5,6.1,1.6,active
+UTA@POR,UTA,Brice Sensabaugh,12,8.1,2.9,1.3,active
+UTA@POR,UTA,Isaiah Collier,12,7.2,3.5,4.1,active
+UTA@POR,POR,Deni Avdija,19,23.7,7.1,5.9,active
+UTA@POR,POR,Damian Lillard,18,20.9,3.2,4.2,out
+UTA@POR,POR,Ja Morant,6,16.5,2.8,5.8,active
+UTA@POR,POR,Jrue Holiday,21,13.9,3.8,4.6,active
+UTA@POR,POR,Toumani Camara,21,12.4,4.0,1.4,active
+UTA@POR,POR,Donovan Clingan,21,11.5,11.3,2.1,active
+UTA@POR,POR,Scoot Henderson,21,10.9,2.6,1.9,active
+UTA@POR,POR,Robert Williams III,16,6.5,6.2,1.0,Q
