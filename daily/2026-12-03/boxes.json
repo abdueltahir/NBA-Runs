@@ -1,0 +1,275 @@
+[
+ {
+  "team": "WAS",
+  "player": "KyShawn George",
+  "pts": 28,
+  "reb": 6,
+  "ast": 7
+ },
+ {
+  "team": "WAS",
+  "player": "AJ Dybantsa",
+  "pts": 25,
+  "reb": 14,
+  "ast": 3
+ },
+ {
+  "team": "WAS",
+  "player": "Anthony Davis",
+  "pts": 19,
+  "reb": 14,
+  "ast": 4
+ },
+ {
+  "team": "WAS",
+  "player": "Trae Young",
+  "pts": 12,
+  "reb": 2,
+  "ast": 10
+ },
+ {
+  "team": "WAS",
+  "player": "Alexandre Sarr",
+  "pts": 4,
+  "reb": 6,
+  "ast": 2
+ },
+ {
+  "team": "WAS",
+  "player": "Tre Johnson",
+  "pts": 22,
+  "reb": 1,
+  "ast": 1
+ },
+ {
+  "team": "WAS",
+  "player": "Will Riley",
+  "pts": 7,
+  "reb": 2,
+  "ast": 2
+ },
+ {
+  "team": "WAS",
+  "player": "Deandre Ayton",
+  "pts": 4,
+  "reb": 2,
+  "ast": 0
+ },
+ {
+  "team": "WAS",
+  "player": "Khris Middleton",
+  "pts": 0,
+  "reb": 1,
+  "ast": 1
+ },
+ {
+  "team": "WAS",
+  "player": "Bilal Coulibaly",
+  "pts": 0,
+  "reb": 1,
+  "ast": 2
+ },
+ {
+  "team": "MIA",
+  "player": "Giannis Antetokounmpo",
+  "pts": 29,
+  "reb": 13,
+  "ast": 3
+ },
+ {
+  "team": "MIA",
+  "player": "Bam Adebayo",
+  "pts": 23,
+  "reb": 13,
+  "ast": 9
+ },
+ {
+  "team": "MIA",
+  "player": "Klay Thompson",
+  "pts": 18,
+  "reb": 4,
+  "ast": 1
+ },
+ {
+  "team": "MIA",
+  "player": "Davion Mitchell",
+  "pts": 16,
+  "reb": 2,
+  "ast": 12
+ },
+ {
+  "team": "MIA",
+  "player": "Ryan Conwell",
+  "pts": 13,
+  "reb": 2,
+  "ast": 3
+ },
+ {
+  "team": "MIA",
+  "player": "Bobby Portis",
+  "pts": 8,
+  "reb": 8,
+  "ast": 1
+ },
+ {
+  "team": "MIA",
+  "player": "Andrew Wiggins",
+  "pts": 8,
+  "reb": 1,
+  "ast": 0
+ },
+ {
+  "team": "MIA",
+  "player": "Myron Gardner",
+  "pts": 10,
+  "reb": 0,
+  "ast": 0
+ },
+ {
+  "team": "MIA",
+  "player": "Pelle Larsson",
+  "pts": 0,
+  "reb": 1,
+  "ast": 2
+ },
+ {
+  "team": "MIA",
+  "player": "Nikola Jovic",
+  "pts": 0,
+  "reb": 1,
+  "ast": 3
+ },
+ {
+  "team": "UTA",
+  "player": "Darryn Peterson",
+  "pts": 22,
+  "reb": 2,
+  "ast": 3
+ },
+ {
+  "team": "UTA",
+  "player": "Keyonte George",
+  "pts": 19,
+  "reb": 3,
+  "ast": 3
+ },
+ {
+  "team": "UTA",
+  "player": "Cam Thomas",
+  "pts": 17,
+  "reb": 0,
+  "ast": 2
+ },
+ {
+  "team": "UTA",
+  "player": "Jaxson Hayes",
+  "pts": 16,
+  "reb": 10,
+  "ast": 3
+ },
+ {
+  "team": "UTA",
+  "player": "Ace Bailey",
+  "pts": 13,
+  "reb": 8,
+  "ast": 4
+ },
+ {
+  "team": "UTA",
+  "player": "Brice Sensabaugh",
+  "pts": 12,
+  "reb": 0,
+  "ast": 3
+ },
+ {
+  "team": "UTA",
+  "player": "Josh Okogie",
+  "pts": 5,
+  "reb": 3,
+  "ast": 1
+ },
+ {
+  "team": "UTA",
+  "player": "Jusuf Nurkic",
+  "pts": 5,
+  "reb": 4,
+  "ast": 2
+ },
+ {
+  "team": "UTA",
+  "player": "Kyle Filipowski",
+  "pts": 0,
+  "reb": 4,
+  "ast": 0
+ },
+ {
+  "team": "POR",
+  "player": "Deni Avdija",
+  "pts": 27,
+  "reb": 8,
+  "ast": 10
+ },
+ {
+  "team": "POR",
+  "player": "Scoot Henderson",
+  "pts": 26,
+  "reb": 3,
+  "ast": 2
+ },
+ {
+  "team": "POR",
+  "player": "Toumani Camara",
+  "pts": 18,
+  "reb": 8,
+  "ast": 1
+ },
+ {
+  "team": "POR",
+  "player": "Ja Morant",
+  "pts": 14,
+  "reb": 1,
+  "ast": 4
+ },
+ {
+  "team": "POR",
+  "player": "Donovan Clingan",
+  "pts": 13,
+  "reb": 14,
+  "ast": 1
+ },
+ {
+  "team": "POR",
+  "player": "Jrue Holiday",
+  "pts": 12,
+  "reb": 5,
+  "ast": 3
+ },
+ {
+  "team": "POR",
+  "player": "Micah Potter",
+  "pts": 3,
+  "reb": 5,
+  "ast": 3
+ },
+ {
+  "team": "POR",
+  "player": "Jayson Kent",
+  "pts": 3,
+  "reb": 2,
+  "ast": 0
+ },
+ {
+  "team": "POR",
+  "player": "Sidy Cissoko",
+  "pts": 2,
+  "reb": 4,
+  "ast": 2
+ },
+ {
+  "team": "POR",
+  "player": "Chris Youngblood",
+  "pts": 0,
+  "reb": 2,
+  "ast": 0
+ }
+]

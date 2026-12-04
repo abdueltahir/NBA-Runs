@@ -1,0 +1,28 @@
+[
+ {
+  "away": "Philadelphia 76ers",
+  "home": "Atlanta Hawks",
+  "home_spread": 1.5,
+  "total": 227.5,
+  "tip": "7:00 PM ET",
+  "rest_away": 2,
+  "rest_home": 2,
+  "judgment_adj": 0,
+  "notes": "NBA Cup quarterfinal. FanDuel PHI -1.5 / 227.5 (CBS -1.5 / 226.5). PHI: J. Brown, D. Wade, Hukporti out; LeBron + Embiid active per official 6:30 AM report and Yahoo (FanDuel 'LeBron out' blurb dated 12/3 is stale). ATL: McCollum, Gueye, Newell, Veesaar out. Home: FanDuel 'Hawks vs. 76ers' + CBS/Covers PHI@ATL. Both last played 12/02.",
+  "final_ats": "pass",
+  "final_reason": "pass: v3 lean ATL +1.5 is marginal (resid 1.06) and ATL's season stats carry 14 games of CJ McCollum, out until ~12/19, which likely eats the edge; PHI's J. Brown absence (5th straight game) is already priced, and the line hasn't moved (-1.5 both days)"
+ },
+ {
+  "away": "San Antonio Spurs",
+  "home": "Dallas Mavericks",
+  "home_spread": 8.5,
+  "total": 224.5,
+  "tip": "9:30 PM ET",
+  "rest_away": 2,
+  "rest_home": 2,
+  "judgment_adj": 0,
+  "notes": "NBA Cup quarterfinal. FanDuel + CBS SAS -8.5 / 224.5. SAS: T. Harris, Quaintance out; Castle expected back (missed 12/02). DAL: Lively, Biberovic, de Larrea out; C. Martin, Sasser doubtful; Lawal Q. DAL ESPN snapshot stale (17/21 GP) -> rate stats prior only. Home: FanDuel 'Mavericks vs. Spurs' + CBS/Covers SAS@DAL. Both last played 12/02.",
+  "final_ats": "pass",
+  "final_reason": "no v3 lean (|residual| < 1.0)"
+ }
+]

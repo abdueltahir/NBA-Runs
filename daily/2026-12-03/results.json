@@ -1,0 +1,20 @@
+[
+ {
+  "away": "Washington Wizards",
+  "home": "Miami Heat",
+  "away_pts": 121,
+  "home_pts": 125
+ },
+ {
+  "away": "Cleveland Cavaliers",
+  "home": "Chicago Bulls",
+  "away_pts": 116,
+  "home_pts": 104
+ },
+ {
+  "away": "Utah Jazz",
+  "home": "Portland Trail Blazers",
+  "away_pts": 109,
+  "home_pts": 118
+ }
+]

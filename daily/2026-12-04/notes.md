@@ -1,0 +1,11 @@
+# Run notes 2026-12-04
+- Run during the day ET, before first tip (7:00 PM ET). Slate: 2 games, both NBA Cup quarterfinals (PHI@ATL, SAS@DAL).
+- Graded 2026-12-03: scores from ESPN game pages (MIA 125-121, CLE 116-104, POR 118-109). Boxes: WAS@MIA from digestsports (Giannis 29/13 + Davion 12 ast match ESPN leaders); UTA@POR from si.com.
+- Graded the 12-02 leftovers from CBS gametracker boxes: ORL@DAL (Wagner PICK hit, Flagg lean hit), CHA@BOS (Tatum lean hit).
+- Giannis PICK miss (49.75 vs Adebayo 52.75), close; luck (Adebayo 23/13/9, Giannis 3 ast).
+- Lines: FanDuel PHI -1.5/227.5, SAS -8.5/224.5; CBS PHI -1.5/226.5, SAS -8.5/224.5. Home: FanDuel 'X vs. Y' + CBS/Covers.
+- Injuries: official NBA report 12/04 6:30 AM + ESPN injuries + Yahoo. LeBron/Embiid active (FanDuel 'LeBron out' blurb stale). Castle not listed -> active.
+- Stats: ESPN team pages (PHI 23, ATL 21, SAS 23 GP current); DAL snapshot stale 17/21 -> rate stats blank (prior only). W/L/PPG/OPP champsorchumps through 12/02 (none of the 4 played 12/03).
+- Rest: all four last played 12/02 -> rest 2.
+- Judgment: v3 lean ATL +1.5 (resid 1.06) -> pass (McCollum-inflated ATL stats; line unmoved). SAS@DAL no lean.
+- Top performer v2: PICK Wembanyama (SAS) gap 17.0 over Castle; lean Jalen Johnson (ATL) gap 13.6 over Alexander-Walker.

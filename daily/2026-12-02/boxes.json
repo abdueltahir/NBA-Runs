@@ -719,5 +719,292 @@
   "pts": 2,
   "reb": 3,
   "ast": 2
+ },
+ {
+  "team": "ORL",
+  "player": "Franz Wagner",
+  "pts": 26,
+  "reb": 12,
+  "ast": 6
+ },
+ {
+  "team": "ORL",
+  "player": "Desmond Bane",
+  "pts": 22,
+  "reb": 2,
+  "ast": 2
+ },
+ {
+  "team": "ORL",
+  "player": "Wendell Carter Jr.",
+  "pts": 7,
+  "reb": 9,
+  "ast": 2
+ },
+ {
+  "team": "ORL",
+  "player": "Goga Bitadze",
+  "pts": 5,
+  "reb": 1,
+  "ast": 0
+ },
+ {
+  "team": "ORL",
+  "player": "Jalen Suggs",
+  "pts": 4,
+  "reb": 3,
+  "ast": 4
+ },
+ {
+  "team": "ORL",
+  "player": "Tristan da Silva",
+  "pts": 23,
+  "reb": 8,
+  "ast": 1
+ },
+ {
+  "team": "ORL",
+  "player": "Anthony Black",
+  "pts": 11,
+  "reb": 8,
+  "ast": 8
+ },
+ {
+  "team": "ORL",
+  "player": "Nikola Vucevic",
+  "pts": 6,
+  "reb": 1,
+  "ast": 0
+ },
+ {
+  "team": "ORL",
+  "player": "Kevin Porter Jr.",
+  "pts": 0,
+  "reb": 5,
+  "ast": 3
+ },
+ {
+  "team": "DAL",
+  "player": "Cooper Flagg",
+  "pts": 28,
+  "reb": 8,
+  "ast": 10
+ },
+ {
+  "team": "DAL",
+  "player": "P.J. Washington",
+  "pts": 19,
+  "reb": 8,
+  "ast": 0
+ },
+ {
+  "team": "DAL",
+  "player": "Kyrie Irving",
+  "pts": 15,
+  "reb": 5,
+  "ast": 6
+ },
+ {
+  "team": "DAL",
+  "player": "Zaccharie Risacher",
+  "pts": 6,
+  "reb": 2,
+  "ast": 0
+ },
+ {
+  "team": "DAL",
+  "player": "Daniel Gafford",
+  "pts": 5,
+  "reb": 8,
+  "ast": 0
+ },
+ {
+  "team": "DAL",
+  "player": "Morez Johnson Jr.",
+  "pts": 10,
+  "reb": 3,
+  "ast": 1
+ },
+ {
+  "team": "DAL",
+  "player": "Max Christie",
+  "pts": 7,
+  "reb": 0,
+  "ast": 0
+ },
+ {
+  "team": "DAL",
+  "player": "Naji Marshall",
+  "pts": 4,
+  "reb": 5,
+  "ast": 2
+ },
+ {
+  "team": "DAL",
+  "player": "Walter Clayton Jr.",
+  "pts": 2,
+  "reb": 2,
+  "ast": 1
+ },
+ {
+  "team": "DAL",
+  "player": "Santi Aldama",
+  "pts": 0,
+  "reb": 0,
+  "ast": 0
+ },
+ {
+  "team": "CHA",
+  "player": "C. White",
+  "pts": 25,
+  "reb": 3,
+  "ast": 4
+ },
+ {
+  "team": "CHA",
+  "player": "B. Miller",
+  "pts": 12,
+  "reb": 3,
+  "ast": 3
+ },
+ {
+  "team": "CHA",
+  "player": "G. Allen",
+  "pts": 10,
+  "reb": 9,
+  "ast": 3
+ },
+ {
+  "team": "CHA",
+  "player": "M. Diabate",
+  "pts": 10,
+  "reb": 9,
+  "ast": 3
+ },
+ {
+  "team": "CHA",
+  "player": "N. Reid",
+  "pts": 9,
+  "reb": 3,
+  "ast": 1
+ },
+ {
+  "team": "CHA",
+  "player": "G. Williams",
+  "pts": 13,
+  "reb": 4,
+  "ast": 1
+ },
+ {
+  "team": "CHA",
+  "player": "S. James",
+  "pts": 6,
+  "reb": 6,
+  "ast": 1
+ },
+ {
+  "team": "CHA",
+  "player": "T. Salaun",
+  "pts": 6,
+  "reb": 1,
+  "ast": 1
+ },
+ {
+  "team": "CHA",
+  "player": "C. Anderson",
+  "pts": 4,
+  "reb": 5,
+  "ast": 3
+ },
+ {
+  "team": "CHA",
+  "player": "R. Kalkbrenner",
+  "pts": 4,
+  "reb": 4,
+  "ast": 2
+ },
+ {
+  "team": "BOS",
+  "player": "Paul George",
+  "pts": 21,
+  "reb": 1,
+  "ast": 5
+ },
+ {
+  "team": "BOS",
+  "player": "D. White",
+  "pts": 18,
+  "reb": 2,
+  "ast": 4
+ },
+ {
+  "team": "BOS",
+  "player": "Jayson Tatum",
+  "pts": 17,
+  "reb": 11,
+  "ast": 7
+ },
+ {
+  "team": "BOS",
+  "player": "N. Queta",
+  "pts": 12,
+  "reb": 5,
+  "ast": 0
+ },
+ {
+  "team": "BOS",
+  "player": "J. Walsh",
+  "pts": 2,
+  "reb": 5,
+  "ast": 0
+ },
+ {
+  "team": "BOS",
+  "player": "P. Pritchard",
+  "pts": 16,
+  "reb": 3,
+  "ast": 5
+ },
+ {
+  "team": "BOS",
+  "player": "S. Hauser",
+  "pts": 9,
+  "reb": 1,
+  "ast": 1
+ },
+ {
+  "team": "BOS",
+  "player": "M. Conley",
+  "pts": 3,
+  "reb": 1,
+  "ast": 1
+ },
+ {
+  "team": "BOS",
+  "player": "H. Gonzalez",
+  "pts": 3,
+  "reb": 1,
+  "ast": 2
+ },
+ {
+  "team": "BOS",
+  "player": "M. Robinson",
+  "pts": 2,
+  "reb": 5,
+  "ast": 1
+ },
+ {
+  "team": "BOS",
+  "player": "B. Scheierman",
+  "pts": 2,
+  "reb": 3,
+  "ast": 0
+ },
+ {
+  "team": "BOS",
+  "player": "L. Garza",
+  "pts": 0,
+  "reb": 0,
+  "ast": 0
  }
 ]
