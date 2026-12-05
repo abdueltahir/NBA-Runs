@@ -1,0 +1,8 @@
+[
+ {"away":"Boston Celtics","home":"Detroit Pistons","home_spread":5.5,"total":207.5,"tip":"7:30 PM ET","rest_away":3,"rest_home":3,"judgment_adj":0,
+  "notes":"NBA Cup quarterfinal. FanDuel BOS -5.5 / 207.5 (CBS -5.5 / 207.5). DET: Cunningham (6th straight), Duren, Prince out; Okorie, I. Jones Q. BOS: none listed (Tatum, George expected). Home: FanDuel 'Pistons vs. Celtics' + CBS (Little Caesars Arena). Both last played 12/02.",
+  "final_ats":"pass","final_reason":"no v3 lean (|residual| < 1.0)"},
+ {"away":"Memphis Grizzlies","home":"Portland Trail Blazers","home_spread":-3.5,"total":224.5,"tip":"10:00 PM ET","rest_away":3,"rest_home":2,"judgment_adj":0,
+  "notes":"NBA Cup quarterfinal. FanDuel POR -3.5 / 224.5 (CBS -3.5 / 223.5). POR: Lillard (5th straight), Sharpe, Krejci, Yang out; Holiday Q (ESPN lists out 12/5), R. Williams III Q. MEM: Boozer, Grant, GG Jackson, Pippen out. Home: FanDuel 'Trail Blazers vs. Grizzlies' + CBS (Moda Center). MEM last 12/02, POR 12/03.",
+  "final_ats":"pass","final_reason":"no v3 lean (|residual| < 1.0)"}
+]

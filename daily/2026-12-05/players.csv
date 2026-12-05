@@ -1,0 +1,29 @@
+game,team,player,gp,pts,reb,ast,status
+BOS@DET,BOS,Jayson Tatum,20,26.0,7.2,6.9,active
+BOS@DET,BOS,Paul George,18,19.3,5.0,4.0,active
+BOS@DET,BOS,Payton Pritchard,22,13.0,3.0,4.1,active
+BOS@DET,BOS,Derrick White,21,12.7,3.1,4.9,active
+BOS@DET,BOS,Neemias Queta,21,10.7,7.4,1.9,active
+BOS@DET,BOS,Sam Hauser,22,8.1,3.0,1.2,active
+BOS@DET,DET,Cade Cunningham,15,24.2,5.1,8.3,out
+BOS@DET,DET,Jalen Duren,2,13.0,7.5,2.0,out
+BOS@DET,DET,Ausar Thompson,20,10.8,8.0,5.5,active
+BOS@DET,DET,Daniss Jenkins,21,13.8,3.7,4.4,active
+BOS@DET,DET,Paul Reed,20,11.8,7.2,2.1,active
+BOS@DET,DET,Duncan Robinson,14,16.2,1.8,2.0,active
+BOS@DET,DET,Isaiah Joe,11,14.5,2.3,2.4,active
+BOS@DET,DET,John Collins,21,11.8,5.4,0.7,active
+MEM@POR,MEM,Ty Jerome,18,22.3,3.4,4.9,active
+MEM@POR,MEM,Cameron Boozer,16,16.6,9.2,5.3,out
+MEM@POR,MEM,Cedric Coward,22,15.9,8.0,3.3,active
+MEM@POR,MEM,Cam Spencer,23,12.3,3.1,5.6,active
+MEM@POR,MEM,Jaylen Wells,23,11.1,3.3,1.2,active
+MEM@POR,MEM,Zach Edey,17,8.6,6.9,0.8,active
+MEM@POR,MEM,Isaiah Stewart,17,10.4,3.8,0.7,active
+MEM@POR,POR,Deni Avdija,20,23.9,7.1,6.1,active
+MEM@POR,POR,Damian Lillard,18,20.9,3.2,4.2,out
+MEM@POR,POR,Ja Morant,7,16.1,2.6,5.6,active
+MEM@POR,POR,Jrue Holiday,22,13.8,3.8,4.5,Q
+MEM@POR,POR,Donovan Clingan,22,11.5,11.5,2.1,active
+MEM@POR,POR,Toumani Camara,22,12.6,4.2,1.4,active
+MEM@POR,POR,Robert Williams III,16,6.5,6.2,1.0,Q

@@ -1,0 +1,156 @@
+[
+ {
+  "team": "ATL",
+  "player": "Jalen Johnson",
+  "pts": 23,
+  "reb": 9,
+  "ast": 6
+ },
+ {
+  "team": "ATL",
+  "player": "Nickeil Alexander-Walker",
+  "pts": 21,
+  "reb": 3,
+  "ast": 2
+ },
+ {
+  "team": "ATL",
+  "player": "Aaron Wiggins",
+  "pts": 18,
+  "reb": 7,
+  "ast": 3
+ },
+ {
+  "team": "ATL",
+  "player": "Dyson Daniels",
+  "pts": 17,
+  "reb": 10,
+  "ast": 3
+ },
+ {
+  "team": "ATL",
+  "player": "Onyeka Okongwu",
+  "pts": 10,
+  "reb": 4,
+  "ast": 2
+ },
+ {
+  "team": "ATL",
+  "player": "Kingston Flemings",
+  "pts": 4,
+  "reb": 6,
+  "ast": 9
+ },
+ {
+  "team": "PHI",
+  "player": "LeBron James",
+  "pts": 28,
+  "reb": 4,
+  "ast": 4
+ },
+ {
+  "team": "PHI",
+  "player": "Joel Embiid",
+  "pts": 24,
+  "reb": 7,
+  "ast": 9
+ },
+ {
+  "team": "PHI",
+  "player": "Tyrese Maxey",
+  "pts": 15,
+  "reb": 4,
+  "ast": 4
+ },
+ {
+  "team": "PHI",
+  "player": "VJ Edgecombe",
+  "pts": 15,
+  "reb": 6,
+  "ast": 6
+ },
+ {
+  "team": "PHI",
+  "player": "Dominick Barlow",
+  "pts": 8,
+  "reb": 5,
+  "ast": 0
+ },
+ {
+  "team": "SAS",
+  "player": "Victor Wembanyama",
+  "pts": 40,
+  "reb": 6,
+  "ast": 2
+ },
+ {
+  "team": "SAS",
+  "player": "Dylan Harper",
+  "pts": 31,
+  "reb": 3,
+  "ast": 4
+ },
+ {
+  "team": "SAS",
+  "player": "De'Aaron Fox",
+  "pts": 19,
+  "reb": 10,
+  "ast": 13
+ },
+ {
+  "team": "SAS",
+  "player": "Stephon Castle",
+  "pts": 14,
+  "reb": 9,
+  "ast": 4
+ },
+ {
+  "team": "SAS",
+  "player": "Devin Vassell",
+  "pts": 7,
+  "reb": 2,
+  "ast": 2
+ },
+ {
+  "team": "SAS",
+  "player": "Keldon Johnson",
+  "pts": 8,
+  "reb": 5,
+  "ast": 1
+ },
+ {
+  "team": "SAS",
+  "player": "Julian Champagnie",
+  "pts": 6,
+  "reb": 2,
+  "ast": 2
+ },
+ {
+  "team": "SAS",
+  "player": "Luke Kornet",
+  "pts": 4,
+  "reb": 2,
+  "ast": 0
+ },
+ {
+  "team": "SAS",
+  "player": "Carter Bryant",
+  "pts": 0,
+  "reb": 0,
+  "ast": 0
+ },
+ {
+  "team": "DAL",
+  "player": "Cooper Flagg",
+  "pts": 38,
+  "reb": 7,
+  "ast": 8
+ },
+ {
+  "team": "DAL",
+  "player": "Daniel Gafford",
+  "pts": 32,
+  "reb": 11,
+  "ast": 5
+ }
+]
