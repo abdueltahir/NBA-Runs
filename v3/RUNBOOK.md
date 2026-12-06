@@ -18,8 +18,8 @@ datasets/ledger + datasets/backtest = file datasets the page reads (re-upload as
 (Fallback if the repo is unreachable: ArtifactData get code/v3_bundle and split on '=== FILE: <path> ===' lines.)
 
 ## Commit (end of every run)
-git add daily/ && git commit  # includes daily/<date>/report.txt -> ntfy push
-# (full:) git add daily/ && git commit -m "Daily run <date>" && git -c push.negotiate=true push origin main
+git add daily/ && git commit -m "Daily run <date>" && git -c push.negotiate=true push origin main
+(daily/<date>/report.txt must be in this commit: pushing it sends the ntfy phone notification.)
 
 ## Grade
 For each date with pending rows: get final scores (WebSearch "NBA scores <date>", ESPN/CBS recaps).
