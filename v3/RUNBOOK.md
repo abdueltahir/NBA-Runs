@@ -18,7 +18,8 @@ datasets/ledger + datasets/backtest = file datasets the page reads (re-upload as
 (Fallback if the repo is unreachable: ArtifactData get code/v3_bundle and split on '=== FILE: <path> ===' lines.)
 
 ## Commit (end of every run)
-git add daily/ && git commit -m "Daily run <date>" && git -c push.negotiate=true push origin main
+git add daily/ && git commit  # includes daily/<date>/report.txt -> ntfy push
+# (full:) git add daily/ && git commit -m "Daily run <date>" && git -c push.negotiate=true push origin main
 
 ## Grade
 For each date with pending rows: get final scores (WebSearch "NBA scores <date>", ESPN/CBS recaps).
@@ -63,5 +64,10 @@ Grade notes for misses: say whether process or luck (e.g., "line moved 3 pts aft
 3. Artifact publish asset:true url=<dashboard> file_path=daily/ledger.json -> new /_blob url;
    ArtifactData update datasets/ledger {source:{kind:file,url,name:"ledger.json"}, updated:{at,by:"Claude"}}.
 4. Check: ArtifactData get data/users/me doc check (re-read while "checking", max 5).
-5. Send the user a short summary: yesterday's record (model vs market vs judgment, top performer v2 PICK record
+5. Phone push (ntfy): write the report text to daily/<date>/report.txt BEFORE the commit. Line 1 = the title
+   (the phone banner, e.g. "NBA 12/6: PICKs Doncic (LAL), SGA (OKC). Spreads: all pass."), then the body (same content
+   as the user report, plain text, under ~1,500 characters). Committing it triggers .github/workflows/ntfy.yml, which runs
+   v3/notify.py to post it to the NTFY_TOPIC repo secret (the cloud workspace itself can't reach ntfy.sh).
+   Resend a day: GitHub Actions -> "ntfy daily report" -> Run workflow (date).
+6. Send the user a short summary: yesterday's record (model vs market vs judgment, top performer v2 PICK record
    vs the 80% target), today's leans/plays and top-performer PICKs.

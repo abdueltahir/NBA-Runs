@@ -1,0 +1,46 @@
+# Push each day's report to the ntfy app.
+# Runs when a daily run commits daily/<date>/report.txt (first line = title, rest = body).
+# One-time setup: repo Settings -> Secrets and variables -> Actions -> New repository secret
+#   NTFY_TOPIC  = your topic name (required; keep it hard to guess, the repo is public)
+#   NTFY_SERVER = https://ntfy.sh by default (optional, for a self-hosted server)
+#   NTFY_TOKEN  = access token (optional, only for protected topics)
+name: ntfy daily report
+on:
+  push:
+    branches: [main]
+    paths: ['daily/*/report.txt']
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Report date to resend (YYYY-MM-DD); blank = latest'
+        required: false
+permissions:
+  contents: read
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Send to ntfy
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NTFY_SERVER: ${{ secrets.NTFY_SERVER }}
+          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
+          EVENT: ${{ github.event_name }}
+          DATE_IN: ${{ github.event.inputs.date }}
+        run: |
+          if [ -z "$NTFY_TOPIC" ]; then echo "::error::Add the NTFY_TOPIC repository secret"; exit 1; fi
+          if [ "$EVENT" = "push" ]; then
+            files=$(git diff --name-only HEAD~1 HEAD -- 'daily/*/report.txt' || true)
+          elif [ -n "$DATE_IN" ]; then
+            files="daily/$DATE_IN/report.txt"
+          else
+            files=$(ls daily/*/report.txt | sort | tail -1)
+          fi
+          for f in $files; do
+            [ -f "$f" ] || continue
+            echo "sending $f"
+            python3 v3/notify.py "$f"
+          done

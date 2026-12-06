@@ -8,4 +8,6 @@ Daily NBA prediction model and scorecard.
 
 Data comes from [kyleskom/NBA-Machine-Learning-Sports-Betting](https://github.com/kyleskom/NBA-Machine-Learning-Sports-Betting), cloned beside this repo and symlinked as `Data/` (not committed).
 
+Phone updates: each daily run commits `daily/<date>/report.txt`; `.github/workflows/ntfy.yml` posts it to the ntfy app (topic in the `NTFY_TOPIC` repo secret).
+
 Dashboard: https://claude.ai/artifact/MDwaJ4GBcUoJgQWNLZvRRu
