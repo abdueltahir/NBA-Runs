@@ -1,0 +1,93 @@
+[
+ {
+  "away": "Phoenix Suns",
+  "home": "Houston Rockets",
+  "home_spread": -9.5,
+  "total": 220.5,
+  "tip": "3:30 PM ET",
+  "rest_away": 4,
+  "rest_home": 4,
+  "judgment_adj": 0,
+  "notes": "FanDuel HOU -9.5/220.5; Covers + Dimers HOU -9.5 (RotoWire -21 looks like a feed error, ignored). PHX: D. Murray Q (ankle), M. Williams out. HOU: Eason, I. Crawford Q (Covers); RotoWire lists none. Home: FanDuel 'Rockets vs. Suns' + RotoWire PHX@HOU.",
+  "final_ats": "pass",
+  "final_reason": "no v3 lean (|residual| < 1.0)"
+ },
+ {
+  "away": "Milwaukee Bucks",
+  "home": "Utah Jazz",
+  "home_spread": -3.5,
+  "total": 230.5,
+  "tip": "5:00 PM ET",
+  "rest_away": 4,
+  "rest_home": 3,
+  "judgment_adj": 0,
+  "notes": "FanDuel UTA -3.5/230.5; Covers -3.5, RotoWire -3. MIL: Turner out, Jakucionis probable. UTA: Markkanen, JJJ, J. Green out; Mykhailiuk out per RotoWire. Home: FanDuel 'Jazz vs. Bucks' + RotoWire.",
+  "final_ats": "pass",
+  "final_reason": "no v3 lean (|residual| < 1.0)"
+ },
+ {
+  "away": "Washington Wizards",
+  "home": "New York Knicks",
+  "home_spread": -10.5,
+  "total": 216.5,
+  "tip": "6:00 PM ET",
+  "rest_away": 3,
+  "rest_home": 4,
+  "judgment_adj": 0,
+  "notes": "FanDuel NYK -10.5/216.5; Dimers -10.5, RotoWire -9.5, Covers -12.5. NYK: Clarkson out, Anunoby Q/out (RotoWire out). WAS: Ayton Q/out (illness), Vukcevic, Champagnie, Watkins out. Home: FanDuel 'Knicks vs. Wizards' + RotoWire. WAS rate stats from ESPN snapshot at 19 GP (stale by 3).",
+  "final_ats": "pass",
+  "final_reason": "no v3 lean (|residual| < 1.0)"
+ },
+ {
+  "away": "Orlando Magic",
+  "home": "Cleveland Cavaliers",
+  "home_spread": -1.5,
+  "total": 221.5,
+  "tip": "6:00 PM ET",
+  "rest_away": 4,
+  "rest_home": 3,
+  "judgment_adj": 0,
+  "notes": "FanDuel CLE -1.5/221.5; RotoWire -1, Covers inconsistent (3.5). CLE: Mobley, Tomlin out; J. Allen, M. Thomas Q. ORL: Banchero, Isaac, Penda, Nelson out. Home: FanDuel 'Cavaliers vs. Magic' + RotoWire.",
+  "final_ats": "pass",
+  "final_reason": "no v3 lean (|residual| < 1.0)"
+ },
+ {
+  "away": "Los Angeles Lakers",
+  "home": "Oklahoma City Thunder",
+  "home_spread": 2.5,
+  "total": 224.5,
+  "tip": "7:00 PM ET",
+  "rest_away": 4,
+  "rest_home": 4,
+  "judgment_adj": 0,
+  "notes": "Current LAL -2.5/224.5 (Yahoo, Covers, Dimers); FanDuel page/RotoWire still OKC -1.5 (opener) -> line moved ~4 pts toward LAL. OKC: Ajay Mitchell out (undisclosed), plus Holmgren, Jal. Williams, Wallace, Sorber, Jay. Williams out. LAL: Thybulle out (rib). Home: FanDuel 'Thunder vs. Lakers' + RotoWire.",
+  "final_ats": "pass",
+  "final_reason": "pass: v3 lean OKC +2.5 (resid 1.38) but line moved ~4 pts (OKC -1.5 -> LAL -2.5) on Ajay Mitchell (OKC #2 scorer, 17.3 ppg) being ruled out; OKC stats were built with him"
+ },
+ {
+  "away": "Los Angeles Clippers",
+  "home": "Minnesota Timberwolves",
+  "home_spread": -7.5,
+  "total": 217.5,
+  "tip": "7:00 PM ET",
+  "rest_away": 4,
+  "rest_home": 4,
+  "judgment_adj": 0,
+  "notes": "MIN -7.5 (Covers, RotoWire, Dimers; FanDuel -8.5), total RotoWire 217.5. MIN: Edwards, Ball, Clark, DiVincenzo out; McDaniels Q. LAC: Beal, J. Miller, Niederhauser out. Home: FanDuel 'Timberwolves vs. Clippers' + RotoWire. LAC rate stats ESPN at 20 GP.",
+  "final_ats": "pass",
+  "final_reason": "pass: v3 lean LAC +7.5 (resid 1.14, lean only) but line already moved 8.5 -> 7.5 with Ball out / McDaniels Q news; LAC rate stats 1 game stale"
+ },
+ {
+  "away": "Sacramento Kings",
+  "home": "Denver Nuggets",
+  "home_spread": -13.5,
+  "total": 229.5,
+  "tip": "9:00 PM ET",
+  "rest_away": 4,
+  "rest_home": 4,
+  "judgment_adj": 0,
+  "notes": "FanDuel DEN -13.5/229.5; Dimers -13.5, Covers/RotoWire -14.5. SAC: LaVine, Simmons out. DEN: S. Jones out. Home: FanDuel 'Nuggets vs. Kings' + RotoWire.",
+  "final_ats": "pass",
+  "final_reason": "pass: v3 lean SAC +13.5 (resid 1.09) but SAC stats built with Zach LaVine (20.3 ppg, 16 GP), now out; market split 13.5/14.5"
+ }
+]

@@ -1,0 +1,93 @@
+game,team,player,gp,pts,reb,ast,status
+PHX@HOU,HOU,Alperen Sengun,20,22.1,8.9,7.2,active
+PHX@HOU,HOU,Kevin Durant,22,21.0,5.4,3.8,active
+PHX@HOU,HOU,Amen Thompson,21,17.0,6.7,3.2,active
+PHX@HOU,HOU,Jabari Smith Jr.,22,15.5,6.2,1.9,active
+PHX@HOU,HOU,Fred VanVleet,18,13.5,2.7,5.7,active
+PHX@HOU,HOU,Tari Eason,22,10.1,5.9,1.7,Q
+PHX@HOU,PHX,Devin Booker,21,24.5,2.9,5.2,active
+PHX@HOU,PHX,Dillon Brooks,21,15.5,3.7,2.5,active
+PHX@HOU,PHX,Miles Bridges,21,14.1,7.0,3.1,active
+PHX@HOU,PHX,Jalen Green,20,13.1,3.6,3.0,active
+PHX@HOU,PHX,Collin Gillespie,21,10.2,3.3,3.6,active
+PHX@HOU,PHX,Khaman Maluach,21,7.8,6.0,0.8,active
+MIL@UTA,UTA,Keyonte George,22,21.0,3.9,6.3,active
+MIL@UTA,UTA,Lauri Markkanen,8,18.0,6.8,2.0,out
+MIL@UTA,UTA,Darryn Peterson,23,16.7,4.3,3.8,active
+MIL@UTA,UTA,Jaren Jackson Jr.,4,16.3,5.0,2.0,out
+MIL@UTA,UTA,Ace Bailey,23,13.8,6.1,2.0,active
+MIL@UTA,UTA,Brice Sensabaugh,23,11.0,3.4,2.0,active
+MIL@UTA,UTA,Jaxson Hayes,19,9.1,6.7,1.6,active
+MIL@UTA,MIL,Tyler Herro,21,21.9,4.3,4.7,active
+MIL@UTA,MIL,Jaime Jaquez Jr.,21,14.0,5.0,2.9,active
+MIL@UTA,MIL,Kyle Kuzma,21,13.3,5.3,2.4,active
+MIL@UTA,MIL,Brayden Burries,23,11.7,5.8,2.5,active
+MIL@UTA,MIL,Ryan Rollins,21,11.5,4.4,4.3,active
+MIL@UTA,MIL,Kel'el Ware,23,10.7,7.5,1.2,active
+MIL@UTA,MIL,Myles Turner,19,7.9,6.4,2.5,out
+WAS@NYK,NYK,Jalen Brunson,22,25.3,3.1,6.0,active
+WAS@NYK,NYK,Karl-Anthony Towns,20,21.5,13.3,4.3,active
+WAS@NYK,NYK,OG Anunoby,18,16.2,5.5,2.2,out
+WAS@NYK,NYK,Landry Shamet,22,11.1,2.0,2.0,active
+WAS@NYK,NYK,Mikal Bridges,22,9.6,3.7,2.5,active
+WAS@NYK,NYK,Josh Hart,17,7.6,6.8,4.6,active
+WAS@NYK,WAS,Anthony Davis,17,25.6,10.1,2.0,active
+WAS@NYK,WAS,Kyshawn George,19,18.1,4.6,4.4,active
+WAS@NYK,WAS,Trae Young,19,17.1,2.6,8.9,active
+WAS@NYK,WAS,AJ Dybantsa,15,16.7,7.2,3.1,active
+WAS@NYK,WAS,Alex Sarr,18,11.0,6.6,1.6,active
+WAS@NYK,WAS,Tre Johnson,17,8.1,1.9,0.8,active
+ORL@CLE,CLE,Donovan Mitchell,21,25.0,4.4,5.1,active
+ORL@CLE,CLE,James Harden,20,19.1,4.7,6.4,active
+ORL@CLE,CLE,Evan Mobley,12,16.9,7.3,3.6,out
+ORL@CLE,CLE,Jarrett Allen,19,13.4,8.7,1.7,Q
+ORL@CLE,CLE,Meleek Thomas,19,12.3,2.6,1.8,Q
+ORL@CLE,CLE,Peyton Watson,18,11.4,4.5,2.4,active
+ORL@CLE,CLE,Sam Merrill,16,8.5,2.9,1.9,active
+ORL@CLE,ORL,Franz Wagner,20,24.6,7.1,7.9,active
+ORL@CLE,ORL,Paolo Banchero,2,24.5,6.5,7.5,out
+ORL@CLE,ORL,Desmond Bane,19,18.7,3.7,3.0,active
+ORL@CLE,ORL,Tristan da Silva,18,14.8,3.9,1.6,active
+ORL@CLE,ORL,Anthony Black,16,14.5,5.0,5.3,active
+ORL@CLE,ORL,Wendell Carter Jr.,20,12.4,8.8,1.6,active
+ORL@CLE,ORL,Jalen Suggs,12,8.7,5.3,4.8,active
+LAL@OKC,OKC,Shai Gilgeous-Alexander,21,32.0,4.1,5.0,active
+LAL@OKC,OKC,Ajay Mitchell,20,17.3,3.7,3.9,out
+LAL@OKC,OKC,Jared McCain,22,13.9,3.2,1.5,active
+LAL@OKC,OKC,Jalen Williams,3,13.7,4.7,3.3,out
+LAL@OKC,OKC,Chet Holmgren,3,12.0,9.3,1.3,out
+LAL@OKC,OKC,Aday Mara,17,10.1,7.1,1.9,active
+LAL@OKC,OKC,Alex Caruso,16,9.3,3.5,2.8,active
+LAL@OKC,OKC,Kenrich Williams,22,8.5,4.0,1.5,active
+LAL@OKC,LAL,Luka Doncic,20,36.3,6.6,7.9,active
+LAL@OKC,LAL,Austin Reaves,16,23.8,3.8,4.4,active
+LAL@OKC,LAL,Walker Kessler,21,13.3,11.1,1.7,active
+LAL@OKC,LAL,Quentin Grimes,20,11.8,3.0,3.0,active
+LAL@OKC,LAL,Collin Sexton,21,10.1,1.9,2.3,active
+LAL@OKC,LAL,Matisse Thybulle,22,7.3,2.4,0.9,out
+LAC@MIN,MIN,Anthony Edwards,4,33.3,4.8,3.5,out
+LAC@MIN,MIN,Ayo Dosunmu,23,18.3,4.2,3.6,active
+LAC@MIN,MIN,Jaden McDaniels,23,17.9,6.6,3.7,Q
+LAC@MIN,MIN,LaMelo Ball,19,17.3,4.4,5.7,out
+LAC@MIN,MIN,Jonathan Kuminga,22,13.8,5.6,2.8,active
+LAC@MIN,MIN,Terrence Shannon Jr.,20,13.5,3.3,3.0,active
+LAC@MIN,MIN,Bones Hyland,23,11.4,1.7,3.3,active
+LAC@MIN,MIN,Rudy Gobert,21,8.5,10.2,1.9,active
+LAC@MIN,LAC,Darius Garland,20,20.5,2.1,6.7,active
+LAC@MIN,LAC,Brandon Ingram,5,15.0,6.0,4.8,active
+LAC@MIN,LAC,Rui Hachimura,18,14.7,6.2,1.9,active
+LAC@MIN,LAC,Brook Lopez,20,14.1,5.1,1.8,active
+LAC@MIN,LAC,Keaton Wagler,20,10.5,3.3,2.6,active
+LAC@MIN,LAC,Derrick Jones Jr.,19,10.2,4.3,1.2,active
+SAC@DEN,DEN,Jamal Murray,19,26.6,4.6,5.2,active
+SAC@DEN,DEN,Nikola Jokic,20,24.1,11.2,8.9,active
+SAC@DEN,DEN,Christian Braun,19,13.6,4.7,2.6,active
+SAC@DEN,DEN,Cameron Johnson,17,12.9,3.4,2.4,active
+SAC@DEN,DEN,Aaron Gordon,19,10.8,4.8,2.2,active
+SAC@DEN,DEN,DeMar DeRozan,18,9.4,1.9,2.1,active
+SAC@DEN,SAC,Darius Acuff Jr.,21,25.0,3.5,7.0,active
+SAC@DEN,SAC,Zach LaVine,16,20.3,3.8,2.6,out
+SAC@DEN,SAC,Domantas Sabonis,20,15.0,13.2,5.3,active
+SAC@DEN,SAC,De'Andre Hunter,19,13.9,4.4,2.1,active
+SAC@DEN,SAC,Keegan Murray,14,10.8,4.5,1.6,active
+SAC@DEN,SAC,Precious Achiuwa,18,9.6,5.4,1.1,active
