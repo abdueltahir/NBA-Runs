@@ -1,0 +1,54 @@
+[
+ {
+  "away": "Miami Heat",
+  "home": "Indiana Pacers",
+  "home_spread": -2.5,
+  "total": 235.5,
+  "tip": "7:00 PM ET",
+  "rest_away": 2,
+  "rest_home": 2,
+  "judgment_adj": 0,
+  "notes": "RotoWire IND -2.5/235.5 (current); FanDuel IND -1.5/236.5 (opener), BettingPros total 237.5. MIA: Giannis Q (ESPN + RotoWire), Larsson probable. IND: Furphy, Q. Jackson, Sheppard out. Home: FanDuel 'Pacers vs. Heat' + RotoWire MIA@IND. No B2B (neither played 12/5 or 12/6).",
+  "final_ats": "pass",
+  "final_reason": "v3 lean IND -2.5 (resid 1.30, lean only). Pass: line already moved 1.5 -> 2.5 toward IND on Giannis-questionable news and his status is unresolved; MIA's numbers are built with him."
+ },
+ {
+  "away": "Charlotte Hornets",
+  "home": "Toronto Raptors",
+  "home_spread": -6.5,
+  "total": 208.5,
+  "tip": "7:30 PM ET",
+  "rest_away": 2,
+  "rest_home": 2,
+  "judgment_adj": 0,
+  "notes": "RotoWire TOR -6.5/208-208.5; FanDuel + BettingPros TOR -5.5. CHA: Coby White Q, Knueppel out. TOR: Barrett Q (ESPN lists out/questionable), Kawhi out, Jackson-Davis out. Home: FanDuel 'Raptors vs. Hornets' + RotoWire. No B2B.",
+  "final_ats": "pass",
+  "final_reason": "v3 lean CHA +6.5 (resid 1.35, lean only). Pass: line moved 5.5 -> 6.5 against CHA, and two stats-building players are questionable (Coby White CHA, RJ Barrett TOR) with no resolution yet."
+ },
+ {
+  "away": "Brooklyn Nets",
+  "home": "Chicago Bulls",
+  "home_spread": -2.5,
+  "total": 229.5,
+  "tip": "8:00 PM ET",
+  "rest_away": 2,
+  "rest_home": 2,
+  "judgment_adj": 0,
+  "notes": "RotoWire CHI -2.5/229.5; FanDuel CHI -3.5/233.5 (opener). BKN: Traore, M. Wagner out. CHI: Powell, C. Wilson out. Home: FanDuel 'Bulls vs. Nets' + RotoWire BKN@CHI. No B2B.",
+  "final_ats": "pass",
+  "final_reason": "no v3 lean (|residual| < 1.0)"
+ },
+ {
+  "away": "Golden State Warriors",
+  "home": "New Orleans Pelicans",
+  "home_spread": 3.5,
+  "total": 234.5,
+  "tip": "8:00 PM ET",
+  "rest_away": 2,
+  "rest_home": 2,
+  "judgment_adj": 0,
+  "notes": "FanDuel + RotoWire GSW -3.5; Dimers GSW -2.5/234.5; FanDuel total 227.5 looks like an opener (RotoWire 234.5-235.5). GSW: Curry Q (abdomen), Payton II, Moody, Butler, Porzingis out. NOP: Mathurin, Matkovic out. Home: NOP (Smoothie King Center per Dimers + iHeart; FanDuel 'Pelicans vs. Warriors'). No B2B.",
+  "final_ats": "pass",
+  "final_reason": "no v3 lean (|residual| < 1.0)"
+ }
+]

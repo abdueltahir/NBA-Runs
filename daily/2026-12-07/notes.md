@@ -1,0 +1,13 @@
+# Run notes 2026-12-07
+- Slate: 4 games (first tip MIA@IND 7:00 PM ET).
+- Graded 2026-12-06 (7 games): GMA/AP roundup for all scores; ESPN game pages confirm HOU 121-110, ORL 118-105, LAL 117-113, DEN 115-102. WAS 115-112 NYK, UTA 136-109 MIL, MIN 105-104 LAC single-sourced (GMA). Boxes: Bleacher Report (LAL/OKC), NerdSports (ORL), DigestSports (HOU full box), ABC/AP (DEN).
+- Market 5-2, v3 winner 5-2 (missed NYK, CLE). v3 ATS leans 2-1 (LAC +7.5 and SAC +13.5 hit, OKC +2.5 missed); judgment passed all three. Top perf v2 PICKs 3-0 (Doncic, SGA, F. Wagner), leans 2-0 (Sengun, Jokic).
+- Process flag: Ajay Mitchell, logged OUT on 12/6, played (17 pts). Injury read was wrong; no cost since we passed.
+- Lines: RotoWire current IND -2.5/235.5, TOR -6.5/208.5, CHI -2.5/229.5, GSW -3.5/234.5 (Dimers GSW -2.5). FanDuel page = openers (IND -1.5, TOR -5.5, CHI -3.5).
+- Home: FanDuel 'X vs. Y' + RotoWire; NOP home also per Dimers + iHeart (Smoothie King Center).
+- Injuries: ESPN injuries (12/7 comments) + RotoWire lineups + iHeart GSW/NOP. Q: Giannis (MIA), Coby White (CHA), RJ Barrett (TOR), Curry (GSW). Out: Kawhi, Jackson-Davis (TOR); Knueppel (CHA); Furphy, Q. Jackson, Sheppard (IND); Traore, M. Wagner (BKN); Powell, C. Wilson (CHI); Payton II, Moody, Butler, Porzingis (GSW); Mathurin, Matkovic (NOP).
+- Team stats: Basketball-Reference 2027 season page (revised 12/7), GP == W+L for all 8.
+- Player stats: ESPN team pages; current for MIA, IND, CHA, TOR, CHI, NOP. BKN snapshot 11/30 (19 of 21 GP), GSW 12/1 (20 of 21 GP).
+- Rest: no team played 12/5 or 12/6, so no B2B.
+- v3 leans: IND -2.5 (1.30), CHA +6.5 (1.35). Judgment: both pass (IND line moved on Giannis Q news, unresolved; CHA line moved a point against, White/Barrett Q).
+- Top performer v2: no PICKs or leans. Giannis gap 16.8 over Adebayo but he is Q -> skip by rule. Curry Q (gap 4.3 anyway). Barnes gap 8.2 over Barrett; 10.5 (lean) if Barrett sits.

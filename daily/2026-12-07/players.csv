@@ -1,0 +1,55 @@
+game,team,player,gp,pts,reb,ast,status
+MIA@IND,MIA,Giannis Antetokounmpo,20,28.5,12.9,5.1,Q
+MIA@IND,MIA,Bam Adebayo,21,19.0,8.6,3.8,active
+MIA@IND,MIA,Davion Mitchell,21,16.7,2.4,8.9,active
+MIA@IND,MIA,Klay Thompson,20,14.9,1.9,2.2,active
+MIA@IND,MIA,Pelle Larsson,18,10.8,3.0,3.3,active
+MIA@IND,MIA,Bobby Portis,21,7.3,5.6,1.3,active
+MIA@IND,IND,Pascal Siakam,21,22.7,5.9,3.6,active
+MIA@IND,IND,Tyrese Haliburton,5,19.8,4.0,8.8,active
+MIA@IND,IND,Andrew Nembhard,18,14.7,2.3,7.5,active
+MIA@IND,IND,Kelly Oubre Jr.,20,12.8,3.5,1.1,active
+MIA@IND,IND,Ivica Zubac,17,10.5,9.7,1.9,active
+MIA@IND,IND,Obi Toppin,19,11.1,3.8,1.5,active
+MIA@IND,IND,Quenton Jackson,21,9.1,3.2,2.6,out
+CHA@TOR,CHA,Brandon Miller,18,19.6,4.2,2.8,active
+CHA@TOR,CHA,Naz Reid,20,17.7,7.9,2.4,active
+CHA@TOR,CHA,Coby White,13,17.4,2.6,3.8,Q
+CHA@TOR,CHA,Grayson Allen,16,14.4,3.3,3.2,active
+CHA@TOR,CHA,Moussa Diabate,17,9.8,10.5,2.4,active
+CHA@TOR,CHA,Dennis Schroder,9,10.2,3.6,4.9,active
+CHA@TOR,TOR,Scottie Barnes,15,27.5,6.6,5.2,active
+CHA@TOR,TOR,RJ Barrett,14,20.9,6.4,4.3,Q
+CHA@TOR,TOR,Kawhi Leonard,2,19.5,7.5,1.5,out
+CHA@TOR,TOR,Immanuel Quickley,18,17.7,3.7,7.1,active
+CHA@TOR,TOR,Jakob Poeltl,19,9.5,7.3,2.1,active
+CHA@TOR,TOR,Collin Murray-Boyles,18,9.9,5.1,1.6,active
+CHA@TOR,TOR,Jamal Shead,21,8.3,1.8,6.3,active
+BKN@CHI,BKN,Julius Randle,19,22.2,6.0,4.5,active
+BKN@CHI,BKN,Michael Porter Jr.,18,19.2,6.8,1.7,active
+BKN@CHI,BKN,Day'Ron Sharpe,19,9.4,7.7,4.1,active
+BKN@CHI,BKN,Mikel Brown Jr.,15,12.3,1.9,3.6,active
+BKN@CHI,BKN,Egor Demin,13,11.5,2.3,2.8,active
+BKN@CHI,BKN,Nolan Traore,14,12.9,1.6,2.7,out
+BKN@CHI,BKN,Moritz Wagner,17,9.5,3.1,1.5,out
+BKN@CHI,CHI,Josh Giddey,20,10.3,6.3,9.2,active
+BKN@CHI,CHI,Jalen Smith,18,14.4,7.6,2.4,active
+BKN@CHI,CHI,Matas Buzelis,21,16.4,4.9,1.8,active
+BKN@CHI,CHI,Tre Jones,21,11.8,2.4,4.4,active
+BKN@CHI,CHI,Buddy Hield,19,10.8,3.2,2.2,active
+BKN@CHI,CHI,Norman Powell,13,20.8,2.8,2.4,out
+BKN@CHI,CHI,Caleb Wilson,10,18.9,6.2,1.9,out
+GSW@NOP,GSW,Stephen Curry,10,27.8,3.7,3.9,Q
+GSW@NOP,GSW,Yaxel Lendeborg,20,19.3,7.4,3.6,active
+GSW@NOP,GSW,Brandin Podziemski,18,16.2,4.5,3.6,active
+GSW@NOP,GSW,De'Anthony Melton,20,9.6,4.0,3.3,active
+GSW@NOP,GSW,Draymond Green,17,3.8,4.8,6.1,active
+GSW@NOP,GSW,Charles Bassey,18,9.4,6.4,0.8,active
+GSW@NOP,GSW,Gary Payton II,18,5.0,1.9,0.6,out
+GSW@NOP,NOP,Zion Williamson,20,22.5,5.8,3.0,active
+GSW@NOP,NOP,Jeremiah Fears,23,16.1,4.7,5.7,active
+GSW@NOP,NOP,Trey Murphy III,14,17.3,4.9,2.9,active
+GSW@NOP,NOP,Saddiq Bey,23,15.4,4.6,2.6,active
+GSW@NOP,NOP,Derik Queen,23,12.2,7.3,2.0,active
+GSW@NOP,NOP,Dejounte Murray,9,13.4,4.6,4.4,active
+GSW@NOP,NOP,Bennedict Mathurin,13,5.1,1.6,1.1,out
