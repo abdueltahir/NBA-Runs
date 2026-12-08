@@ -1,0 +1,12 @@
+# Run notes 2026-12-08
+- Slate: 2 games, the NBA Cup semifinals at home sites (first year). BOS@ATL 7:00 PM ET, SAS@MEM 9:30 PM ET.
+- Graded 2026-12-07 (4 games). AP roundup (KFGO/Reuters) + GMA agree: IND 138-110 MIA, TOR 117-111 CHA, BKN 118-91 CHI, GSW 120-119 NOP.
+- Market 3-1 and v3 winner 3-1 (missed CHI). v3 ATS 2-0 (IND -2.5 +25.5, CHA +6.5 +0.5). Judgment passed both. Giannis DNP (toe). No top_perf rows on 12/7.
+- Lines: BOS -5.5/216.5 from FanDuel (Yahoo) + TeamRankings; Athlon 217.5; openers -2.5/-3.5 at two books. SAS -9.5/219.5 from BetRivers/FanDuel (BettorsInsider); Athlon/PredictEm -8.5, Dimers -10.5; opened -7.5, total 215.5.
+- Home: ATL per AJC/ANF ("State Farm Arena") + TeamRankings + Athlon. MEM per Athlon, PredictEm, BettorsInsider, Dimers (FedExForum).
+- Injuries: ATL out McCollum, Dort, Gueye, Newell, Veesaar (Athlon + Yahoo); BOS none. MEM out Jerome (ESPN 1:29 PM ET), Boozer, GG Jackson, Saunders; Q Coward, Grant, Pippen Jr. (ESPN + Yahoo). SAS out T. Harris, Quaintance, Kornet (ESPN).
+- Team stats: Basketball-Reference NBA_2027 (revised 12/8). GP == W+L for all 4.
+- Player stats: ESPN team pages, 2026-27 (BOS via africa.espn, 23 GP current).
+- Rest: none played 12/7, so no B2B.
+- v3: no leans (ATL resid -0.59, MEM +0.35). Judgment: no calls.
+- Top perf v2: PICK Wembanyama (gap 17.0). Leans Tatum and J. Johnson (13.6 each). MEM skip: Coward Q is the top projection.

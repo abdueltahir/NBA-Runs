@@ -1,0 +1,28 @@
+[
+ {
+  "away": "Boston Celtics",
+  "home": "Atlanta Hawks",
+  "home_spread": 5.5,
+  "total": 216.5,
+  "tip": "7:00 PM ET",
+  "rest_away": 2,
+  "rest_home": 2,
+  "judgment_adj": 0,
+  "notes": "NBA Cup semifinal at State Farm Arena (home semis this year; AJC/ANF + TeamRankings + Athlon list ATL home). Line BOS -5.5 / 216.5 (FanDuel via Yahoo, TeamRankings); Athlon 217.5. TeamRankings openers BOS -2.5 to -3.5 at two books -> moved toward BOS. ATL out: McCollum, Dort, Gueye, Newell, Veesaar (Athlon + Yahoo). BOS: no injuries. No B2B.",
+  "final_ats": "pass",
+  "final_reason": "no v3 lean (|residual| < 1.0)"
+ },
+ {
+  "away": "San Antonio Spurs",
+  "home": "Memphis Grizzlies",
+  "home_spread": 9.5,
+  "total": 219.5,
+  "tip": "9:30 PM ET",
+  "rest_away": 2,
+  "rest_home": 2,
+  "judgment_adj": 0,
+  "notes": "NBA Cup semifinal at FedExForum (MEM home per Athlon, Dimers, PredictEm, BettorsInsider). Line SAS -9.5 (BetRivers/FanDuel); range -8.5 (Athlon, PredictEm) to -10.5 (Dimers); opened ~-7.5, total 215.5 -> 219.5. MEM: Ty Jerome (21.9 ppg) ruled OUT 1:29 PM ET (ESPN); Boozer, GG Jackson, Saunders out; Coward, Grant, Pippen Jr. Q. SAS: T. Harris, Quaintance, Kornet out. No B2B.",
+  "final_ats": "pass",
+  "final_reason": "no v3 lean (|residual| < 1.0)"
+ }
+]
