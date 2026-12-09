@@ -9630,8 +9630,8 @@
    "pick": "BOS",
    "prob": 0.666,
    "market_prob": null,
-   "outcome": "pending",
-   "result": "",
+   "outcome": "hit",
+   "result": "BOS 111\u2013ATL 97",
    "grade": "",
    "note": "spread +5.5 (home)"
   },
@@ -9644,9 +9644,9 @@
    "pick": "Jalen Johnson (ATL)",
    "prob": 0.72,
    "market_prob": null,
-   "outcome": "pending",
-   "result": "",
-   "grade": "",
+   "outcome": "miss",
+   "result": "Jalen Johnson 14/7/4 = 28.75; top Onyeka Okongwu 48.50",
+   "grade": "miss by 19.75 (lean). Likely luck: off night against rotating Celtics defenders while Okongwu had 19/14/8; not on the pregame out list. His minutes and fouls were not verified.",
    "note": "lean: proj 42.3 vs Nickeil Alexander-Walker 28.7 (gap 13.6)",
    "tier": "lean"
   },
@@ -9659,8 +9659,8 @@
    "pick": "Jayson Tatum (BOS)",
    "prob": 0.72,
    "market_prob": null,
-   "outcome": "pending",
-   "result": "",
+   "outcome": "hit",
+   "result": "Jayson Tatum 33/10/3 = 50.00; top Jayson Tatum 50.00",
    "grade": "",
    "note": "lean: proj 45.2 vs Paul George 31.6 (gap 13.6)",
    "tier": "lean"
@@ -9674,8 +9674,8 @@
    "pick": "BOS",
    "prob": 0.682,
    "market_prob": 0.666,
-   "outcome": "pending",
-   "result": "",
+   "outcome": "hit",
+   "result": "BOS 111\u2013ATL 97",
    "grade": "",
    "note": "proj BOS 111.3\u2013ATL 105.2"
   },
@@ -9688,8 +9688,8 @@
    "pick": "SAS",
    "prob": 0.77,
    "market_prob": null,
-   "outcome": "pending",
-   "result": "",
+   "outcome": "hit",
+   "result": "SAS 109\u2013MEM 91",
    "grade": "",
    "note": "spread +9.5 (home)"
   },
@@ -9702,8 +9702,8 @@
    "pick": "Victor Wembanyama (SAS)",
    "prob": 0.86,
    "market_prob": null,
-   "outcome": "pending",
-   "result": "",
+   "outcome": "hit",
+   "result": "Victor Wembanyama 35/14/1 = 54.00; top Victor Wembanyama 54.00",
    "grade": "",
    "note": "PICK: proj 51.3 vs Stephon Castle 34.2 (gap 17.0)",
    "tier": "PICK"
@@ -9717,8 +9717,8 @@
    "pick": "SAS",
    "prob": 0.762,
    "market_prob": 0.77,
-   "outcome": "pending",
-   "result": "",
+   "outcome": "hit",
+   "result": "SAS 109\u2013MEM 91",
    "grade": "",
    "note": "proj SAS 114.3\u2013MEM 105.2"
   }

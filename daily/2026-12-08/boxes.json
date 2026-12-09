@@ -1,0 +1,170 @@
+[
+ {
+  "team": "BOS",
+  "player": "Jayson Tatum",
+  "pts": 33,
+  "reb": 10,
+  "ast": 3
+ },
+ {
+  "team": "BOS",
+  "player": "Paul George",
+  "pts": 9,
+  "reb": 4,
+  "ast": 3
+ },
+ {
+  "team": "BOS",
+  "player": "Payton Pritchard",
+  "pts": 20,
+  "reb": 2,
+  "ast": 5
+ },
+ {
+  "team": "BOS",
+  "player": "Derrick White",
+  "pts": 16,
+  "reb": 1,
+  "ast": 5
+ },
+ {
+  "team": "BOS",
+  "player": "Neemias Queta",
+  "pts": 8,
+  "reb": 7,
+  "ast": 3
+ },
+ {
+  "team": "BOS",
+  "player": "Jordan Walsh",
+  "pts": 2,
+  "reb": 0,
+  "ast": 0
+ },
+ {
+  "team": "ATL",
+  "player": "Jalen Johnson",
+  "pts": 14,
+  "reb": 7,
+  "ast": 4
+ },
+ {
+  "team": "ATL",
+  "player": "Nickeil Alexander-Walker",
+  "pts": 20,
+  "reb": 6,
+  "ast": 4
+ },
+ {
+  "team": "ATL",
+  "player": "Onyeka Okongwu",
+  "pts": 19,
+  "reb": 14,
+  "ast": 8
+ },
+ {
+  "team": "ATL",
+  "player": "Aaron Wiggins",
+  "pts": 16,
+  "reb": 0,
+  "ast": 2
+ },
+ {
+  "team": "ATL",
+  "player": "Dyson Daniels",
+  "pts": 11,
+  "reb": 10,
+  "ast": 4
+ },
+ {
+  "team": "ATL",
+  "player": "Kingston Flemings",
+  "pts": 5,
+  "reb": 0,
+  "ast": 3
+ },
+ {
+  "team": "SAS",
+  "player": "Devin Vassell",
+  "pts": 16,
+  "reb": 3,
+  "ast": 5
+ },
+ {
+  "team": "SAS",
+  "player": "Victor Wembanyama",
+  "pts": 35,
+  "reb": 14,
+  "ast": 1
+ },
+ {
+  "team": "SAS",
+  "player": "De'Aaron Fox",
+  "pts": 13,
+  "reb": 4,
+  "ast": 7
+ },
+ {
+  "team": "SAS",
+  "player": "Stephon Castle",
+  "pts": 20,
+  "reb": 4,
+  "ast": 4
+ },
+ {
+  "team": "SAS",
+  "player": "Dylan Harper",
+  "pts": 5,
+  "reb": 1,
+  "ast": 0
+ },
+ {
+  "team": "SAS",
+  "player": "Julian Champagnie",
+  "pts": 6,
+  "reb": 7,
+  "ast": 2
+ },
+ {
+  "team": "SAS",
+  "player": "Carter Bryant",
+  "pts": 0,
+  "reb": 2,
+  "ast": 1
+ },
+ {
+  "team": "SAS",
+  "player": "Keldon Johnson",
+  "pts": 6,
+  "reb": 2,
+  "ast": 1
+ },
+ {
+  "team": "SAS",
+  "player": "Harrison Barnes",
+  "pts": 0,
+  "reb": 2,
+  "ast": 3
+ },
+ {
+  "team": "SAS",
+  "player": "Tarris Reed Jr.",
+  "pts": 0,
+  "reb": 6,
+  "ast": 0
+ },
+ {
+  "team": "SAS",
+  "player": "Jordan McLaughlin",
+  "pts": 8,
+  "reb": 1,
+  "ast": 0
+ },
+ {
+  "team": "SAS",
+  "player": "David Jones García",
+  "pts": 0,
+  "reb": 2,
+  "ast": 0
+ }
+]
