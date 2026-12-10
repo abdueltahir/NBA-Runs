@@ -1,0 +1,11 @@
+# Run notes 2026-12-10
+- Slate: 13 games, first tip 7:00 PM ET. No games 12/9 (after the NBA Cup semis), so nothing to grade and no B2B tonight.
+- Schedule/home: CBS schedule + FantasyData implied totals + RotoWire lineups agree on all 13 home teams.
+- Lines: RotoWire (4-book consensus) primary; FantasyData implied totals (earlier copy) second. Moves: IND -4.5 -> -5.5, MIN -9.5 -> -10.5, ORL -8 -> -8.5, DEN from +0.5 to -1.5, NOP from +0.5 to -1.5 (one book still BKN -1).
+- Injuries: ESPN injuries (E + W pages, notes through 12/9) + TalkBasket official-report summary (updated 7:45 AM ET 12/10) + RotoWire lineups. The NBA official PDFs would not load.
+- Team stats: Basketball-Reference NBA_2027 (revised 12/10 04:55). GP == W+L for all 30.
+- Player stats: ESPN team pages, 2026-27. Stored copies dated 12/1 to 12/10 (OKC 12/2, GSW 12/1, DEN 12/4, DET 12/4, CHI 12/3; most others 12/6-12/10).
+- Trade: Jalen Green now NOP (1 GP), Dejounte Murray now PHX (RotoWire projected starter); used Murray's NOP per-game line for PHX and left Green off NOP (not top-2 either way).
+- v3 leans: UTA +6.5 (resid -1.64, play), CLE +1.5 (-1.11), SAC +10.5 (+1.11).
+- Judgment: PLAY Utah +6.5 (LAL stats built with Doncic, who is out; with the model). PASS CLE (Giannis Q), PASS SAC (LaVine out; line moved against).
+- Top perf v2: PICK Franz Wagner ORL (gap 16.6 over Anthony Black; Banchero out), PICK SGA OKC (gap 16.5 over Ajay Mitchell; J. Williams, Holmgren out). Leans: Jokic (11.3), Sengun (10.6), Flagg (11.4), Avdija (13.1). MIA skipped: Giannis Q is top projection. TOR: Barrett Q is #2; if he sits Barnes' gap is 10.5 (lean only, not logged).
