@@ -1,0 +1,45 @@
+[
+ {
+  "id": "2026-12-11|winner|market|SAS@BOS|SAS",
+  "date": "2026-12-11",
+  "model": "market",
+  "market": "winner",
+  "game": "SAS@BOS",
+  "pick": "SAS",
+  "prob": 0.577,
+  "market_prob": null,
+  "outcome": "pending",
+  "result": "",
+  "grade": "",
+  "note": "spread +2.5 (home)"
+ },
+ {
+  "id": "2026-12-11|winner|v3|SAS@BOS|SAS",
+  "date": "2026-12-11",
+  "model": "v3",
+  "market": "winner",
+  "game": "SAS@BOS",
+  "pick": "SAS",
+  "prob": 0.56,
+  "market_prob": 0.577,
+  "outcome": "pending",
+  "result": "",
+  "grade": "",
+  "note": "proj SAS 107.7\u2013BOS 105.8"
+ },
+ {
+  "id": "2026-12-11|top_performer|top_perf_v2|SAS@BOS|Jayson Tatum (BOS)",
+  "date": "2026-12-11",
+  "model": "top_perf_v2",
+  "market": "top_performer",
+  "game": "SAS@BOS",
+  "pick": "Jayson Tatum (BOS)",
+  "prob": 0.8,
+  "market_prob": null,
+  "outcome": "pending",
+  "result": "",
+  "grade": "",
+  "note": "PICK: proj 45.3 vs Paul George 31.1 (gap 14.3)",
+  "tier": "PICK"
+ }
+]

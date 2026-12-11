@@ -1,0 +1,15 @@
+NBA 12/11: PICK Tatum (BOS). Spread: pass (Cup final). Last night: PICKs 2-0, v3 ATS 2-1, Utah +6.5 hit.
+One game tonight: NBA Cup final, Spurs vs Celtics, 8:00 PM ET at Hinkle Fieldhouse (neutral site; BOS is the listed home team). SAS -2.5, total 213.5.
+
+Top performer PICK: Jayson Tatum (BOS) 45.3 proj vs Paul George 31.1 (gap 14.3). SAS skipped: Wembanyama (knee) and Harper (ankle) are officially questionable (RotoWire has both probable). If Wemby is cleared he'd be a PICK too (gap about 17).
+
+Spreads: pass. v3 residual +0.57 toward BOS, under the 1.0 lean bar. Totals: no edge.
+
+Last night (13 games): market 6-7, v3 winner 6-7, v3 ATS 2-1, judgment 1-0, top-perf PICKs 2-0 (Wagner, SGA), leans 4-0 (Jokic, Sengun, Flagg, Avdija).
+- Utah +6.5 (judgment play) won outright 120-119 with Doncic out.
+- SAC +10.5 lean hit (won 109-106). We passed it on LaVine out; it cost us a win, but the pass reason was fair.
+- CLE +1.5 lean missed by 48.5 (MIA 139-89). That was process: the edge needed Giannis to sit, and he played 27 min. Judgment had passed it.
+
+Running: v3 ATS leans 18-14, judgment 3-0, top-perf PICKs 40-7 (85%, target 80%), leans 48-10.
+
+Unverified: Wemby/Harper status could change before tip. Scores and box scores came from the ESPN API, stats from Basketball-Reference (updated 12/11 6:50 AM) and ESPN team pages.

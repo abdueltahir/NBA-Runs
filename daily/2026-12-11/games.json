@@ -1,0 +1,15 @@
+[
+ {
+  "away": "San Antonio Spurs",
+  "home": "Boston Celtics",
+  "home_spread": 2.5,
+  "total": 213.5,
+  "tip": "8:00 PM ET",
+  "rest_away": 3,
+  "rest_home": 3,
+  "judgment_adj": 0,
+  "notes": "NBA Cup final, NEUTRAL site (Hinkle Fieldhouse, Indianapolis); BOS is the designated home team (ESPN, CBS, RotoWire agree). SAS -2.5 / 213.5 (DraftKings via ESPN + RotoWire consensus; FanDuel SAS -2.5, BetRivers -2.5, Fanatics -3). SAS: Wembanyama (knee) and Harper (ankle, hurt in semi) day-to-day on ESPN, probable on RotoWire; Harris, K. Johnson, Kornet, Quaintance out. BOS: no injuries listed. Both last played 12/8 (Cup semis), no B2B. Cup final does not count in standings.",
+  "final_ats": "pass",
+  "final_reason": "no v3 lean (|residual| 0.57 < 1.0)"
+ }
+]
