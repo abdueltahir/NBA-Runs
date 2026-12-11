@@ -1,0 +1,15 @@
+variant,n,ats,roi,p_vs_breakeven,p_vs_baseline
+Baseline v3 (|r|>=1.0),1233,53.6,2.3,0.202,
+Threshold |r|>=1.25,479,53.0,1.2,0.406,0.638
+Threshold |r|>=1.5,156,60.3,15.0,0.029,0.039
+"Thr picked on 2017-21 (0.8), tested 2022-26",1159,51.8,-1.2,0.673,
+  baseline 1.0 on 2022-26 only,631,54.7,4.4,0.133,
++ recent form (|r|>=1.0),1492,53.8,2.7,0.138,0.422
+"+ recent form (same volume, |r|>=1.07)",1233,53.5,2.2,0.218,0.536
++ travel/rest (|r|>=1.0),1822,53.2,1.5,0.254,0.651
+"+ travel/rest (same volume, |r|>=1.15)",1233,54.2,3.4,0.109,0.323
++ form + travel/rest (|r|>=1.0),2057,52.5,0.2,0.465,0.815
+"+ form + travel/rest (same volume, |r|>=1.20)",1233,52.8,0.8,0.396,0.73
+"+ recent form, early season only (GP<15)",292,56.2,7.2,0.108,0.189
+"  baseline, early season only (GP<15)",187,57.8,10.3,0.081,0.111
+"  baseline, GP>=15 only",1046,52.9,0.9,0.388,0.889
