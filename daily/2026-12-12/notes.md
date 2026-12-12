@@ -1,0 +1,11 @@
+# Run notes 2026-12-12
+- Graded 12/11 Cup final: BOS 94, SAS 84 (Bleacher Report box; SI/NBA.com headlines agree). Market + v3 winner (SAS) missed. Tatum 14/18/7 = 47.0 was BOS top (George 33.0) -> PICK hit. Box had 7 BOS / 5 SAS players (bench not listed; none could reach 47). Fox left Q3 with hamstring.
+- Run started 5:21 PM ET; MIL@MEM tipped 5:00 PM, so it was NOT logged (no pre-tip picks possible).
+- Slate logged: 7 games. Home teams: NBA official injury report (X @ Y) + VegasInsider ordering + BettingPros/Covers.
+- Lines: DraftKings/consensus via VegasInsider (current), openers from VI. Moves: CHA from +1.5 to -1.5, PHI -3.5 -> -2.5, CLE -3.5 -> -2.5, MIN -2.5 -> -1.5, DEN -6.5 -> -5.5.
+- Injuries: NBA official report 12:45 PM ET + TalkBasket (9:15 AM ET). Draymond Green Q -> out; Ayton Q (illness) added later.
+- Rest: all 2 (last played 12/10) except ATL 4 (last played 12/8). No B2B.
+- Team stats: Basketball-Reference NBA_2027 (revised 12/12 04:53). GP == W+L for all 30.
+- Player stats: Basketball-Reference NBA_2027 per-game (revised 12/12 04:53), players >= 10 ppg only (ESPN team pages not reachable this run).
+- v3 leans: CHA -1.5 (play, -1.74), ORL +2.5 (-1.06), NYK +2.5 (-1.21). Judgment: all pass (CHA line moved 3 pts on news; ORL line moved on J. Brown out; NYK depends on Anunoby Q).
+- Top perf v2: PICK Giannis (MIA, gap 16.1 over Adebayo), PICK Franz Wagner (ORL, gap 17.7 over Bane). Leans: Jokic 11.9, Jalen Johnson 12.8, Avdija 13.7.

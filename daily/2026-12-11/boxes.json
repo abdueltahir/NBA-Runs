@@ -1,0 +1,86 @@
+[
+ {
+  "team": "BOS",
+  "player": "Jayson Tatum",
+  "pts": 14,
+  "reb": 18,
+  "ast": 7
+ },
+ {
+  "team": "BOS",
+  "player": "Paul George",
+  "pts": 22,
+  "reb": 6,
+  "ast": 5
+ },
+ {
+  "team": "BOS",
+  "player": "Derrick White",
+  "pts": 19,
+  "reb": 4,
+  "ast": 2
+ },
+ {
+  "team": "BOS",
+  "player": "Baylor Scheierman",
+  "pts": 14,
+  "reb": 10,
+  "ast": 2
+ },
+ {
+  "team": "BOS",
+  "player": "Neemias Queta",
+  "pts": 7,
+  "reb": 5,
+  "ast": 3
+ },
+ {
+  "team": "BOS",
+  "player": "Mitchell Robinson",
+  "pts": 6,
+  "reb": 6,
+  "ast": 0
+ },
+ {
+  "team": "BOS",
+  "player": "Jordan Walsh",
+  "pts": 3,
+  "reb": 0,
+  "ast": 1
+ },
+ {
+  "team": "SAS",
+  "player": "Victor Wembanyama",
+  "pts": 30,
+  "reb": 14,
+  "ast": 1
+ },
+ {
+  "team": "SAS",
+  "player": "Stephon Castle",
+  "pts": 15,
+  "reb": 5,
+  "ast": 5
+ },
+ {
+  "team": "SAS",
+  "player": "Devin Vassell",
+  "pts": 13,
+  "reb": 6,
+  "ast": 3
+ },
+ {
+  "team": "SAS",
+  "player": "Dylan Harper",
+  "pts": 11,
+  "reb": 4,
+  "ast": 7
+ },
+ {
+  "team": "SAS",
+  "player": "De'Aaron Fox",
+  "pts": 3,
+  "reb": 5,
+  "ast": 5
+ }
+]
