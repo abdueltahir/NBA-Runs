@@ -1,0 +1,28 @@
+[
+ {
+  "away": "Los Angeles Clippers",
+  "home": "San Antonio Spurs",
+  "home_spread": -5.5,
+  "total": 220.5,
+  "tip": "7:00 PM ET",
+  "rest_away": 3,
+  "rest_home": 2,
+  "judgment_adj": 0,
+  "notes": "SAS -5.5 (-125) / total 220.5 via Dimers 5:03 PM ET; Covers 11:56 AM had SAS -7.5, Dimers overnight SAS -6.5 -> line moved ~1.5-2 toward LAC as Wembanyama (hip) and Harper (ankle) stayed Q / game-time decisions. SAS: Fox, Keldon Johnson, Quaintance out; Tobias Harris Q (expected debut). LAC: Beal, J. Miller out. SAS played Cup final in Boston 12/11.",
+  "final_ats": "pass",
+  "final_reason": "no v3 lean (resid -0.56); line already moved toward LAC on Wembanyama/Harper Q"
+ },
+ {
+  "away": "New Orleans Pelicans",
+  "home": "Sacramento Kings",
+  "home_spread": 4.5,
+  "total": 230.5,
+  "tip": "9:00 PM ET",
+  "rest_away": 3,
+  "rest_home": 3,
+  "judgment_adj": 0,
+  "notes": "NOP -4.5 / total 230.5 via Dimers 5:33 PM ET (Covers 11:56 AM also SAC +4.5); overnight Dimers had SAC +2.5. NOP: Mathurin Q (plantar fasciitis), Matkovic Q. SAC: Keegan Murray Q (ankle mgmt).",
+  "final_ats": "pass",
+  "final_reason": "no v3 lean (resid +0.46)"
+ }
+]

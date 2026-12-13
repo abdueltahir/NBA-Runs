@@ -1,0 +1,58 @@
+[
+ {
+  "id": "2026-12-13|winner|market|LAC@SAS|SAS",
+  "date": "2026-12-13",
+  "model": "market",
+  "market": "winner",
+  "game": "LAC@SAS",
+  "pick": "SAS",
+  "prob": 0.666,
+  "market_prob": null,
+  "outcome": "pending",
+  "result": "",
+  "grade": "",
+  "note": "spread -5.5 (home)"
+ },
+ {
+  "id": "2026-12-13|winner|v3|LAC@SAS|SAS",
+  "date": "2026-12-13",
+  "model": "v3",
+  "market": "winner",
+  "game": "LAC@SAS",
+  "pick": "SAS",
+  "prob": 0.65,
+  "market_prob": 0.666,
+  "outcome": "pending",
+  "result": "",
+  "grade": "",
+  "note": "proj LAC 107.8\u2013SAS 112.7"
+ },
+ {
+  "id": "2026-12-13|winner|market|NOP@SAC|NOP",
+  "date": "2026-12-13",
+  "model": "market",
+  "market": "winner",
+  "game": "NOP@SAC",
+  "pick": "NOP",
+  "prob": 0.637,
+  "market_prob": null,
+  "outcome": "pending",
+  "result": "",
+  "grade": "",
+  "note": "spread +4.5 (home)"
+ },
+ {
+  "id": "2026-12-13|winner|v3|NOP@SAC|NOP",
+  "date": "2026-12-13",
+  "model": "v3",
+  "market": "winner",
+  "game": "NOP@SAC",
+  "pick": "NOP",
+  "prob": 0.623,
+  "market_prob": 0.637,
+  "outcome": "pending",
+  "result": "",
+  "grade": "",
+  "note": "proj NOP 117.3\u2013SAC 113.2"
+ }
+]

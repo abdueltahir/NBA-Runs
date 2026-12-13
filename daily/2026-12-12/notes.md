@@ -9,3 +9,6 @@
 - Player stats: Basketball-Reference NBA_2027 per-game (revised 12/12 04:53), players >= 10 ppg only (ESPN team pages not reachable this run).
 - v3 leans: CHA -1.5 (play, -1.74), ORL +2.5 (-1.06), NYK +2.5 (-1.21). Judgment: all pass (CHA line moved 3 pts on news; ORL line moved on J. Brown out; NYK depends on Anunoby Q).
 - Top perf v2: PICK Giannis (MIA, gap 16.1 over Adebayo), PICK Franz Wagner (ORL, gap 17.7 over Bane). Leans: Jokic 11.9, Jalen Johnson 12.8, Avdija 13.7.
+- Graded 12/13 run: finals from ESPN recaps/headline search (CHA 96-90 WAS, ORL 118-100 PHI, MIA 104-98 NYK, ATL 121-114 POR, DEN 137-123 UTA, GSW 116-106 CLE, MIN 131-119 PHX).
+- Boxes: ORL full box from digestsports; MIA/DEN/POR partial (NerdSports/KNUP recaps; unknown reb/ast entered as 0, only for non-pick players, outcomes robust). Giannis reb 17 (NerdSports) vs 16 (Legion Report headline); used 16, hit either way.
+- ATL lean (Jalen Johnson) left pending: no final line found.

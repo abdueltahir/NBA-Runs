@@ -1,0 +1,25 @@
+game,team,player,gp,pts,reb,ast,status
+LAC@SAS,LAC,Darius Garland,23,19.8,2.0,6.7,active
+LAC@SAS,LAC,Brandon Ingram,7,18.3,5.4,5.1,active
+LAC@SAS,LAC,Rui Hachimura,20,14.4,6.2,1.8,active
+LAC@SAS,LAC,Brook Lopez,23,13.7,5.3,1.7,active
+LAC@SAS,LAC,Keaton Wagler,23,11.2,3.4,2.5,active
+LAC@SAS,LAC,Derrick Jones Jr.,22,10.7,4.5,1.2,active
+LAC@SAS,SAS,Victor Wembanyama,23,31.6,12.3,3.0,Q
+LAC@SAS,SAS,Dylan Harper,20,18.9,4.9,4.3,Q
+LAC@SAS,SAS,Stephon Castle,24,17.6,5.5,6.4,active
+LAC@SAS,SAS,De'Aaron Fox,22,12.7,4.0,5.8,out
+LAC@SAS,SAS,Devin Vassell,23,11.9,3.8,3.1,active
+LAC@SAS,SAS,Julian Champagnie,25,10.8,4.6,1.7,active
+NOP@SAC,NOP,Zion Williamson,22,23.1,5.9,3.1,active
+NOP@SAC,NOP,Trey Murphy III,16,17.3,4.8,2.8,out
+NOP@SAC,NOP,Jeremiah Fears,25,15.5,4.6,5.5,active
+NOP@SAC,NOP,Saddiq Bey,25,14.9,4.5,2.6,active
+NOP@SAC,NOP,Derik Queen,25,12.1,7.0,2.0,active
+NOP@SAC,NOP,Jordan Poole,19,12.6,1.7,2.8,out
+NOP@SAC,SAC,Darius Acuff Jr.,23,25.1,3.7,6.9,active
+NOP@SAC,SAC,Zach LaVine,16,20.3,3.8,2.6,active
+NOP@SAC,SAC,De'Andre Hunter,21,15.0,4.6,2.1,active
+NOP@SAC,SAC,Domantas Sabonis,22,14.2,13.1,5.0,active
+NOP@SAC,SAC,Keegan Murray,16,11.4,4.9,1.6,Q
+NOP@SAC,SAC,Precious Achiuwa,20,9.6,5.5,1.2,active
