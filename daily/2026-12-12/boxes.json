@@ -1,23 +1,226 @@
-[{"team":"ORL","player":"Jalen Suggs","pts":22,"reb":5,"ast":4},
-{"team":"ORL","player":"Desmond Bane","pts":20,"reb":4,"ast":4},
-{"team":"ORL","player":"Franz Wagner","pts":18,"reb":2,"ast":6},
-{"team":"ORL","player":"Tristan Da Silva","pts":15,"reb":3,"ast":2},
-{"team":"ORL","player":"Kevin Porter Jr.","pts":14,"reb":1,"ast":2},
-{"team":"ORL","player":"Anthony Black","pts":10,"reb":8,"ast":5},
-{"team":"ORL","player":"Goga Bitadze","pts":6,"reb":11,"ast":2},
-{"team":"ORL","player":"Wendell Carter Jr.","pts":6,"reb":10,"ast":1},
-{"team":"ORL","player":"Nikola Vucevic","pts":0,"reb":5,"ast":1},
-{"team":"ORL","player":"Jevon Carter","pts":3,"reb":1,"ast":1},
-{"team":"ORL","player":"Jase Richardson","pts":4,"reb":0,"ast":0},
-{"team":"MIA","player":"Giannis Antetokounmpo","pts":23,"reb":16,"ast":7},
-{"team":"MIA","player":"Ryan Conwell","pts":17,"reb":0,"ast":0},
-{"team":"MIA","player":"Davion Mitchell","pts":15,"reb":0,"ast":7},
-{"team":"MIA","player":"Bam Adebayo","pts":11,"reb":14,"ast":0},
-{"team":"DEN","player":"Jamal Murray","pts":31,"reb":5,"ast":4},
-{"team":"DEN","player":"Nikola Jokic","pts":19,"reb":5,"ast":10},
-{"team":"DEN","player":"Christian Braun","pts":19,"reb":0,"ast":0},
-{"team":"DEN","player":"Julian Strawther","pts":17,"reb":0,"ast":0},
-{"team":"POR","player":"Deni Avdija","pts":25,"reb":8,"ast":11},
-{"team":"POR","player":"Ja Morant","pts":20,"reb":0,"ast":7},
-{"team":"POR","player":"Toumani Camara","pts":20,"reb":0,"ast":0},
-{"team":"POR","player":"Jayson Kent","pts":14,"reb":0,"ast":0}]
+[
+{
+"team": "ORL",
+"player": "Jalen Suggs",
+"pts": 22,
+"reb": 5,
+"ast": 4
+},
+{
+"team": "ORL",
+"player": "Desmond Bane",
+"pts": 20,
+"reb": 4,
+"ast": 4
+},
+{
+"team": "ORL",
+"player": "Franz Wagner",
+"pts": 18,
+"reb": 2,
+"ast": 6
+},
+{
+"team": "ORL",
+"player": "Tristan Da Silva",
+"pts": 15,
+"reb": 3,
+"ast": 2
+},
+{
+"team": "ORL",
+"player": "Kevin Porter Jr.",
+"pts": 14,
+"reb": 1,
+"ast": 2
+},
+{
+"team": "ORL",
+"player": "Anthony Black",
+"pts": 10,
+"reb": 8,
+"ast": 5
+},
+{
+"team": "ORL",
+"player": "Goga Bitadze",
+"pts": 6,
+"reb": 11,
+"ast": 2
+},
+{
+"team": "ORL",
+"player": "Wendell Carter Jr.",
+"pts": 6,
+"reb": 10,
+"ast": 1
+},
+{
+"team": "ORL",
+"player": "Nikola Vucevic",
+"pts": 0,
+"reb": 5,
+"ast": 1
+},
+{
+"team": "ORL",
+"player": "Jevon Carter",
+"pts": 3,
+"reb": 1,
+"ast": 1
+},
+{
+"team": "ORL",
+"player": "Jase Richardson",
+"pts": 4,
+"reb": 0,
+"ast": 0
+},
+{
+"team": "MIA",
+"player": "Giannis Antetokounmpo",
+"pts": 23,
+"reb": 16,
+"ast": 7
+},
+{
+"team": "MIA",
+"player": "Ryan Conwell",
+"pts": 17,
+"reb": 0,
+"ast": 0
+},
+{
+"team": "MIA",
+"player": "Davion Mitchell",
+"pts": 15,
+"reb": 0,
+"ast": 7
+},
+{
+"team": "MIA",
+"player": "Bam Adebayo",
+"pts": 11,
+"reb": 14,
+"ast": 0
+},
+{
+"team": "DEN",
+"player": "Jamal Murray",
+"pts": 31,
+"reb": 5,
+"ast": 4
+},
+{
+"team": "DEN",
+"player": "Nikola Jokic",
+"pts": 19,
+"reb": 5,
+"ast": 10
+},
+{
+"team": "DEN",
+"player": "Christian Braun",
+"pts": 19,
+"reb": 0,
+"ast": 0
+},
+{
+"team": "DEN",
+"player": "Julian Strawther",
+"pts": 17,
+"reb": 0,
+"ast": 0
+},
+{
+"team": "POR",
+"player": "Deni Avdija",
+"pts": 25,
+"reb": 8,
+"ast": 11
+},
+{
+"team": "POR",
+"player": "Ja Morant",
+"pts": 20,
+"reb": 0,
+"ast": 7
+},
+{
+"team": "POR",
+"player": "Toumani Camara",
+"pts": 20,
+"reb": 0,
+"ast": 0
+},
+{
+"team": "POR",
+"player": "Jayson Kent",
+"pts": 14,
+"reb": 0,
+"ast": 0
+},
+{
+"team": "ATL",
+"player": "Onyeka Okongwu",
+"pts": 22,
+"reb": 5,
+"ast": 3
+},
+{
+"team": "ATL",
+"player": "Jalen Johnson",
+"pts": 3,
+"reb": 1,
+"ast": 2
+},
+{
+"team": "ATL",
+"player": "Nickeil Alexander-Walker",
+"pts": 24,
+"reb": 3,
+"ast": 2
+},
+{
+"team": "ATL",
+"player": "Dyson Daniels",
+"pts": 2,
+"reb": 4,
+"ast": 3
+},
+{
+"team": "ATL",
+"player": "Kingston Flemings",
+"pts": 16,
+"reb": 4,
+"ast": 17
+},
+{
+"team": "ATL",
+"player": "Corey Kispert",
+"pts": 10,
+"reb": 8,
+"ast": 1
+},
+{
+"team": "ATL",
+"player": "Zuby Ejiofor",
+"pts": 13,
+"reb": 8,
+"ast": 0
+},
+{
+"team": "ATL",
+"player": "Jock Landale",
+"pts": 19,
+"reb": 8,
+"ast": 2
+},
+{
+"team": "ATL",
+"player": "Aaron Wiggins",
+"pts": 12,
+"reb": 7,
+"ast": 1
+}
+]

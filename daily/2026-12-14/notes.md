@@ -1,0 +1,11 @@
+# Run notes 2026-12-14
+- Run started 5:21 PM ET (Monday). 11 games, first tip 7:00 PM. All logged before tip.
+- Graded: 12/13 LAC@SAS (SAS 111-106 OT; ESPN, VAVEL, ABC) and NOP@SAC (NOP 122-110; CBS, FOX, VAVEL). 12/12 Jalen Johnson lean graded from ESPN box (3/1/2; injured late Q1 per Yahoo).
+- Home teams: official NBA injury report (AWAY@HOME) + RotoWire lineups (away @ home) + evanalytics order; schedule CSV agrees.
+- Lines: RotoWire composite (~5:30 PM ET) + evanalytics; overnight fantasydata for movement. BOS -11.5 -> -8.5 (Tatum rest, Pritchard out). GSW@MEM: RotoWire GSW -0.5, evanalytics MEM -1 (used +0.5).
+- Injuries: NBA official report 2:00 PM + RotoWire. NOP official not yet submitted at 2 PM.
+- Rest: schedule CSV + ledger; DAL/LAL last played 12/10 (rest 4); B2B: BKN, DET, TOR, BOS, CHI, HOU, NOP.
+- Team stats: Basketball-Reference NBA_2027 (revised 12/14 04:56); GP == W+L; exactly the 12 teams that played 12/13 gained a game.
+- Player stats: Basketball-Reference NBA_2027 per game (revised 12/14 04:56). MPJ = combined BKN+NOP; Poole treated as not on NOP.
+- v3 leans: CHA +1 (resid +1.26) -> judgment CHA; UTA +5 (resid +1.08) -> pass (Ball/JJJ Q unresolved).
+- Top perf v2: PICKs Giannis (16.4), Flagg (19.7); leans Barnes 12.8, Randle 12.2, Herro 11.2.

@@ -294,9 +294,9 @@
   "pick": "Jalen Johnson (ATL)",
   "prob": 0.72,
   "market_prob": null,
-  "outcome": "pending",
-  "result": "pending: Jalen Johnson final line not found (3/1/2 at half per VAVEL live box)",
-  "grade": "",
+  "outcome": "miss",
+  "result": "Jalen Johnson 3/1/2 = 7.25; top Kingston Flemings 46.50",
+  "grade": "luck: Johnson got hurt late in Q1 and barely played (3 pts); not on the pregame report",
   "note": "lean: proj 41.7 vs Nickeil Alexander-Walker 28.9 (gap 12.8)",
   "tier": "lean"
  },

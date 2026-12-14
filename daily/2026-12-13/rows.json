@@ -8,8 +8,8 @@
   "pick": "SAS",
   "prob": 0.666,
   "market_prob": null,
-  "outcome": "pending",
-  "result": "",
+  "outcome": "hit",
+  "result": "LAC 106\u2013SAS 111",
   "grade": "",
   "note": "spread -5.5 (home)"
  },
@@ -22,8 +22,8 @@
   "pick": "SAS",
   "prob": 0.65,
   "market_prob": 0.666,
-  "outcome": "pending",
-  "result": "",
+  "outcome": "hit",
+  "result": "LAC 106\u2013SAS 111",
   "grade": "",
   "note": "proj LAC 107.8\u2013SAS 112.7"
  },
@@ -36,8 +36,8 @@
   "pick": "NOP",
   "prob": 0.637,
   "market_prob": null,
-  "outcome": "pending",
-  "result": "",
+  "outcome": "hit",
+  "result": "NOP 122\u2013SAC 110",
   "grade": "",
   "note": "spread +4.5 (home)"
  },
@@ -50,8 +50,8 @@
   "pick": "NOP",
   "prob": 0.623,
   "market_prob": 0.637,
-  "outcome": "pending",
-  "result": "",
+  "outcome": "hit",
+  "result": "NOP 122\u2013SAC 110",
   "grade": "",
   "note": "proj NOP 117.3\u2013SAC 113.2"
  }
