@@ -1,0 +1,11 @@
+# Run notes 2026-12-15
+- Run started 5:21 PM ET (Tuesday). 2 games, first tip 8:00 PM ET. All logged before tip.
+- Graded 12/14 (11 games) from CBS gametracker pages (BKN@DET, PHI@ORL, TOR@CHA, WAS@BOS, GSW@MEM, MIA@CHI, MIL@DAL, NYK@HOU, MIN@UTA, NOP@LAL) and ESPN (ATL@PHX 124-106). Boxes for BKN, DET, MIA, CHI, TOR, CHA, MIL, DAL from CBS box scores (MIL@DAL cross-checked with digestsports).
+- Home teams: FanDuel research ("Cavaliers vs. Spurs", "Trail Blazers vs. Nuggets") + Covers ("SA @ CLE", "DEN @ POR").
+- Lines: RotoWire lineups composite (~4:20 PM ET): SAS -5.5 / 223.5 (was -4.5 at FanDuel/Covers earlier), DEN -2 / 235 (books -1.5 to -2.5).
+- Injuries: TalkBasket summary of the official report (7:45 AM ET) + RotoWire lineups; Athlon for POR. Mobley (CLE) Q on RotoWire only.
+- Rest: ledger history; SAS last played 12/13 (rest 2); CLE, DEN, POR 12/12 (rest 3). No B2B.
+- Team stats: Basketball-Reference NBA_2027 (revised 12/15 04:59); GP == W+L; the 22 teams that played 12/14 gained a game, the other 8 unchanged.
+- Player stats: Basketball-Reference NBA_2027 per game (revised 12/15 04:59); SAS cross-checked against ESPN team stats.
+- v3: no leans (SAS@CLE resid +0.24, DEN@POR +0.77). Judgment: all pass.
+- Top perf v2: PICK Wembanyama (gap 18.5 over Castle); leans Avdija 13.8, Jokic 11.1.

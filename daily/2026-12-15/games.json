@@ -1,0 +1,28 @@
+[
+ {
+  "away": "San Antonio Spurs",
+  "home": "Cleveland Cavaliers",
+  "home_spread": 5.5,
+  "total": 223.5,
+  "tip": "8:00 PM ET",
+  "rest_away": 2,
+  "rest_home": 3,
+  "judgment_adj": 0,
+  "notes": "SAS -5.5 / 223.5 (RotoWire composite ~4:20 PM ET; FanDuel/Covers earlier SAS -4.5, so the line moved 1 pt toward SAS). Home CLE confirmed: FanDuel 'Cavaliers vs. Spurs' + Covers 'SA @ CLE'. SAS: Fox, K. Johnson, Kornet, Quaintance out; Harper Q (ankle). CLE: Tomlin out; Mobley Q per RotoWire (not on the 7:45 AM report).",
+  "final_ats": "pass",
+  "final_reason": "no v3 lean (resid +0.24)"
+ },
+ {
+  "away": "Denver Nuggets",
+  "home": "Portland Trail Blazers",
+  "home_spread": 2.0,
+  "total": 235.0,
+  "tip": "11:00 PM ET",
+  "rest_away": 3,
+  "rest_home": 3,
+  "judgment_adj": 0,
+  "notes": "DEN -2 / 235 (RotoWire composite, books -1.5 to -2.5; Covers DEN -1.5 earlier). Home POR confirmed: FanDuel 'Trail Blazers vs. Nuggets' + Covers 'DEN @ POR'. DEN: S. Jones out. POR: Holiday, Sharpe, Krejci, Yang out; Lillard doubtful/out (missed 7 straight); Camara Q (illness).",
+  "final_ats": "pass",
+  "final_reason": "no v3 lean (resid +0.77)"
+ }
+]

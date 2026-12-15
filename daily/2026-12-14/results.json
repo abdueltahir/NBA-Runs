@@ -1,0 +1,68 @@
+[
+ {
+  "away": "Brooklyn Nets",
+  "home": "Detroit Pistons",
+  "away_pts": 108,
+  "home_pts": 106
+ },
+ {
+  "away": "Philadelphia 76ers",
+  "home": "Orlando Magic",
+  "away_pts": 101,
+  "home_pts": 133
+ },
+ {
+  "away": "Toronto Raptors",
+  "home": "Charlotte Hornets",
+  "away_pts": 99,
+  "home_pts": 110
+ },
+ {
+  "away": "Washington Wizards",
+  "home": "Boston Celtics",
+  "away_pts": 103,
+  "home_pts": 134
+ },
+ {
+  "away": "Golden State Warriors",
+  "home": "Memphis Grizzlies",
+  "away_pts": 129,
+  "home_pts": 135
+ },
+ {
+  "away": "Miami Heat",
+  "home": "Chicago Bulls",
+  "away_pts": 125,
+  "home_pts": 120
+ },
+ {
+  "away": "Milwaukee Bucks",
+  "home": "Dallas Mavericks",
+  "away_pts": 104,
+  "home_pts": 119
+ },
+ {
+  "away": "New York Knicks",
+  "home": "Houston Rockets",
+  "away_pts": 113,
+  "home_pts": 107
+ },
+ {
+  "away": "Atlanta Hawks",
+  "home": "Phoenix Suns",
+  "away_pts": 106,
+  "home_pts": 124
+ },
+ {
+  "away": "Minnesota Timberwolves",
+  "home": "Utah Jazz",
+  "away_pts": 98,
+  "home_pts": 92
+ },
+ {
+  "away": "New Orleans Pelicans",
+  "home": "Los Angeles Lakers",
+  "away_pts": 103,
+  "home_pts": 111
+ }
+]
