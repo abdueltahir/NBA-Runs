@@ -1,0 +1,11 @@
+# Run notes 2026-12-16
+- Run started 5:21 PM ET (Wednesday). 13 games, first tip 7:00 PM ET. Logged ~5:35 PM ET, before tip.
+- Graded 12/15 (2 games): finals from ESPN game page title/CBNC recap (SAS 117-113 CLE, DEN 120-111 POR). Box scores from digestsports (single source; player sums equal team finals).
+- Home teams: FanDuel research ("Wizards at Celtics" etc., away at home) + RotoWire lineups (AWAY @ HOME); Covers for 9 of 13.
+- Lines: RotoWire lineups composite (~5:30 PM ET). Moves vs morning: SAS -3 -> TOR -4 (Wembanyama Q), DAL -3.5 -> -4.5, DET/IND -4.5 -> -5.5, HOU -14.5 -> -15.5.
+- Injuries: official 2 PM report via TalkBasket, RotoWire lineups, ESPN injuries (cached 12/15), AirAlamo/TalkBasket for SAS@TOR. Curry: Q on official, Out on RotoWire (logged Q).
+- Rest: ledger history; CLE and SAS on B2B.
+- Team stats: Basketball-Reference NBA_2027 (revised 12/16 04:57); GP == W+L for all 30; only SAS, CLE, DEN, POR gained a game.
+- Player stats: Basketball-Reference per game (12/16 04:57), extract PTS>=10 or REB>=8 or AST>=6 (plus a low-PTS rebounder/passer pass); PICK gaps robust to omitted players.
+- v3: one lean, MEM +1.5 (resid +1.14) -> pass (Boozer/Jerome out, built part of MEM's stats). Judgment: all pass.
+- Top perf v2: PICKs Tatum 15.5, SGA 16.6, Giannis 16.5; leans Flagg, Barnes, Herro, Randle.
