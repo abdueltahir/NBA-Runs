@@ -1,0 +1,11 @@
+# Run notes 2026-12-17
+- Run started 5:21 PM ET (Thursday). 3 games, first tip 7:00 PM ET.
+- Graded 12/16 (13 games): finals from two sources (1310 KFKA AP scoreboard roundup, uxscoreboard). Box scores: CBS gametracker (WAS@BOS, MIA@MEM, SAS@TOR), digestsports (SAC@OKC, DAL@BKN, MIL@HOU); player sums equal team finals for all 12 teams.
+- Home teams: FanDuel research ("Mavericks at 76ers", etc.) + RotoWire lineups (AWAY @ HOME).
+- Lines: RotoWire composite (~5:40 PM ET): PHI -8 (AM -7.5), POR -2 at IND (AM -1.5), DEN -4.5 (unchanged).
+- Injuries: ESPN injuries (12/17), RotoWire lineups, Athlon (official 1 PM report, DAL@PHI). DEN traded Gordon + Nnaji to LAC 12/16 for Hachimura, D. Jones Jr., Dunn (all out tonight, trade pending).
+- Rest: ledger history; DAL and IND on B2B.
+- Team stats: Basketball-Reference NBA_2027 (revised 12/17 04:58); GP == W+L for all 30.
+- Player stats: Basketball-Reference per game (12/17 04:58), truncated after rank ~192 (~9 PPG).
+- v3: one lean, ATL +4.5 (resid -1.11) -> pass. Judgment: all pass.
+- Top perf v2: PICK Flagg 24.5; leans Avdija 13.8, Jokic 11.7.

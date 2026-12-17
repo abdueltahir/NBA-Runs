@@ -1,0 +1,947 @@
+[
+ {
+  "team": "WAS",
+  "player": "Anthony Davis",
+  "pts": 31,
+  "reb": 19,
+  "ast": 3
+ },
+ {
+  "team": "WAS",
+  "player": "AJ Dybantsa",
+  "pts": 19,
+  "reb": 5,
+  "ast": 4
+ },
+ {
+  "team": "WAS",
+  "player": "Trae Young",
+  "pts": 17,
+  "reb": 2,
+  "ast": 12
+ },
+ {
+  "team": "WAS",
+  "player": "Will Riley",
+  "pts": 15,
+  "reb": 1,
+  "ast": 0
+ },
+ {
+  "team": "WAS",
+  "player": "Kyshawn George",
+  "pts": 9,
+  "reb": 2,
+  "ast": 1
+ },
+ {
+  "team": "WAS",
+  "player": "Bub Carrington",
+  "pts": 9,
+  "reb": 4,
+  "ast": 1
+ },
+ {
+  "team": "WAS",
+  "player": "Alex Sarr",
+  "pts": 5,
+  "reb": 8,
+  "ast": 1
+ },
+ {
+  "team": "WAS",
+  "player": "Bilal Coulibaly",
+  "pts": 6,
+  "reb": 3,
+  "ast": 1
+ },
+ {
+  "team": "WAS",
+  "player": "Khris Middleton",
+  "pts": 3,
+  "reb": 0,
+  "ast": 1
+ },
+ {
+  "team": "WAS",
+  "player": "J. Ukomadu",
+  "pts": 0,
+  "reb": 0,
+  "ast": 0
+ },
+ {
+  "team": "WAS",
+  "player": "Tre Johnson",
+  "pts": 0,
+  "reb": 0,
+  "ast": 0
+ },
+ {
+  "team": "BOS",
+  "player": "Jayson Tatum",
+  "pts": 36,
+  "reb": 7,
+  "ast": 6
+ },
+ {
+  "team": "BOS",
+  "player": "Neemias Queta",
+  "pts": 18,
+  "reb": 11,
+  "ast": 6
+ },
+ {
+  "team": "BOS",
+  "player": "Sam Hauser",
+  "pts": 13,
+  "reb": 4,
+  "ast": 1
+ },
+ {
+  "team": "BOS",
+  "player": "Baylor Scheierman",
+  "pts": 14,
+  "reb": 7,
+  "ast": 2
+ },
+ {
+  "team": "BOS",
+  "player": "Mike Conley",
+  "pts": 12,
+  "reb": 4,
+  "ast": 8
+ },
+ {
+  "team": "BOS",
+  "player": "Jordan Walsh",
+  "pts": 12,
+  "reb": 4,
+  "ast": 0
+ },
+ {
+  "team": "BOS",
+  "player": "M. Robinson",
+  "pts": 9,
+  "reb": 5,
+  "ast": 2
+ },
+ {
+  "team": "BOS",
+  "player": "Ron Harper Jr.",
+  "pts": 5,
+  "reb": 1,
+  "ast": 2
+ },
+ {
+  "team": "BOS",
+  "player": "D. Carter",
+  "pts": 0,
+  "reb": 2,
+  "ast": 0
+ },
+ {
+  "team": "BOS",
+  "player": "Hugo Gonzalez",
+  "pts": 0,
+  "reb": 2,
+  "ast": 0
+ },
+ {
+  "team": "MIA",
+  "player": "Bam Adebayo",
+  "pts": 30,
+  "reb": 5,
+  "ast": 1
+ },
+ {
+  "team": "MIA",
+  "player": "Davion Mitchell",
+  "pts": 16,
+  "reb": 6,
+  "ast": 10
+ },
+ {
+  "team": "MIA",
+  "player": "Giannis Antetokounmpo",
+  "pts": 12,
+  "reb": 20,
+  "ast": 3
+ },
+ {
+  "team": "MIA",
+  "player": "Klay Thompson",
+  "pts": 11,
+  "reb": 2,
+  "ast": 2
+ },
+ {
+  "team": "MIA",
+  "player": "Pelle Larsson",
+  "pts": 8,
+  "reb": 4,
+  "ast": 5
+ },
+ {
+  "team": "MIA",
+  "player": "Ryan Conwell",
+  "pts": 14,
+  "reb": 0,
+  "ast": 1
+ },
+ {
+  "team": "MIA",
+  "player": "Bobby Portis Jr.",
+  "pts": 6,
+  "reb": 4,
+  "ast": 1
+ },
+ {
+  "team": "MIA",
+  "player": "Nikola Jovic",
+  "pts": 6,
+  "reb": 0,
+  "ast": 1
+ },
+ {
+  "team": "MIA",
+  "player": "Andrew Wiggins",
+  "pts": 3,
+  "reb": 2,
+  "ast": 0
+ },
+ {
+  "team": "MIA",
+  "player": "Dru Smith",
+  "pts": 0,
+  "reb": 1,
+  "ast": 4
+ },
+ {
+  "team": "MEM",
+  "player": "Cedric Coward",
+  "pts": 27,
+  "reb": 10,
+  "ast": 4
+ },
+ {
+  "team": "MEM",
+  "player": "Cam Spencer",
+  "pts": 20,
+  "reb": 4,
+  "ast": 11
+ },
+ {
+  "team": "MEM",
+  "player": "Jaylen Wells",
+  "pts": 11,
+  "reb": 5,
+  "ast": 2
+ },
+ {
+  "team": "MEM",
+  "player": "Kris Murray",
+  "pts": 7,
+  "reb": 6,
+  "ast": 2
+ },
+ {
+  "team": "MEM",
+  "player": "Zach Edey",
+  "pts": 6,
+  "reb": 6,
+  "ast": 0
+ },
+ {
+  "team": "MEM",
+  "player": "Jerami Grant",
+  "pts": 11,
+  "reb": 0,
+  "ast": 3
+ },
+ {
+  "team": "MEM",
+  "player": "Javon Small",
+  "pts": 11,
+  "reb": 1,
+  "ast": 6
+ },
+ {
+  "team": "MEM",
+  "player": "Isaiah Stewart",
+  "pts": 11,
+  "reb": 5,
+  "ast": 0
+ },
+ {
+  "team": "MEM",
+  "player": "Jahmai Mashack",
+  "pts": 4,
+  "reb": 2,
+  "ast": 1
+ },
+ {
+  "team": "MEM",
+  "player": "Scotty Pippen Jr.",
+  "pts": 3,
+  "reb": 4,
+  "ast": 2
+ },
+ {
+  "team": "MEM",
+  "player": "Taylor Hendricks",
+  "pts": 2,
+  "reb": 2,
+  "ast": 0
+ },
+ {
+  "team": "SAC",
+  "player": "De'Andre Hunter",
+  "pts": 14,
+  "reb": 7,
+  "ast": 1
+ },
+ {
+  "team": "SAC",
+  "player": "Zach LaVine",
+  "pts": 14,
+  "reb": 3,
+  "ast": 2
+ },
+ {
+  "team": "SAC",
+  "player": "Domantas Sabonis",
+  "pts": 12,
+  "reb": 10,
+  "ast": 2
+ },
+ {
+  "team": "SAC",
+  "player": "Darius Acuff Jr.",
+  "pts": 10,
+  "reb": 3,
+  "ast": 7
+ },
+ {
+  "team": "SAC",
+  "player": "Keegan Murray",
+  "pts": 0,
+  "reb": 0,
+  "ast": 0
+ },
+ {
+  "team": "SAC",
+  "player": "Precious Achiuwa",
+  "pts": 12,
+  "reb": 8,
+  "ast": 1
+ },
+ {
+  "team": "SAC",
+  "player": "Malik Monk",
+  "pts": 12,
+  "reb": 2,
+  "ast": 2
+ },
+ {
+  "team": "SAC",
+  "player": "Maxime Raynaud",
+  "pts": 10,
+  "reb": 9,
+  "ast": 0
+ },
+ {
+  "team": "SAC",
+  "player": "Gabe Vincent",
+  "pts": 8,
+  "reb": 0,
+  "ast": 2
+ },
+ {
+  "team": "SAC",
+  "player": "Emanuel Sharp",
+  "pts": 7,
+  "reb": 1,
+  "ast": 1
+ },
+ {
+  "team": "SAC",
+  "player": "Daeqwon Plowden",
+  "pts": 3,
+  "reb": 0,
+  "ast": 1
+ },
+ {
+  "team": "SAC",
+  "player": "Leaky Black",
+  "pts": 0,
+  "reb": 1,
+  "ast": 1
+ },
+ {
+  "team": "SAC",
+  "player": "Alex Karaban",
+  "pts": 0,
+  "reb": 1,
+  "ast": 0
+ },
+ {
+  "team": "SAC",
+  "player": "Dylan Cardwell",
+  "pts": 0,
+  "reb": 1,
+  "ast": 0
+ },
+ {
+  "team": "OKC",
+  "player": "Shai Gilgeous-Alexander",
+  "pts": 27,
+  "reb": 5,
+  "ast": 5
+ },
+ {
+  "team": "OKC",
+  "player": "Aday Mara",
+  "pts": 21,
+  "reb": 8,
+  "ast": 2
+ },
+ {
+  "team": "OKC",
+  "player": "Jared McCain",
+  "pts": 16,
+  "reb": 1,
+  "ast": 1
+ },
+ {
+  "team": "OKC",
+  "player": "Ajay Mitchell",
+  "pts": 16,
+  "reb": 3,
+  "ast": 5
+ },
+ {
+  "team": "OKC",
+  "player": "Alex Caruso",
+  "pts": 4,
+  "reb": 3,
+  "ast": 1
+ },
+ {
+  "team": "OKC",
+  "player": "Nique Clifford",
+  "pts": 11,
+  "reb": 7,
+  "ast": 1
+ },
+ {
+  "team": "OKC",
+  "player": "Nikola Topic",
+  "pts": 6,
+  "reb": 3,
+  "ast": 2
+ },
+ {
+  "team": "OKC",
+  "player": "Kenrich Williams",
+  "pts": 6,
+  "reb": 3,
+  "ast": 3
+ },
+ {
+  "team": "OKC",
+  "player": "Bennett Stirtz",
+  "pts": 6,
+  "reb": 3,
+  "ast": 4
+ },
+ {
+  "team": "OKC",
+  "player": "Jaylin Williams",
+  "pts": 0,
+  "reb": 8,
+  "ast": 2
+ },
+ {
+  "team": "OKC",
+  "player": "Brooks Barnhizer",
+  "pts": 0,
+  "reb": 1,
+  "ast": 0
+ },
+ {
+  "team": "DAL",
+  "player": "Cooper Flagg",
+  "pts": 35,
+  "reb": 7,
+  "ast": 13
+ },
+ {
+  "team": "DAL",
+  "player": "Naji Marshall",
+  "pts": 24,
+  "reb": 0,
+  "ast": 1
+ },
+ {
+  "team": "DAL",
+  "player": "Morez Johnson",
+  "pts": 12,
+  "reb": 9,
+  "ast": 1
+ },
+ {
+  "team": "DAL",
+  "player": "Zaccharie Risacher",
+  "pts": 13,
+  "reb": 3,
+  "ast": 1
+ },
+ {
+  "team": "DAL",
+  "player": "Caleb Martin",
+  "pts": 11,
+  "reb": 4,
+  "ast": 2
+ },
+ {
+  "team": "DAL",
+  "player": "Santi Aldama",
+  "pts": 10,
+  "reb": 1,
+  "ast": 0
+ },
+ {
+  "team": "DAL",
+  "player": "Daniel Gafford",
+  "pts": 9,
+  "reb": 7,
+  "ast": 3
+ },
+ {
+  "team": "DAL",
+  "player": "Kyrie Irving",
+  "pts": 5,
+  "reb": 2,
+  "ast": 4
+ },
+ {
+  "team": "DAL",
+  "player": "Walter Clayton Jr.",
+  "pts": 5,
+  "reb": 0,
+  "ast": 2
+ },
+ {
+  "team": "DAL",
+  "player": "Max Christie",
+  "pts": 0,
+  "reb": 1,
+  "ast": 0
+ },
+ {
+  "team": "BKN",
+  "player": "Julius Randle",
+  "pts": 28,
+  "reb": 6,
+  "ast": 3
+ },
+ {
+  "team": "BKN",
+  "player": "Mikel Brown Jr.",
+  "pts": 21,
+  "reb": 2,
+  "ast": 1
+ },
+ {
+  "team": "BKN",
+  "player": "Trey Murphy III",
+  "pts": 19,
+  "reb": 5,
+  "ast": 3
+ },
+ {
+  "team": "BKN",
+  "player": "Egor Demin",
+  "pts": 16,
+  "reb": 0,
+  "ast": 2
+ },
+ {
+  "team": "BKN",
+  "player": "Day'Ron Sharpe",
+  "pts": 9,
+  "reb": 10,
+  "ast": 6
+ },
+ {
+  "team": "BKN",
+  "player": "Danny Wolf",
+  "pts": 10,
+  "reb": 4,
+  "ast": 2
+ },
+ {
+  "team": "BKN",
+  "player": "Jordan Poole",
+  "pts": 8,
+  "reb": 2,
+  "ast": 0
+ },
+ {
+  "team": "BKN",
+  "player": "Noah Clowney",
+  "pts": 3,
+  "reb": 3,
+  "ast": 0
+ },
+ {
+  "team": "BKN",
+  "player": "Grant Nelson",
+  "pts": 2,
+  "reb": 6,
+  "ast": 4
+ },
+ {
+  "team": "BKN",
+  "player": "Keon Ellis",
+  "pts": 2,
+  "reb": 0,
+  "ast": 0
+ },
+ {
+  "team": "MIL",
+  "player": "Ryan Rollins",
+  "pts": 16,
+  "reb": 3,
+  "ast": 4
+ },
+ {
+  "team": "MIL",
+  "player": "Tyler Herro",
+  "pts": 15,
+  "reb": 2,
+  "ast": 1
+ },
+ {
+  "team": "MIL",
+  "player": "Pete Nance",
+  "pts": 7,
+  "reb": 5,
+  "ast": 0
+ },
+ {
+  "team": "MIL",
+  "player": "Kel'el Ware",
+  "pts": 7,
+  "reb": 9,
+  "ast": 3
+ },
+ {
+  "team": "MIL",
+  "player": "Caris LeVert",
+  "pts": 5,
+  "reb": 3,
+  "ast": 1
+ },
+ {
+  "team": "MIL",
+  "player": "Brayden Burries",
+  "pts": 18,
+  "reb": 3,
+  "ast": 6
+ },
+ {
+  "team": "MIL",
+  "player": "Ousmane Dieng",
+  "pts": 12,
+  "reb": 5,
+  "ast": 4
+ },
+ {
+  "team": "MIL",
+  "player": "Gary Trent Jr.",
+  "pts": 12,
+  "reb": 0,
+  "ast": 2
+ },
+ {
+  "team": "MIL",
+  "player": "A.J. Green",
+  "pts": 8,
+  "reb": 5,
+  "ast": 1
+ },
+ {
+  "team": "MIL",
+  "player": "Cormac Ryan",
+  "pts": 7,
+  "reb": 0,
+  "ast": 0
+ },
+ {
+  "team": "MIL",
+  "player": "Jericho Sims",
+  "pts": 4,
+  "reb": 7,
+  "ast": 3
+ },
+ {
+  "team": "HOU",
+  "player": "Kevin Durant",
+  "pts": 21,
+  "reb": 1,
+  "ast": 3
+ },
+ {
+  "team": "HOU",
+  "player": "Alperen Sengun",
+  "pts": 15,
+  "reb": 6,
+  "ast": 5
+ },
+ {
+  "team": "HOU",
+  "player": "Jabari Smith Jr.",
+  "pts": 14,
+  "reb": 10,
+  "ast": 2
+ },
+ {
+  "team": "HOU",
+  "player": "Fred VanVleet",
+  "pts": 11,
+  "reb": 3,
+  "ast": 5
+ },
+ {
+  "team": "HOU",
+  "player": "Amen Thompson",
+  "pts": 10,
+  "reb": 4,
+  "ast": 5
+ },
+ {
+  "team": "HOU",
+  "player": "Tari Eason",
+  "pts": 15,
+  "reb": 5,
+  "ast": 3
+ },
+ {
+  "team": "HOU",
+  "player": "Reed Sheppard",
+  "pts": 13,
+  "reb": 3,
+  "ast": 4
+ },
+ {
+  "team": "HOU",
+  "player": "Bruce Thornton",
+  "pts": 10,
+  "reb": 0,
+  "ast": 0
+ },
+ {
+  "team": "HOU",
+  "player": "Marcus Smart",
+  "pts": 7,
+  "reb": 1,
+  "ast": 5
+ },
+ {
+  "team": "HOU",
+  "player": "Clint Capela",
+  "pts": 4,
+  "reb": 6,
+  "ast": 0
+ },
+ {
+  "team": "HOU",
+  "player": "Steven Adams",
+  "pts": 2,
+  "reb": 5,
+  "ast": 1
+ },
+ {
+  "team": "HOU",
+  "player": "Bogdan Bogdanovic",
+  "pts": 0,
+  "reb": 0,
+  "ast": 0
+ },
+ {
+  "team": "HOU",
+  "player": "Jae'Sean Tate",
+  "pts": 0,
+  "reb": 1,
+  "ast": 0
+ },
+ {
+  "team": "HOU",
+  "player": "Isaiah Crawford",
+  "pts": 0,
+  "reb": 1,
+  "ast": 0
+ },
+ {
+  "team": "SAS",
+  "player": "Victor Wembanyama",
+  "pts": 26,
+  "reb": 16,
+  "ast": 3
+ },
+ {
+  "team": "SAS",
+  "player": "Stephon Castle",
+  "pts": 21,
+  "reb": 2,
+  "ast": 8
+ },
+ {
+  "team": "SAS",
+  "player": "Dylan Harper",
+  "pts": 17,
+  "reb": 4,
+  "ast": 7
+ },
+ {
+  "team": "SAS",
+  "player": "Devin Vassell",
+  "pts": 13,
+  "reb": 2,
+  "ast": 3
+ },
+ {
+  "team": "SAS",
+  "player": "Julian Champagnie",
+  "pts": 6,
+  "reb": 7,
+  "ast": 2
+ },
+ {
+  "team": "SAS",
+  "player": "Carter Bryant",
+  "pts": 10,
+  "reb": 2,
+  "ast": 0
+ },
+ {
+  "team": "SAS",
+  "player": "Tarris Reed Jr.",
+  "pts": 6,
+  "reb": 8,
+  "ast": 0
+ },
+ {
+  "team": "SAS",
+  "player": "Jordan McLaughlin",
+  "pts": 4,
+  "reb": 6,
+  "ast": 2
+ },
+ {
+  "team": "SAS",
+  "player": "Ja'Kobi Gillespie",
+  "pts": 3,
+  "reb": 0,
+  "ast": 0
+ },
+ {
+  "team": "SAS",
+  "player": "Harrison Barnes",
+  "pts": 0,
+  "reb": 0,
+  "ast": 0
+ },
+ {
+  "team": "SAS",
+  "player": "David Jones Garcia",
+  "pts": 0,
+  "reb": 1,
+  "ast": 0
+ },
+ {
+  "team": "SAS",
+  "player": "Maliq Brown",
+  "pts": 0,
+  "reb": 1,
+  "ast": 0
+ },
+ {
+  "team": "TOR",
+  "player": "Jakob Poeltl",
+  "pts": 24,
+  "reb": 4,
+  "ast": 1
+ },
+ {
+  "team": "TOR",
+  "player": "RJ Barrett",
+  "pts": 17,
+  "reb": 4,
+  "ast": 2
+ },
+ {
+  "team": "TOR",
+  "player": "Scottie Barnes",
+  "pts": 15,
+  "reb": 4,
+  "ast": 3
+ },
+ {
+  "team": "TOR",
+  "player": "Immanuel Quickley",
+  "pts": 9,
+  "reb": 5,
+  "ast": 6
+ },
+ {
+  "team": "TOR",
+  "player": "Allen Graves",
+  "pts": 4,
+  "reb": 7,
+  "ast": 0
+ },
+ {
+  "team": "TOR",
+  "player": "Jakobe Walter",
+  "pts": 12,
+  "reb": 2,
+  "ast": 4
+ },
+ {
+  "team": "TOR",
+  "player": "Malachi Smith",
+  "pts": 6,
+  "reb": 1,
+  "ast": 0
+ },
+ {
+  "team": "TOR",
+  "player": "Jamal Shead",
+  "pts": 3,
+  "reb": 3,
+  "ast": 8
+ },
+ {
+  "team": "TOR",
+  "player": "Alijah Martin",
+  "pts": 3,
+  "reb": 4,
+  "ast": 0
+ },
+ {
+  "team": "TOR",
+  "player": "Kyle Anderson",
+  "pts": 0,
+  "reb": 1,
+  "ast": 0
+ },
+ {
+  "team": "TOR",
+  "player": "Nate Bittle",
+  "pts": 0,
+  "reb": 3,
+  "ast": 1
+ }
+]
