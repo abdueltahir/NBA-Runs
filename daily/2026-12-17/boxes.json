@@ -1,0 +1,261 @@
+[
+ {
+  "team": "DAL",
+  "player": "Cooper Flagg",
+  "pts": 19,
+  "reb": 13,
+  "ast": 13
+ },
+ {
+  "team": "DAL",
+  "player": "Daniel Gafford",
+  "pts": 18,
+  "reb": 8,
+  "ast": 0
+ },
+ {
+  "team": "DAL",
+  "player": "Zaccharie Risacher",
+  "pts": 12,
+  "reb": 3,
+  "ast": 1
+ },
+ {
+  "team": "DAL",
+  "player": "Morez Johnson",
+  "pts": 3,
+  "reb": 2,
+  "ast": 1
+ },
+ {
+  "team": "DAL",
+  "player": "Caleb Martin",
+  "pts": 2,
+  "reb": 3,
+  "ast": 3
+ },
+ {
+  "team": "DAL",
+  "player": "Santi Aldama",
+  "pts": 23,
+  "reb": 9,
+  "ast": 5
+ },
+ {
+  "team": "DAL",
+  "player": "Naji Marshall",
+  "pts": 15,
+  "reb": 4,
+  "ast": 1
+ },
+ {
+  "team": "DAL",
+  "player": "Walter Clayton Jr.",
+  "pts": 11,
+  "reb": 1,
+  "ast": 4
+ },
+ {
+  "team": "DAL",
+  "player": "Max Christie",
+  "pts": 3,
+  "reb": 1,
+  "ast": 0
+ },
+ {
+  "team": "DAL",
+  "player": "Moussa Cisse",
+  "pts": 2,
+  "reb": 9,
+  "ast": 0
+ },
+ {
+  "team": "DAL",
+  "player": "Marcus Sasser",
+  "pts": 0,
+  "reb": 0,
+  "ast": 0
+ },
+ {
+  "team": "PHI",
+  "player": "Tyrese Maxey",
+  "pts": 31,
+  "reb": 2,
+  "ast": 4
+ },
+ {
+  "team": "PHI",
+  "player": "Joel Embiid",
+  "pts": 30,
+  "reb": 3,
+  "ast": 1
+ },
+ {
+  "team": "PHI",
+  "player": "LeBron James",
+  "pts": 21,
+  "reb": 7,
+  "ast": 6
+ },
+ {
+  "team": "PHI",
+  "player": "VJ Edgecombe",
+  "pts": 16,
+  "reb": 5,
+  "ast": 4
+ },
+ {
+  "team": "PHI",
+  "player": "Jaylen Brown",
+  "pts": 6,
+  "reb": 3,
+  "ast": 2
+ },
+ {
+  "team": "PHI",
+  "player": "Dean Wade",
+  "pts": 3,
+  "reb": 5,
+  "ast": 4
+ },
+ {
+  "team": "PHI",
+  "player": "Dominick Barlow",
+  "pts": 2,
+  "reb": 4,
+  "ast": 0
+ },
+ {
+  "team": "PHI",
+  "player": "Anfernee Simons",
+  "pts": 2,
+  "reb": 1,
+  "ast": 0
+ },
+ {
+  "team": "PHI",
+  "player": "Kentavious Caldwell-Pope",
+  "pts": 0,
+  "reb": 1,
+  "ast": 2
+ },
+ {
+  "team": "POR",
+  "player": "Deni Avdija",
+  "pts": 22,
+  "reb": 10,
+  "ast": 7
+ },
+ {
+  "team": "POR",
+  "player": "Ja Morant",
+  "pts": 21,
+  "reb": 5,
+  "ast": 13
+ },
+ {
+  "team": "POR",
+  "player": "Toumani Camara",
+  "pts": 18,
+  "reb": 6,
+  "ast": 0
+ },
+ {
+  "team": "POR",
+  "player": "Jayson Kent",
+  "pts": 14,
+  "reb": 4,
+  "ast": 1
+ },
+ {
+  "team": "POR",
+  "player": "Donovan Clingan",
+  "pts": 9,
+  "reb": 9,
+  "ast": 3
+ },
+ {
+  "team": "POR",
+  "player": "Robert Williams III",
+  "pts": 10,
+  "reb": 7,
+  "ast": 1
+ },
+ {
+  "team": "POR",
+  "player": "Sidy Cissoko",
+  "pts": 8,
+  "reb": 4,
+  "ast": 0
+ },
+ {
+  "team": "POR",
+  "player": "Scoot Henderson",
+  "pts": 6,
+  "reb": 1,
+  "ast": 4
+ },
+ {
+  "team": "DEN",
+  "player": "Cameron Johnson",
+  "pts": 8,
+  "reb": 3,
+  "ast": 1
+ },
+ {
+  "team": "DEN",
+  "player": "Trevon Brazile",
+  "pts": 11,
+  "reb": 9,
+  "ast": 0
+ },
+ {
+  "team": "DEN",
+  "player": "Nikola Jokic",
+  "pts": 29,
+  "reb": 11,
+  "ast": 9
+ },
+ {
+  "team": "DEN",
+  "player": "Jamal Murray",
+  "pts": 33,
+  "reb": 5,
+  "ast": 10
+ },
+ {
+  "team": "DEN",
+  "player": "Christian Braun",
+  "pts": 6,
+  "reb": 3,
+  "ast": 3
+ },
+ {
+  "team": "DEN",
+  "player": "Marvin Bagley III",
+  "pts": 6,
+  "reb": 5,
+  "ast": 0
+ },
+ {
+  "team": "DEN",
+  "player": "DeMar DeRozan",
+  "pts": 12,
+  "reb": 4,
+  "ast": 4
+ },
+ {
+  "team": "DEN",
+  "player": "Julian Strawther",
+  "pts": 10,
+  "reb": 1,
+  "ast": 2
+ },
+ {
+  "team": "DEN",
+  "player": "Ryan Nembhard",
+  "pts": 0,
+  "reb": 2,
+  "ast": 2
+ }
+]
