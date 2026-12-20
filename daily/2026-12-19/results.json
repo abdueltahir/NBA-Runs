@@ -1,0 +1,26 @@
+[
+ {
+  "away": "Portland Trail Blazers",
+  "home": "Charlotte Hornets",
+  "away_pts": 119,
+  "home_pts": 108
+ },
+ {
+  "away": "Orlando Magic",
+  "home": "Atlanta Hawks",
+  "away_pts": 91,
+  "home_pts": 99
+ },
+ {
+  "away": "Chicago Bulls",
+  "home": "Dallas Mavericks",
+  "away_pts": 107,
+  "home_pts": 128
+ },
+ {
+  "away": "Los Angeles Lakers",
+  "home": "Denver Nuggets",
+  "away_pts": 114,
+  "home_pts": 106
+ }
+]

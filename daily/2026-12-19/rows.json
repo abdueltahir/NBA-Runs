@@ -8,8 +8,8 @@
   "pick": "POR",
   "prob": 0.637,
   "market_prob": null,
-  "outcome": "pending",
-  "result": "",
+  "outcome": "hit",
+  "result": "POR 119–CHA 108",
   "grade": "",
   "note": "spread +4.5 (home)"
  },
@@ -22,10 +22,10 @@
   "pick": "POR",
   "prob": 0.604,
   "market_prob": 0.637,
-  "outcome": "pending",
-  "result": "",
+  "outcome": "hit",
+  "result": "POR 119–CHA 108",
   "grade": "",
-  "note": "proj POR 107.7\u2013CHA 104.3"
+  "note": "proj POR 107.7–CHA 104.3"
  },
  {
   "id": "2026-12-19|ats|v3|POR@CHA|CHA +4.5",
@@ -36,9 +36,9 @@
   "pick": "CHA +4.5",
   "prob": 0.534,
   "market_prob": 0.5,
-  "outcome": "pending",
-  "result": "",
-  "grade": "",
+  "outcome": "miss",
+  "result": "POR 119–CHA 108",
+  "grade": "covered by -6.5; process: model can't see CHA's back-to-back or Knueppel out, and the line had moved toward POR. Judgment passed it (correct). Game went to OT.",
   "note": "lean: residual +1.10 pts",
   "line": 4.5,
   "edge_pts": 1.1
@@ -52,9 +52,9 @@
   "pick": "pass",
   "prob": null,
   "market_prob": null,
-  "outcome": "pending",
-  "result": "",
-  "grade": "",
+  "outcome": "ungraded",
+  "result": "POR 119–CHA 108",
+  "grade": "home ATS margin -6.5",
   "note": "v3 lean CHA +4.5 (resid +1.10), below small-play size, passed: CHA is on a back-to-back after an emotional win over OKC, Knueppel (out) helped build its numbers, and the line has moved toward POR (-3.5 -> -4.5) even with Lillard already out, so the market has seen more than the model."
  },
  {
@@ -66,8 +66,8 @@
   "pick": "ATL",
   "prob": 0.637,
   "market_prob": null,
-  "outcome": "pending",
-  "result": "",
+  "outcome": "hit",
+  "result": "ORL 91–ATL 99",
   "grade": "",
   "note": "spread -4.5 (home)"
  },
@@ -80,10 +80,10 @@
   "pick": "ATL",
   "prob": 0.635,
   "market_prob": 0.637,
-  "outcome": "pending",
-  "result": "",
+  "outcome": "hit",
+  "result": "ORL 91–ATL 99",
   "grade": "",
-  "note": "proj ORL 105.5\u2013ATL 110.0"
+  "note": "proj ORL 105.5–ATL 110.0"
  },
  {
   "id": "2026-12-19|winner|market|CHI@DAL|DAL",
@@ -94,8 +94,8 @@
   "pick": "DAL",
   "prob": 0.68,
   "market_prob": null,
-  "outcome": "pending",
-  "result": "",
+  "outcome": "hit",
+  "result": "CHI 107–DAL 128",
   "grade": "",
   "note": "spread -6 (home)"
  },
@@ -108,10 +108,10 @@
   "pick": "DAL",
   "prob": 0.687,
   "market_prob": 0.68,
-  "outcome": "pending",
-  "result": "",
+  "outcome": "hit",
+  "result": "CHI 107–DAL 128",
   "grade": "",
-  "note": "proj CHI 110.4\u2013DAL 116.6"
+  "note": "proj CHI 110.4–DAL 116.6"
  },
  {
   "id": "2026-12-19|winner|market|LAL@DEN|DEN",
@@ -122,8 +122,8 @@
   "pick": "DEN",
   "prob": 0.666,
   "market_prob": null,
-  "outcome": "pending",
-  "result": "",
+  "outcome": "miss",
+  "result": "LAL 114–DEN 106",
   "grade": "",
   "note": "spread -5.5 (home)"
  },
@@ -136,10 +136,10 @@
   "pick": "DEN",
   "prob": 0.679,
   "market_prob": 0.666,
-  "outcome": "pending",
-  "result": "",
+  "outcome": "miss",
+  "result": "LAL 114–DEN 106",
   "grade": "",
-  "note": "proj LAL 113.8\u2013DEN 119.7"
+  "note": "proj LAL 113.8–DEN 119.7"
  },
  {
   "id": "2026-12-19|top_performer|top_perf_v2|CHI@DAL|Cooper Flagg (DAL)",
@@ -150,24 +150,24 @@
   "pick": "Cooper Flagg (DAL)",
   "prob": 0.86,
   "market_prob": null,
-  "outcome": "pending",
-  "result": "",
+  "outcome": "hit",
+  "result": "Cooper Flagg 48/7/8 = 68.75; top Cooper Flagg 68.75",
   "grade": "",
   "note": "PICK: proj 45.8 vs Daniel Gafford 21.2 (gap 24.6)",
   "tier": "PICK"
  },
  {
-  "id": "2026-12-19|top_performer|top_perf_v2|LAL@DEN|Nikola Joki\u0107 (DEN)",
+  "id": "2026-12-19|top_performer|top_perf_v2|LAL@DEN|Nikola Jokić (DEN)",
   "date": "2026-12-19",
   "model": "top_perf_v2",
   "market": "top_performer",
   "game": "LAL@DEN",
-  "pick": "Nikola Joki\u0107 (DEN)",
+  "pick": "Nikola Jokić (DEN)",
   "prob": 0.72,
   "market_prob": null,
-  "outcome": "pending",
-  "result": "",
-  "grade": "",
+  "outcome": "miss",
+  "result": "Nikola Jokić 18/4/7 = 33.50; top Jamal Murray 52.75",
+  "grade": "lean miss; luck: Jokic off night (18/4/7) while Murray had 29/7/10",
   "note": "lean: proj 50.5 vs Jamal Murray 39.3 (gap 11.2)",
   "tier": "lean"
  },
@@ -180,9 +180,9 @@
   "pick": "Deni Avdija (POR)",
   "prob": 0.72,
   "market_prob": null,
-  "outcome": "pending",
-  "result": "",
-  "grade": "",
+  "outcome": "miss",
+  "result": "Deni Avdija 16/12/9 = 44.50; top Ja Morant 45.25",
+  "grade": "close (within 3); lean miss by 0.75, luck: Morant 31 pts edged Avdija's 16/12/9",
   "note": "lean: proj 42.3 vs Ja Morant 29.6 (gap 12.7)",
   "tier": "lean"
  }
