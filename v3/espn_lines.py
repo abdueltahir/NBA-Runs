@@ -11,7 +11,8 @@ and, once every game is final, daily/<date>/results.json in the format v3/ledger
 (an existing results.json is left alone).
 
 Spread sign follows the ledger: home_spread < 0 means the home team is favored.
-"close" is ESPN's closing number after tip; for games not started yet it is the current line,
+"close" is ESPN's closing number (DraftKings); finished games drop odds from the scoreboard, so those
+come from the game summary's pickcenter. For games not started yet "close" is the current line,
 so a pre-tip run gives "latest seen" and the morning-after run overwrites it with the true close.
 Runs daily in GitHub Actions (.github/workflows/lines.yml), which can reach ESPN.
 """
@@ -24,6 +25,7 @@ sys.path.insert(0, str(ROOT / "v3"))
 from teams import ABBR  # noqa: E402
 
 URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates={}"
+SUMMARY = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event={}"
 ALIAS = {"LA Clippers": "Los Angeles Clippers", "LA Lakers": "Los Angeles Lakers"}
 
 
@@ -53,7 +55,22 @@ def team_name(c):
     return ALIAS.get(n, n)
 
 
-def parse(sb, fetched_at):
+def get(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "nba-runs/1.0"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.load(r)
+
+
+def summary_odds(event_id):
+    """Finished games drop odds from the scoreboard; the game summary's pickcenter keeps open + close."""
+    try:
+        return (get(SUMMARY.format(event_id)).get("pickcenter") or [{}])[0]
+    except Exception as e:  # network or schema problem: leave the lines empty rather than fail the run
+        print(f"summary {event_id}: {e}", file=sys.stderr)
+        return {}
+
+
+def parse(sb, fetched_at, fetch_missing=True):
     out = []
     for ev in sb.get("events", []):
         comp = (ev.get("competitions") or [{}])[0]
@@ -66,6 +83,8 @@ def parse(sb, fetched_at):
             continue
         state = dig(comp, "status", "type", "state") or dig(ev, "status", "type", "state") or ""
         o = (comp.get("odds") or [{}])[0]
+        if not o and fetch_missing and ev.get("id"):
+            o = summary_odds(ev["id"])
         cur_spread = num(o.get("spread"))
         row = dict(game=f"{ABBR[away]}@{ABBR[home]}", away=away, home=home, state=state,
                    away_pts=None, home_pts=None, provider=dig(o, "provider", "name"),
@@ -94,12 +113,7 @@ def parse(sb, fetched_at):
 
 def main(day, path=None):
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
-    if path:
-        sb = json.loads(Path(path).read_text())
-    else:
-        req = urllib.request.Request(URL.format(day.replace("-", "")), headers={"User-Agent": "nba-runs/1.0"})
-        with urllib.request.urlopen(req, timeout=30) as r:
-            sb = json.load(r)
+    sb = json.loads(Path(path).read_text()) if path else get(URL.format(day.replace("-", "")))
     rows = parse(sb, now)
     if not rows:
         print(f"{day}: no games")
