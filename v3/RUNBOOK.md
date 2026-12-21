@@ -63,6 +63,8 @@ Grade notes for misses: say whether process or luck (e.g., "line moved 3 pts aft
 - python v3/backtest_scorecard.py -> v3/backtest_scorecard.md: walk-forward with 2025-26 as a FROZEN HOLDOUT.
   Test any model change on 2017-25 (model.DEV_SEASONS) first; look at the holdout once, only for a change that already won.
   About 15 variants have been tried, so require p < 0.0033 (0.05/15), not 0.05.
+- v3 winner is a market check, not a model (decided 2026-12-21): backtest log loss is slightly worse than the
+  no-vig market. Keep logging it; the report shows one "v3 winner check" line instead of ranking it.
 - Report marks: ✅ only when the whole 95% range is above the baseline; ↑ = ahead but not proven.
 - Early-season rule, registered 2026-12-21 (do not edit mid-season): v3 ATS leans while either team has < 15 GP
   (rows carry gp_min/early). Graded separately as "v3 ATS early" in the scorecard; treat it as unproven.

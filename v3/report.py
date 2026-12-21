@@ -37,7 +37,9 @@ def rate(h, m): return 100 * h / (h + m) if h + m else 0.0
 
 
 def categories(rows):
-    """Active models only. Each: (label, rows, baseline %, baseline label)."""
+    """Active models only. Each: (label, rows, baseline %, baseline label).
+    v3 winner is not ranked (2026-12-21): the backtest shows it is slightly worse than the market's odds,
+    so it is reported as a market check only (see winner_check)."""
     by = lambda f: [r for r in rows if f(r)]
     v3ats = by(lambda r: r["model"] == "v3" and r["market"] == "ats")
     mkt = by(lambda r: r["model"] == "market" and r["market"] == "winner")
@@ -45,10 +47,22 @@ def categories(rows):
     return [
         ("Top perf PICK", by(lambda r: r["model"] == "top_perf_v2" and r.get("tier") == "PICK"), 80, "target"),
         ("Top perf lean", by(lambda r: r["model"] == "top_perf_v2" and r.get("tier") == "lean"), 76, "backtest"),
-        ("v3 winner", by(lambda r: r["model"] == "v3" and r["market"] == "winner"), rate(mh, mm), "market"),
         ("v3 ATS lean", v3ats, 52.4, "break-even"),
         ("Judgment ATS", by(lambda r: r["model"] == "judgment" and r["market"] == "ats"), 52.4, "break-even"),
     ]
+
+
+def winner_check(rows):
+    """One line: how often v3 picks a different winner than the market, and how those games went."""
+    mk = {(r["date"], r["game"]): r["pick"] for r in rows if r["model"] == "market" and r["market"] == "winner"
+          and r["outcome"] in ("hit", "miss")}
+    v3 = [r for r in rows if r["model"] == "v3" and r["market"] == "winner" and (r["date"], r["game"]) in mk
+          and r["outcome"] in ("hit", "miss")]
+    if not v3:
+        return ""
+    dis = [r for r in v3 if r["pick"] != mk[(r["date"], r["game"])]]
+    h, m = wl(dis)
+    return f"  v3 winner check: differs from market in {len(dis)}/{len(v3)}" + (f", {h}-{m}" if dis else "")
 
 
 def main(day, ledger=None):
@@ -112,6 +126,11 @@ def main(day, ledger=None):
     if ph + pm:
         out.append(f"  Leans judgment passed: {ph}-{pm} ATS (" + (
             f"passing cost {ph - pm} net wins)" if ph > pm else f"passing saved {pm - ph} net losses)"))
+
+    # v3 winner: a check against the market, not a model
+    wc = winner_check(graded)
+    if wc:
+        out.append(wc)
 
     # closing line value: did the line move our way after we logged the pick?
     import scorecard  # lazy: scorecard imports categories() from this module

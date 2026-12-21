@@ -135,6 +135,10 @@ def model_table(rows):
     cats = categories(rows)
     early, late = early_split(rows)
     cats.append(("v3 ATS early (GP<15)", early, 52.4, "break-even"))
+    mk = [r for r in rows if r["model"] == "market" and r["market"] == "winner"]
+    mh = hits(graded(mk))
+    cats.append(("v3 winner (market check only)", [r for r in rows if r["model"] == "v3" and r["market"] == "winner"],
+                 100 * mh / max(len(graded(mk)), 1), "market"))
     for label, rs, base, blabel in cats:
         g = graded(rs)
         n, h = len(g), hits(g)
