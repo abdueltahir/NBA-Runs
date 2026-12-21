@@ -30,6 +30,10 @@ STATS = b2.DIFF_STATS
 K = 12.0      # games of weight given to the prior
 RHO = 0.65    # how much of last season's edge persists (roster churn, aging)
 SIGMA = 12.0  # sd of margin around expectation; re-estimated in fit()
+# Frozen holdout: 2025-26 (season 2026) is only scored once a change has already won on 2017-25.
+# Never pick thresholds, features or K/RHO by looking at it (see v3/backtest_scorecard.py).
+DEV_SEASONS = list(range(2017, 2026))
+HOLDOUT_SEASON = 2026
 CTX = ["rest_diff", "b2b_home", "b2b_away", "gp_min", "spread", "total"]
 
 

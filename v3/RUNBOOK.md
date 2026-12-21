@@ -18,11 +18,16 @@ datasets/ledger + datasets/backtest = file datasets the page reads (re-upload as
 (Fallback if the repo is unreachable: ArtifactData get code/v3_bundle and split on '=== FILE: <path> ===' lines.)
 
 ## Commit (end of every run)
-git add daily/ && git commit -m "Daily run <date>" && git -c push.negotiate=true push origin main
+git add daily/ && git commit -m "Daily run <date>" && git pull --rebase origin main && git -c push.negotiate=true push origin main
+(pull first: the "lines and scorecard" GitHub Action also commits daily/<date>/lines.json to main twice a day.)
 (daily/<date>/report.txt must be in this commit: pushing it sends the ntfy phone notification.)
 
 ## Grade
-For each date with pending rows: get final scores (WebSearch "NBA scores <date>", ESPN/CBS recaps).
+Closing lines + finals come from ESPN automatically: .github/workflows/lines.yml runs v3/espn_lines.py at ~6:45 PM ET
+(today, pre-tip lines) and ~6 AM ET (yesterday, closing lines + finals) and commits daily/<date>/lines.json and
+results.json. After `git pull`, if results.json exists, skip straight to the grade command. If the Action didn't run,
+save the ESPN scoreboard JSON from the browser and run python v3/espn_lines.py <date> <saved.json> (same output).
+Fallback for each date with pending rows: get final scores (WebSearch "NBA scores <date>", ESPN/CBS recaps).
 Write daily/<date>/results.json [{away, home, away_pts, home_pts}] using full team names
 (ledger game tags are ABBR, e.g. CHA@DET). Run: python v3/ledger.py grade daily/<date>/rows.json daily/<date>/results.json
 Older hand-logged top_perf_v1/v1.1 rows are already graded. First-basket picks are RETIRED (2026-11-13; archived in
@@ -39,7 +44,7 @@ Grade notes for misses: say whether process or luck (e.g., "line moved 3 pts aft
    Search for each URL first (WebFetch needs it surfaced by WebSearch). Check GP == W+L.
    teams.csv columns: TEAM,GP,W,L,PTS,OPP_PTS,FG_PCT,FG3_PCT,FT_PCT,FG3A,FTA,OREB,DREB,REB,AST
 3. Injuries/rest: search "NBA injury report <date>", team news. Back-to-back = played yesterday.
-4. games.json: [{away, home, home_spread (- = home fav), total, tip, rest_away, rest_home,
+4. games.json: [{away, home, home_spread (- = home fav), total, home_ml, away_ml (American odds at pick time), tip, rest_away, rest_home,
    judgment_adj (pts, + = home; only for news NOT already in the line), notes, final_ats (team name or "pass"), final_reason}]
 5. python v3/predict.py daily/<date>/teams.csv daily/<date>/games.json daily/<date>/predictions.csv
 6. python v3/ledger.py log <date> daily/<date>/predictions.csv daily/<date>/games.json
@@ -51,6 +56,17 @@ Grade notes for misses: say whether process or luck (e.g., "line moved 3 pts aft
    PICK = gap >= 14 between the #1 and #2 projected (backtest 83%, target 80%); lean = 10-14 (tracked, not counted).
    Report PICKs with the runner-up and any questionable player that changes the gap.
 
+## Scorecard (rigor)
+- python v3/scorecard.py -> daily/scorecard.md (+ .json): live record per model with 95% ranges, p-value vs baseline,
+  picks needed to prove it, calibration, v3 winner vs market (spread-implied and no-vig moneyline), CLV, early rule.
+  Run it after `assemble` every day and commit it with the daily run. The Action also refreshes it.
+- python v3/backtest_scorecard.py -> v3/backtest_scorecard.md: walk-forward with 2025-26 as a FROZEN HOLDOUT.
+  Test any model change on 2017-25 (model.DEV_SEASONS) first; look at the holdout once, only for a change that already won.
+  About 15 variants have been tried, so require p < 0.0033 (0.05/15), not 0.05.
+- Report marks: ✅ only when the whole 95% range is above the baseline; ↑ = ahead but not proven.
+- Early-season rule, registered 2026-12-21 (do not edit mid-season): v3 ATS leans while either team has < 15 GP
+  (rows carry gp_min/early). Graded separately as "v3 ATS early" in the scorecard; treat it as unproven.
+
 ## Judgment rules (Claude has final say; log every override with a reason)
 - Market line is the anchor. v3 only flags ATS leans: |residual| >= 1.0 lean, >= 1.5 small play.
   Backtest 2017-26: 53.6% ATS on 1,233 lean games (+2.3% ROI at -110), not statistically proven. Totals: no model edge.
@@ -59,7 +75,7 @@ Grade notes for misses: say whether process or luck (e.g., "line moved 3 pts aft
 - Never bet a lean against fresh injury news the line already moved on. Small plays only; most nights = pass.
 
 ## Publish
-1. python v3/ledger.py assemble daily/ledger.json daily/*/rows.json
+1. python v3/ledger.py assemble daily/ledger.json daily/*/rows.json && python v3/scorecard.py > /dev/null
 2. ArtifactData batch: set ledger_days/<date> {rows} for each changed date (pin if_version).
 3. Artifact publish asset:true url=<dashboard> file_path=daily/ledger.json -> new /_blob url;
    ArtifactData update datasets/ledger {source:{kind:file,url,name:"ledger.json"}, updated:{at,by:"Claude"}}.

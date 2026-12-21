@@ -1,0 +1,51 @@
+# Capture opening/closing lines and final scores from ESPN, and refresh the live scorecard.
+# Runs on GitHub's servers (they can reach ESPN; the Claude workspace can't).
+#   ~6:45 PM ET : today's slate, latest pre-tip lines (stand-in close if the morning run fails)
+#   ~6:00 AM ET : yesterday's slate, true closing lines + finals (writes results.json for grading)
+# Each run commits daily/<date>/lines.json (and results.json / scorecard.md when they change).
+name: lines and scorecard
+on:
+  schedule:
+    - cron: '45 23 * * *'
+    - cron: '0 11 * * *'
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Slate date to fetch (YYYY-MM-DD, US Eastern); blank = automatic'
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: lines
+  cancel-in-progress: false
+jobs:
+  lines:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pick the slate date
+        id: d
+        env:
+          DATE_IN: ${{ github.event.inputs.date }}
+          SCHED: ${{ github.event.schedule }}
+        run: |
+          if [ -n "$DATE_IN" ]; then d="$DATE_IN"
+          elif [ "$SCHED" = "0 11 * * *" ]; then d=$(TZ=America/New_York date -d yesterday +%F)
+          else d=$(TZ=America/New_York date +%F); fi
+          echo "date=$d" >> "$GITHUB_OUTPUT"
+      - name: Fetch ESPN lines and finals
+        run: python3 v3/espn_lines.py "${{ steps.d.outputs.date }}"
+      - name: Refresh live scorecard
+        run: python3 v3/scorecard.py > /dev/null
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add daily/
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "Lines ${{ steps.d.outputs.date }} (ESPN)"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1

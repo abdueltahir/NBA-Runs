@@ -11,6 +11,8 @@ from datetime import date as D, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "v3"))
+from stats import wilson  # noqa: E402
 MIN_N = 20   # below this a record is listed last as "small sample", not ranked
 
 
@@ -82,7 +84,7 @@ def main(day, ledger=None):
 
     # models, ranked
     out.append("")
-    out.append("MODELS (season | last night)")
+    out.append("MODELS (season, 95% range | last night)")
     cats = []
     for label, rs, base, blabel in categories(graded):
         h, m = wl(rs)
@@ -92,13 +94,16 @@ def main(day, ledger=None):
     cats.sort(key=lambda c: (not c[0], -c[5]))
     rank = 0
     for ok, edge, label, h, m, p, base, blabel, lh, lm in cats:
-        mark = "✅" if edge >= 1 else "➖" if edge > -1 else "⚠️"
+        lo, hi = wilson(h, h + m)
+        # ✅ only when the whole 95% range clears the baseline; ↑ = ahead but could still be luck
+        mark = "✅" if 100 * lo > base else "↑" if edge >= 1 else "➖" if edge > -1 else "⚠️"
         if ok:
             rank += 1; pre = f"{rank}."
         else:
             pre = "•"; mark = "(small sample)"
         ln = f"{lh}-{lm}" if lh + lm else "-"
-        out.append(f"{pre} {label} {h}-{m} {p:.0f}% {mark} vs {base:.3g}% {blabel} | {ln}")
+        rng = f" ({100 * lo:.0f}-{100 * hi:.0f})" if ok else ""
+        out.append(f"{pre} {label} {h}-{m} {p:.0f}%{rng} {mark} vs {base:.3g}% {blabel} | {ln}")
     # judgment passes: did skipping v3 leans dodge losses?
     jp = {r["game"] for r in graded if r["model"] == "judgment" and r["market"] == "ats_pass"}
     pv = [r for r in graded if r["model"] == "v3" and r["market"] == "ats" and r["game"] in jp
@@ -107,6 +112,14 @@ def main(day, ledger=None):
     if ph + pm:
         out.append(f"  Leans judgment passed: {ph}-{pm} ATS (" + (
             f"passing cost {ph - pm} net wins)" if ph > pm else f"passing saved {pm - ph} net losses)"))
+
+    # closing line value: did the line move our way after we logged the pick?
+    import scorecard  # lazy: scorecard imports categories() from this module
+    v = [scorecard.clv(r, c["close_home_spread"]) for r in graded
+         if r["model"] == "v3" and r["market"] == "ats" and r.get("line") is not None
+         for c in [scorecard.closing(r)] if c and c.get("close_home_spread") is not None]
+    if v:
+        out.append(f"  CLV v3 leans: {sum(v) / len(v):+.1f} pts avg, beat close {sum(x > 0 for x in v)}/{len(v)}")
 
     # last night's misses
     miss = [r for r in yest if r["outcome"] in ("miss", "close") and r["model"] in ("top_perf_v2", "v3", "judgment")
