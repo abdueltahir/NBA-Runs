@@ -64,10 +64,12 @@ Grade notes for misses: say whether process or luck (e.g., "line moved 3 pts aft
 3. Artifact publish asset:true url=<dashboard> file_path=daily/ledger.json -> new /_blob url;
    ArtifactData update datasets/ledger {source:{kind:file,url,name:"ledger.json"}, updated:{at,by:"Claude"}}.
 4. Check: ArtifactData get data/users/me doc check (re-read while "checking", max 5).
-5. Phone push (ntfy): write the report text to daily/<date>/report.txt BEFORE the commit. Line 1 = the title
-   (the phone banner, e.g. "NBA 12/6: PICKs Doncic (LAL), SGA (OKC). Spreads: all pass."), then the body (same content
-   as the user report, plain text, under ~1,500 characters). Committing it triggers .github/workflows/ntfy.yml, which runs
-   v3/notify.py to post it to the NTFY_TOPIC repo secret (the cloud workspace itself can't reach ntfy.sh).
-   Resend a day: GitHub Actions -> "ntfy daily report" -> Run workflow (date).
+5. Phone push (ntfy): python v3/report.py <date> > daily/<date>/report.txt BEFORE the commit (after step 1, so the
+   ledger is current). It prints the short format: title (phone banner), TONIGHT (PICKs + spread decision),
+   MODELS ranked by season hit rate vs baseline with last night's record, MISSES (luck/process). Only add, by hand,
+   at most 2 short lines under TONIGHT for news that changes a pick (e.g. "Skip GSW: Curry Q"). No prose paragraphs,
+   no source/verification notes (those go in notes.md); keep it under ~700 characters.
+   Committing it triggers .github/workflows/ntfy.yml, which runs v3/notify.py to post it to the NTFY_TOPIC repo secret
+   (the cloud workspace itself can't reach ntfy.sh). Resend a day: GitHub Actions -> "ntfy daily report" -> Run workflow (date).
 6. Send the user a short summary: yesterday's record (model vs market vs judgment, top performer v2 PICK record
    vs the 80% target), today's leans/plays and top-performer PICKs.
