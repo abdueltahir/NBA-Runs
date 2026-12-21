@@ -14,14 +14,8 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-ABBR = {"Atlanta Hawks": "ATL", "Boston Celtics": "BOS", "Brooklyn Nets": "BKN", "Charlotte Hornets": "CHA",
-        "Chicago Bulls": "CHI", "Cleveland Cavaliers": "CLE", "Dallas Mavericks": "DAL", "Denver Nuggets": "DEN",
-        "Detroit Pistons": "DET", "Golden State Warriors": "GSW", "Houston Rockets": "HOU", "Indiana Pacers": "IND",
-        "Los Angeles Clippers": "LAC", "Los Angeles Lakers": "LAL", "Memphis Grizzlies": "MEM", "Miami Heat": "MIA",
-        "Milwaukee Bucks": "MIL", "Minnesota Timberwolves": "MIN", "New Orleans Pelicans": "NOP", "New York Knicks": "NYK",
-        "Oklahoma City Thunder": "OKC", "Orlando Magic": "ORL", "Philadelphia 76ers": "PHI", "Phoenix Suns": "PHX",
-        "Portland Trail Blazers": "POR", "Sacramento Kings": "SAC", "San Antonio Spurs": "SAS", "Toronto Raptors": "TOR",
-        "Utah Jazz": "UTA", "Washington Wizards": "WAS"}
+sys.path.insert(0, str(ROOT / "v3"))
+from teams import ABBR  # noqa: E402
 
 
 def tag(away, home):
@@ -33,6 +27,15 @@ def row(date, model, market, game, pick, prob, mkt=None, note="", **extra):
                 pick=pick, prob=None if prob is None else round(float(prob), 3),
                 market_prob=None if mkt is None else round(float(mkt), 3),
                 outcome="pending", result="", grade="", note=note, **extra)
+
+
+EARLY_GP = 15   # pre-registered 2026-12-21: v3 ATS leans while either team has < 15 games played
+
+
+def early_fields(r):
+    if "gp_min" not in r or pd.isna(r.gp_min):
+        return {}
+    return dict(gp_min=int(r.gp_min), early=bool(r.gp_min < EARLY_GP))
 
 
 def log(date, pred_csv, games_json):
@@ -53,7 +56,7 @@ def log(date, pred_csv, games_json):
             side_line = r.home_spread if r.ats_side == r.home else -r.home_spread
             rows.append(row(date, "v3", "ats", gm, f"{ABBR[r.ats_side]} {side_line:+g}", r.ats_cover_p, 0.5,
                             note=f"{r.tier}: residual {r.model_resid_pts:+.2f} pts", line=r.home_spread,
-                            edge_pts=r.model_resid_pts))
+                            edge_pts=r.model_resid_pts, **early_fields(r)))
         fin = g.get("final_ats", "pass")
         if fin and fin != "pass":
             side_line = r.home_spread if fin == r.home else -r.home_spread

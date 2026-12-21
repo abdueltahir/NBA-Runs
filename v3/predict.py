@@ -2,7 +2,7 @@
 
 usage: python v3/predict.py <teams.csv> <games.json> <out.csv>
 teams.csv : TEAM,GP,W,L,PTS,OPP_PTS,FG_PCT,FG3_PCT,FT_PCT,FG3A,FTA,OREB,DREB,REB,AST[,TOV,STL,BLK]
-games.json: [{away, home, home_spread (betting sign: - = home fav), total,
+games.json: [{away, home, home_spread (betting sign: - = home fav), total, home_ml, away_ml,
               rest_away, rest_home, judgment_adj (pts, + = home), notes}]
 """
 import json, sqlite3, sys
@@ -81,7 +81,7 @@ def main(teams_csv, games_json, out_csv):
             mkt_home_p=round(mkt_p, 3), model_home_p=round(p_win_model, 3), final_home_p=round(p_win_final, 3),
             model_resid_pts=round(resid, 2), judgment_adj=adj, ats_side=side if tier != "pass" else "",
             ats_cover_p=round(max(p_cov_final, 1 - p_cov_final), 3), tier=tier,
-            flags="; ".join(f for f in flags if f), notes=gm.get("notes", "")))
+            gp_min=int(gp_min), flags="; ".join(f for f in flags if f), notes=gm.get("notes", "")))
     R = pd.DataFrame(rows)
     R.to_csv(out_csv, index=False)
     pd.set_option("display.width", 250); pd.set_option("display.max_colwidth", 50)
