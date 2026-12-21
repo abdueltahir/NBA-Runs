@@ -1,0 +1,16 @@
+NBA 12/21: PICKs Giannis, Dončić, Towns. Spreads: PLAY CHA +2.5.
+TONIGHT
+10 games, first tip 7:00 PM ET
+- Giannis MIA vs CHI (gap 15.9)
+- Dončić LAL vs IND (gap 17.6)
+- Towns NYK @CLE (gap 17.3)
+No SAS pick: Wembanyama out (line -15.5 to -11.5)
+Spreads: PLAY CHA +2.5 (passed v3 lean LAC +8.5, IND +9.5)
+
+MODELS (season, 95% range | last night)
+1. Top perf PICK 57-9 86% (76-93) ↑ vs 80% target | 4-0
+2. Top perf lean 58-18 76% (66-84) ➖ vs 76% backtest | -
+3. v3 ATS lean 25-18 58% (43-72) ↑ vs 52.4% break-even | 1-0
+• Judgment ATS 4-0 100% (small sample) vs 52.4% break-even | -
+  Leans judgment passed: 22-18 ATS (passing cost 4 net wins)
+  v3 winner check: differs from market in 1/300, 1-0
