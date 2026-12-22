@@ -1,0 +1,20 @@
+NBA 12/22: PICKs Flagg, SGA. Spreads: pass.
+TONIGHT
+3 games, first tip 7:00 PM ET
+- Flagg DAL @GSW (gap 25.8)
+- SGA OKC vs DET (gap 20.5)
+Spreads: pass
+GSW resting Curry/Green/Horford; line moved GSW -3.5 to DAL -2.5
+
+MODELS (season, 95% range | last night)
+1. Top perf PICK 60-9 87% (77-93) ↑ vs 80% target | 3-0
+2. Top perf lean 59-19 76% (65-84) ➖ vs 76% backtest | 1-1
+3. v3 ATS lean 27-19 59% (44-72) ↑ vs 52.4% break-even | 2-1
+• Judgment ATS 5-0 100% (small sample) vs 52.4% break-even | 1-0
+  Leans judgment passed: 23-19 ATS (passing cost 4 net wins)
+  v3 winner check: differs from market in 1/310, 1-0
+  CLV v3 leans: -0.7 pts avg, beat close 1/3
+
+MISSES 12/21
+- LAC +8.5 ATS: luck
+- Randle lean: luck
