@@ -15,7 +15,7 @@
   "open_away_ml": -119.0,
   "close_home_ml": 104.0,
   "close_away_ml": -124.0,
-  "fetched_at": "2026-12-22T04:18Z"
+  "fetched_at": "2026-12-22T17:48Z"
  },
  {
   "game": "NYK@CLE",
@@ -33,7 +33,7 @@
   "open_away_ml": 120.0,
   "close_home_ml": -140.0,
   "close_away_ml": 118.0,
-  "fetched_at": "2026-12-22T04:18Z"
+  "fetched_at": "2026-12-22T17:48Z"
  },
  {
   "game": "SAC@ORL",
@@ -51,7 +51,7 @@
   "open_away_ml": 408.0,
   "close_home_ml": -518.0,
   "close_away_ml": 394.0,
-  "fetched_at": "2026-12-22T04:18Z"
+  "fetched_at": "2026-12-22T17:48Z"
  },
  {
   "game": "POR@BKN",
@@ -69,7 +69,7 @@
   "open_away_ml": -207.0,
   "close_home_ml": 284.0,
   "close_away_ml": -355.0,
-  "fetched_at": "2026-12-22T04:18Z"
+  "fetched_at": "2026-12-22T17:48Z"
  },
  {
   "game": "CHI@MIA",
@@ -87,7 +87,7 @@
   "open_away_ml": 272.0,
   "close_home_ml": -281.0,
   "close_away_ml": 230.0,
-  "fetched_at": "2026-12-22T04:18Z"
+  "fetched_at": "2026-12-22T17:48Z"
  },
  {
   "game": "PHX@MIN",
@@ -105,7 +105,7 @@
   "open_away_ml": 254.0,
   "close_home_ml": -310.0,
   "close_away_ml": 251.0,
-  "fetched_at": "2026-12-22T04:18Z"
+  "fetched_at": "2026-12-22T17:48Z"
  },
  {
   "game": "MEM@NOP",
@@ -123,7 +123,7 @@
   "open_away_ml": -150.0,
   "close_home_ml": 142.0,
   "close_away_ml": -169.0,
-  "fetched_at": "2026-12-22T04:18Z"
+  "fetched_at": "2026-12-22T17:48Z"
  },
  {
   "game": "MIL@SAS",
@@ -141,15 +141,15 @@
   "open_away_ml": 557.0,
   "close_home_ml": -597.0,
   "close_away_ml": 443.0,
-  "fetched_at": "2026-12-22T04:18Z"
+  "fetched_at": "2026-12-22T17:48Z"
  },
  {
   "game": "IND@LAL",
   "away": "Indiana Pacers",
   "home": "Los Angeles Lakers",
-  "state": "in",
-  "away_pts": null,
-  "home_pts": null,
+  "state": "post",
+  "away_pts": 108,
+  "home_pts": 109,
   "provider": "Draft Kings",
   "open_home_spread": -10.5,
   "close_home_spread": -10.5,
@@ -159,15 +159,15 @@
   "open_away_ml": 317.0,
   "close_home_ml": -406.0,
   "close_away_ml": 319.0,
-  "fetched_at": "2026-12-22T04:18Z"
+  "fetched_at": "2026-12-22T17:48Z"
  },
  {
   "game": "DEN@LAC",
   "away": "Denver Nuggets",
   "home": "Los Angeles Clippers",
-  "state": "in",
-  "away_pts": null,
-  "home_pts": null,
+  "state": "post",
+  "away_pts": 126,
+  "home_pts": 88,
   "provider": "Draft Kings",
   "open_home_spread": 8.5,
   "close_home_spread": 10.5,
@@ -177,6 +177,6 @@
   "open_away_ml": -353.0,
   "close_home_ml": 331.0,
   "close_away_ml": -424.0,
-  "fetched_at": "2026-12-22T04:18Z"
+  "fetched_at": "2026-12-22T17:48Z"
  }
 ]
