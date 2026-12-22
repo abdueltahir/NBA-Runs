@@ -118,7 +118,28 @@
    "hits": 1
   }
  },
- "clv": {},
+ "clv": {
+  "v3 ATS lean": {
+   "n": 3,
+   "mean": -0.6666666666666666,
+   "ci": [
+    -2.3951924408797995,
+    1.0618591075464665
+   ],
+   "beat": 1,
+   "same": 0
+  },
+  "Judgment ATS": {
+   "n": 1,
+   "mean": 1.0,
+   "ci": [
+    null,
+    null
+   ],
+   "beat": 1,
+   "same": 0
+  }
+ },
  "early_rule": {
   "Early (GP<15)": {
    "hits": 7,

@@ -30,8 +30,8 @@ When v3 picks a different winner than the market: 1-0 (100.0%, 95% range 20.7%â€
 
 CLV = points between the line we logged and the closing line, from our side. Consistently positive CLV is the fastest sign of a real edge (hundreds of picks instead of thousands).
 
-- v3 ATS lean: no closing lines yet (they start with v3/espn_lines.py runs).
-- Judgment ATS: no closing lines yet (they start with v3/espn_lines.py runs).
+- v3 ATS lean: 3 picks, average CLV -0.67 pts, 95% range -2.40 to +1.06; beat the close 1, matched 0, worse 2.
+- Judgment ATS: 1 picks, average CLV +1.00 pts; beat the close 1, matched 0, worse 0.
 
 ## Early-season rule
 
