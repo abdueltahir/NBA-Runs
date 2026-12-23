@@ -6,7 +6,7 @@
   "state": "post",
   "away_pts": 102,
   "home_pts": 109,
-  "provider": "DraftKings",
+  "provider": "Draft Kings",
   "open_home_spread": 1.5,
   "close_home_spread": 1.5,
   "open_total": 218.5,
@@ -15,7 +15,7 @@
   "open_away_ml": -114.0,
   "close_home_ml": 102.0,
   "close_away_ml": -121.0,
-  "fetched_at": "2026-12-23T03:40Z"
+  "fetched_at": "2026-12-23T17:42Z"
  },
  {
   "game": "DET@OKC",
@@ -24,7 +24,7 @@
   "state": "post",
   "away_pts": 127,
   "home_pts": 117,
-  "provider": "DraftKings",
+  "provider": "Draft Kings",
   "open_home_spread": 2.5,
   "close_home_spread": 1.5,
   "open_total": 217.5,
@@ -33,16 +33,16 @@
   "open_away_ml": -140.0,
   "close_home_ml": 102.0,
   "close_away_ml": -121.0,
-  "fetched_at": "2026-12-23T03:40Z"
+  "fetched_at": "2026-12-23T17:42Z"
  },
  {
   "game": "DAL@GSW",
   "away": "Dallas Mavericks",
   "home": "Golden State Warriors",
-  "state": "pre",
-  "away_pts": null,
-  "home_pts": null,
-  "provider": "DraftKings",
+  "state": "post",
+  "away_pts": 128,
+  "home_pts": 118,
+  "provider": "Draft Kings",
   "open_home_spread": -3.5,
   "close_home_spread": 3.5,
   "open_total": 225.5,
@@ -51,6 +51,6 @@
   "open_away_ml": 123.0,
   "close_home_ml": 129.0,
   "close_away_ml": -153.0,
-  "fetched_at": "2026-12-23T03:40Z"
+  "fetched_at": "2026-12-23T17:42Z"
  }
 ]

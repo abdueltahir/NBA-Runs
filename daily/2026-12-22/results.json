@@ -1,0 +1,20 @@
+[
+ {
+  "away": "Toronto Raptors",
+  "home": "Washington Wizards",
+  "away_pts": 102,
+  "home_pts": 109
+ },
+ {
+  "away": "Detroit Pistons",
+  "home": "Oklahoma City Thunder",
+  "away_pts": 127,
+  "home_pts": 117
+ },
+ {
+  "away": "Dallas Mavericks",
+  "home": "Golden State Warriors",
+  "away_pts": 128,
+  "home_pts": 118
+ }
+]
