@@ -1,4 +1,4 @@
-# NBA model scorecard (graded through 2026-12-21)
+# NBA model scorecard (graded through 2026-12-22)
 
 Live picks only: every pick was logged before tip, so these are true out-of-sample results. "95% range" is where the true hit rate plausibly sits; a model is only *proven* when the whole range is above its baseline. 2025-26 (season 2026) is the frozen backtest holdout; live 2026-27 picks are fully out of sample.
 
@@ -6,23 +6,23 @@ Live picks only: every pick was logged before tip, so these are true out-of-samp
 
 | Model | Record | Hit rate | 95% range | Baseline | p (beats baseline) | Verdict | Picks to prove |
 |---|---|---|---|---|---|---|---|
-| Top perf PICK | 60-9 | 87.0% | 77.0%–93.0% | 80% target | 0.093 | above, not proven | ~184 total |
+| Top perf PICK | 62-9 | 87.3% | 77.6%–93.2% | 80% target | 0.076 | above, not proven | ~165 total |
 | Top perf lean | 59-19 | 75.6% | 65.1%–83.8% | 76% backtest | 0.590 | not above | - |
 | v3 ATS lean | 27-19 | 58.7% | 44.3%–71.7% | 52.4% break-even | 0.240 | above, not proven | ~386 total |
 | Judgment ATS | 5-0 | 100.0% | 56.6%–100.0% | 52.4% break-even | 0.040 | proven above | done |
 | v3 ATS early (GP<15) | 7-8 | 46.7% | 24.8%–69.9% | 52.4% break-even | 0.759 | not above | - |
-| v3 winner (market check only) | 201-109 | 64.8% | 59.4%–69.9% | 64.5% market | 0.479 | above, not proven | edge too small to prove |
+| v3 winner (market check only) | 203-110 | 64.9% | 59.4%–69.9% | 64.5% market | 0.479 | above, not proven | edge too small to prove |
 
 ## v3 winner vs the market
 
-Same 310 games. Lower is better.
+Same 313 games. Lower is better.
 
 | Probability source | Brier | Log loss |
 |---|---|---|
-| v3 | 0.2186 | 0.6269 |
-| Market (spread-implied) | 0.2182 | 0.6255 |
-| v3, games with moneylines (n=21) | 0.1706 | 0.5222 |
-| Market no-vig moneyline (same games) | 0.1729 | 0.5257 |
+| v3 | 0.2187 | 0.6272 |
+| Market (spread-implied) | 0.2183 | 0.6257 |
+| v3, games with moneylines (n=24) | 0.1781 | 0.5386 |
+| Market no-vig moneyline (same games) | 0.1809 | 0.5435 |
 
 When v3 picks a different winner than the market: 1-0 (100.0%, 95% range 20.7%–100.0%). This is the only place v3 winner can add anything; the market favorite wins the rest.
 
@@ -46,20 +46,20 @@ Games-played source: date estimate 20, logged 3, teams.csv 23. The 2026-27 early
 
 Do the probabilities mean what they say? Each row should have actual ≈ predicted.
 
-**Top performer (PICK + lean)** (n=147): Brier 0.153, log loss 0.482
+**Top performer (PICK + lean)** (n=149): Brier 0.151, log loss 0.478
 
 | Predicted | n | Avg predicted | Actual | 95% range |
 |---|---|---|---|---|
 | 0.70-0.75 | 78 | 72.0% | 75.6% | 65.1%–83.8% |
 | 0.80-0.85 | 20 | 80.0% | 90.0% | 69.9%–97.2% |
-| 0.85-0.90 | 49 | 86.0% | 85.7% | 73.3%–92.9% |
+| 0.85-0.90 | 51 | 86.0% | 86.3% | 74.3%–93.2% |
 
-**v3 winner** (n=310): Brier 0.219, log loss 0.627
+**v3 winner** (n=313): Brier 0.219, log loss 0.627
 
 | Predicted | n | Avg predicted | Actual | 95% range |
 |---|---|---|---|---|
-| 0.50-0.55 | 32 | 53.3% | 53.1% | 36.4%–69.1% |
-| 0.55-0.60 | 42 | 57.6% | 40.5% | 27.0%–55.5% |
+| 0.50-0.55 | 34 | 53.4% | 52.9% | 36.7%–68.5% |
+| 0.55-0.60 | 43 | 57.6% | 41.9% | 28.4%–56.7% |
 | 0.60-0.65 | 66 | 62.4% | 63.6% | 51.6%–74.2% |
 | 0.65-0.70 | 45 | 67.2% | 75.6% | 61.3%–85.8% |
 | 0.70-0.75 | 46 | 72.4% | 65.2% | 50.8%–77.3% |

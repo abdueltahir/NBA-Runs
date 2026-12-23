@@ -1,0 +1,19 @@
+[
+{"team":"DAL","player":"Cooper Flagg","pts":29,"reb":8,"ast":7},
+{"team":"DAL","player":"Max Christie","pts":22,"reb":2,"ast":3},
+{"team":"DAL","player":"Zaccharie Risacher","pts":20,"reb":2,"ast":2},
+{"team":"DAL","player":"Caleb Martin","pts":16,"reb":1,"ast":4},
+{"team":"DAL","player":"Morez Johnson Jr.","pts":16,"reb":13,"ast":2},
+{"team":"DAL","player":"Daniel Gafford","pts":13,"reb":13,"ast":6},
+{"team":"GSW","player":"Brandin Podziemski","pts":29,"reb":4,"ast":11},
+{"team":"GSW","player":"Gui Santos","pts":18,"reb":3,"ast":3},
+{"team":"GSW","player":"Will Richard","pts":15,"reb":2,"ast":1},
+{"team":"GSW","player":"Yaxel Lendeborg","pts":13,"reb":3,"ast":6},
+{"team":"GSW","player":"Charles Bassey","pts":13,"reb":13,"ast":2},
+{"team":"OKC","player":"Shai Gilgeous-Alexander","pts":31,"reb":2,"ast":4},
+{"team":"OKC","player":"Isaiah Hartenstein","pts":19,"reb":12,"ast":2},
+{"team":"OKC","player":"Aday Mara","pts":16,"reb":7,"ast":6},
+{"team":"OKC","player":"Jared McCain","pts":15,"reb":4,"ast":3},
+{"team":"OKC","player":"Kenrich Williams","pts":14,"reb":2,"ast":0},
+{"team":"OKC","player":"Nique Clifford","pts":12,"reb":1,"ast":2}
+]

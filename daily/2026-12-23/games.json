@@ -1,0 +1,8 @@
+[
+ {"away":"Portland Trail Blazers","home":"Boston Celtics","home_spread":-9.5,"total":216.5,"home_ml":-410,"away_ml":410,"tip":"7:30 PM ET","rest_away":2,"rest_home":3,"judgment_adj":0,
+  "notes":"LINE: Covers (Dec 23 1:30 PM ET) BOS -9.5 / 216.5; sportbusy BOS -9.5 (-104) / 216.5, ML -410/+410 (book not named). HOME: BOS (Covers + Athlon + sportbusy, TD Garden). REST: POR at BKN 12/21, BOS vs DET 12/20; neither on B2B. INJ (Athlon, Heavy, sportbusy): POR Lillard, Krejci, Sharpe OUT, Morant doubtful, R. Williams III Q, Holiday cleared; BOS none out, Queta probable, Carter/Cenac/Mitchell/A. Williams Q.",
+  "final_ats":"pass","final_reason":"no v3 lean"},
+ {"away":"Denver Nuggets","home":"Los Angeles Lakers","home_spread":-3.5,"total":234.5,"home_ml":-166,"away_ml":139,"tip":"10:00 PM ET","rest_away":2,"rest_home":2,"judgment_adj":0,
+  "notes":"LINE: DraftKings via SI (Dec 23) LAL -3.5 (-111) / 234.5, ML -166/+139; sportbusy LAL -3.5 / 234.5. HOME: LAL (SI + sportbusy + stupiddope, Crypto.com Arena). REST: DEN at LAC 12/21, LAL vs IND 12/21. INJ (Athlon, SI, Covers): DEN Brazile OUT, Whitmore OUT (SI); LAL Thiero Q, Grimes available.",
+  "final_ats":"pass","final_reason":"no v3 lean"}
+]
