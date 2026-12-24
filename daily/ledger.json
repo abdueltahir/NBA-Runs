@@ -13464,8 +13464,8 @@
    "pick": "LAL",
    "prob": 0.607,
    "market_prob": null,
-   "outcome": "pending",
-   "result": "",
+   "outcome": "miss",
+   "result": "DEN 132\u2013LAL 110",
    "grade": "",
    "note": "spread -3.5 (home)"
   },
@@ -13478,8 +13478,8 @@
    "pick": "Luka Don\u010di\u0107 (LAL)",
    "prob": 0.86,
    "market_prob": null,
-   "outcome": "pending",
-   "result": "",
+   "outcome": "hit",
+   "result": "Luka Don\u010di\u0107 24/2/8 = 38.50; top Luka Don\u010di\u0107 38.50",
    "grade": "",
    "note": "PICK: proj 56.5 vs Austin Reaves 38.8 (gap 17.6)",
    "tier": "PICK"
@@ -13493,8 +13493,8 @@
    "pick": "LAL",
    "prob": 0.587,
    "market_prob": 0.607,
-   "outcome": "pending",
-   "result": "",
+   "outcome": "miss",
+   "result": "DEN 132\u2013LAL 110",
    "grade": "",
    "note": "proj DEN 115.8\u2013LAL 118.7"
   },
@@ -13507,8 +13507,8 @@
    "pick": "BOS",
    "prob": 0.77,
    "market_prob": null,
-   "outcome": "pending",
-   "result": "",
+   "outcome": "hit",
+   "result": "POR 104\u2013BOS 107",
    "grade": "",
    "note": "spread -9.5 (home)"
   },
@@ -13521,9 +13521,9 @@
    "pick": "Jayson Tatum (BOS)",
    "prob": 0.86,
    "market_prob": null,
-   "outcome": "pending",
-   "result": "",
-   "grade": "",
+   "outcome": "miss",
+   "result": "Jayson Tatum 26/6/4 = 39.50; top Neemias Queta 40.00",
+   "grade": "close (within 3); PICK miss by 0.5, luck: Queta 17/16/2 (8 offensive reb, OT game) edged Tatum 26/6/4; Queta not in projected top 2",
    "note": "PICK: proj 46.8 vs Paul George 30.5 (gap 16.3)",
    "tier": "PICK"
   },
@@ -13536,8 +13536,8 @@
    "pick": "Deni Avdija (POR)",
    "prob": 0.8,
    "market_prob": null,
-   "outcome": "pending",
-   "result": "",
+   "outcome": "hit",
+   "result": "Deni Avdija 27/12/9 = 55.50; top Deni Avdija 55.50",
    "grade": "",
    "note": "PICK: proj 42.4 vs Donovan Clingan 28.1 (gap 14.4)",
    "tier": "PICK"
@@ -13551,8 +13551,8 @@
    "pick": "BOS",
    "prob": 0.773,
    "market_prob": 0.77,
-   "outcome": "pending",
-   "result": "",
+   "outcome": "hit",
+   "result": "POR 104\u2013BOS 107",
    "grade": "",
    "note": "proj POR 103.4\u2013BOS 113.1"
   }
