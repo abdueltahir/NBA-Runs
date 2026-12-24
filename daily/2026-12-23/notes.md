@@ -9,3 +9,6 @@
 - Player stats: reused 12/20 (BOS) and 12/21 (POR/DEN/LAL) players.csv from ESPN; ESPN pages surfaced today were older cached copies. 1-2 games stale; no gap near a threshold except Avdija (14.4).
 - v3: no leans (|resid| 0.10, 0.66). Spreads: all pass.
 - Top perf v2: PICKs Doncic (LAL) 17.6, Tatum (BOS) 16.3, Avdija (POR) 14.4 (Morant doubtful treated as out; if he plays gap ~11.5 -> lean). DEN: Jokic vs Murray gap < 10.
+- Re-check (manual re-run ~7:20 PM ET, before tip): no pending rows from earlier dates; 12/23 rows ungradeable until finals. Store ledger_days/2026-12-23 (v1) matches repo.
+  Injuries: TalkBasket (updated 1:30 PM ET) + ESPN game page: Morant OUT (nasal fracture), Lillard/Sharpe/Krejci out, R. Williams III Q; Avdija, Tatum, Doncic not listed (Doncic "out" headlines found were 12/19). PICKs unchanged.
+  ESPN now shows BOS -10.5 (logged -9.5); v3 margin 9.7 -> residual ~-0.8 at the new number, still below lean threshold. DEN@LAL tip 10 PM ET per TalkBasket. No changes to rows or report.
