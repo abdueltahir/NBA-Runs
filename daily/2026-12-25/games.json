@@ -1,0 +1,32 @@
+[
+ {
+  "away": "Oklahoma City Thunder",
+  "home": "Minnesota Timberwolves",
+  "home_spread": -4.5,
+  "total": 223.5,
+  "home_ml": -178,
+  "away_ml": 149,
+  "tip": "8:00 PM ET",
+  "rest_away": 2,
+  "rest_home": 2,
+  "judgment_adj": 0,
+  "notes": "LINE: ESPN/DraftKings (lines Action 22:23 UTC 12/25) MIN -4.5 / 223.5, ML -178/+149 (opened MIN +3.5); Fox Sports/DK 12/25 MIN -4.5; sportbusy MIN -4.5. HOME: MIN (ESPN OKC@MIN, FanDuel 'Thunder at Timberwolves', sportbusy Target Center, Athlon). REST: OKC beat NOP 12/23, MIN beat MIL 12/23; no B2B. INJ (TalkBasket 12/25 2am ET, LWOS 12/25 4:55pm ET, TeamRankings): OKC Holmgren, Jal. Williams, Wallace, Sorber, Mitchell, Jay. Williams OUT, Caruso back; MIN Edwards, Hyland, Shannon, Beringer OUT, Kuminga OUT (ruled out per LWOS, earlier Q), DiVincenzo Q.",
+  "final_ats": "pass",
+  "final_reason": "no v3 lean"
+ },
+ {
+  "away": "Denver Nuggets",
+  "home": "Golden State Warriors",
+  "home_spread": 4.5,
+  "total": 235.5,
+  "home_ml": 155,
+  "away_ml": -185,
+  "tip": "10:30 PM ET",
+  "rest_away": 2,
+  "rest_home": 2,
+  "judgment_adj": 0,
+  "notes": "LINE: ESPN/DraftKings (22:23 UTC 12/25) GSW +4.5 / 235.5, ML +155/-185 (opened GSW +2.5); Fox Sports/DK DEN -4.5. HOME: GSW (ESPN DEN@GSW, FanDuel 'Nuggets at Warriors', Yahoo Chase Center). REST: DEN won at LAL 12/23, GSW lost to LAC 12/23; no B2B. INJ (Athlon 12/24, TalkBasket 12/25, NBC Sports BA): DEN DeRozan (personal), Brazile, S. Jones OUT; GSW Butler, Moody, Melton, Porzingis OUT, Curry Q (right elbow), Green probable.",
+  "final_ats": "pass",
+  "final_reason": "v3 lean GSW +4.5 (resid 1.13) passed: line moved GSW +2.5 -> +4.5 on Curry (questionable, right elbow) news, and GSW's season stats were built with Curry playing; Porzingis also not with team."
+ }
+]

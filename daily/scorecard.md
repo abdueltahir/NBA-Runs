@@ -30,7 +30,7 @@ When v3 picks a different winner than the market: 1-0 (100.0%, 95% range 20.7%�
 
 CLV = points between the line we logged and the closing line, from our side. Consistently positive CLV is the fastest sign of a real edge (hundreds of picks instead of thousands).
 
-- v3 ATS lean: 3 picks, average CLV -0.67 pts, 95% range -2.40 to +1.06; beat the close 1, matched 0, worse 2.
+- v3 ATS lean: 4 picks, average CLV -0.50 pts, 95% range -1.77 to +0.77; beat the close 1, matched 1, worse 2.
 - Judgment ATS: 1 picks, average CLV +1.00 pts; beat the close 1, matched 0, worse 0.
 
 ## Early-season rule
@@ -40,7 +40,7 @@ Rule (registered 2026-12-21, not to be changed mid-season): a v3 ATS lean taken 
 - Early (GP<15): 7-8 (46.7%, 95% range 24.8%–69.9%)
 - Rest of season: 20-11 (64.5%, 95% range 46.9%–78.9%)
 
-Games-played source: date estimate 20, logged 3, teams.csv 23. The 2026-27 early window ended in late November; the next real test is the start of 2027-28.
+Games-played source: date estimate 20, logged 4, teams.csv 23. The 2026-27 early window ended in late November; the next real test is the start of 2027-28.
 
 ## Calibration
 
