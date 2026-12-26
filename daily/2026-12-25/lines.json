@@ -15,7 +15,7 @@
   "open_away_ml": 100.0,
   "close_home_ml": 155.0,
   "close_away_ml": -185.0,
-  "fetched_at": "2026-12-25T22:23Z"
+  "fetched_at": "2026-12-26T03:24Z"
  },
  {
   "game": "MIA@BOS",
@@ -33,15 +33,15 @@
   "open_away_ml": 164.0,
   "close_home_ml": -230.0,
   "close_away_ml": 191.0,
-  "fetched_at": "2026-12-25T22:23Z"
+  "fetched_at": "2026-12-26T03:24Z"
  },
  {
   "game": "PHI@LAL",
   "away": "Philadelphia 76ers",
   "home": "Los Angeles Lakers",
-  "state": "in",
-  "away_pts": null,
-  "home_pts": null,
+  "state": "post",
+  "away_pts": 126,
+  "home_pts": 104,
   "provider": "Draft Kings",
   "open_home_spread": -1.5,
   "close_home_spread": -2.5,
@@ -51,25 +51,25 @@
   "open_away_ml": 100.0,
   "close_home_ml": -131.0,
   "close_away_ml": 111.0,
-  "fetched_at": "2026-12-25T22:23Z"
+  "fetched_at": "2026-12-26T03:24Z"
  },
  {
   "game": "OKC@MIN",
   "away": "Oklahoma City Thunder",
   "home": "Minnesota Timberwolves",
-  "state": "pre",
+  "state": "in",
   "away_pts": null,
   "home_pts": null,
   "provider": "Draft Kings",
   "open_home_spread": 3.5,
-  "close_home_spread": -4.5,
+  "close_home_spread": -3.5,
   "open_total": 231.5,
   "close_total": 223.5,
   "open_home_ml": 142.0,
   "open_away_ml": -170.0,
-  "close_home_ml": -178.0,
-  "close_away_ml": 149.0,
-  "fetched_at": "2026-12-25T22:23Z"
+  "close_home_ml": -173.0,
+  "close_away_ml": 145.0,
+  "fetched_at": "2026-12-26T03:24Z"
  },
  {
   "game": "DEN@GSW",
@@ -80,13 +80,13 @@
   "home_pts": null,
   "provider": "Draft Kings",
   "open_home_spread": 2.5,
-  "close_home_spread": 4.5,
+  "close_home_spread": 3.5,
   "open_total": 233.5,
-  "close_total": 235.5,
+  "close_total": 236.5,
   "open_home_ml": 114.0,
   "open_away_ml": -135.0,
-  "close_home_ml": 155.0,
-  "close_away_ml": -185.0,
-  "fetched_at": "2026-12-25T22:23Z"
+  "close_home_ml": 131.0,
+  "close_away_ml": -156.0,
+  "fetched_at": "2026-12-26T03:24Z"
  }
 ]
