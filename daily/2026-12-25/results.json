@@ -1,0 +1,32 @@
+[
+ {
+  "away": "San Antonio Spurs",
+  "home": "New York Knicks",
+  "away_pts": 93,
+  "home_pts": 91
+ },
+ {
+  "away": "Miami Heat",
+  "home": "Boston Celtics",
+  "away_pts": 85,
+  "home_pts": 131
+ },
+ {
+  "away": "Philadelphia 76ers",
+  "home": "Los Angeles Lakers",
+  "away_pts": 126,
+  "home_pts": 104
+ },
+ {
+  "away": "Oklahoma City Thunder",
+  "home": "Minnesota Timberwolves",
+  "away_pts": 114,
+  "home_pts": 107
+ },
+ {
+  "away": "Denver Nuggets",
+  "home": "Golden State Warriors",
+  "away_pts": 116,
+  "home_pts": 108
+ }
+]

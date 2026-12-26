@@ -6,7 +6,7 @@
   "state": "post",
   "away_pts": 93,
   "home_pts": 91,
-  "provider": "Draft Kings",
+  "provider": "DraftKings",
   "open_home_spread": -1.5,
   "close_home_spread": 4.5,
   "open_total": 229.5,
@@ -15,7 +15,7 @@
   "open_away_ml": 100.0,
   "close_home_ml": 155.0,
   "close_away_ml": -185.0,
-  "fetched_at": "2026-12-26T03:24Z"
+  "fetched_at": "2026-12-26T16:44Z"
  },
  {
   "game": "MIA@BOS",
@@ -24,7 +24,7 @@
   "state": "post",
   "away_pts": 85,
   "home_pts": 131,
-  "provider": "Draft Kings",
+  "provider": "DraftKings",
   "open_home_spread": -5.5,
   "close_home_spread": -6.5,
   "open_total": 229.5,
@@ -33,7 +33,7 @@
   "open_away_ml": 164.0,
   "close_home_ml": -230.0,
   "close_away_ml": 191.0,
-  "fetched_at": "2026-12-26T03:24Z"
+  "fetched_at": "2026-12-26T16:44Z"
  },
  {
   "game": "PHI@LAL",
@@ -42,7 +42,7 @@
   "state": "post",
   "away_pts": 126,
   "home_pts": 104,
-  "provider": "Draft Kings",
+  "provider": "DraftKings",
   "open_home_spread": -1.5,
   "close_home_spread": -2.5,
   "open_total": 234.5,
@@ -51,16 +51,16 @@
   "open_away_ml": 100.0,
   "close_home_ml": -131.0,
   "close_away_ml": 111.0,
-  "fetched_at": "2026-12-26T03:24Z"
+  "fetched_at": "2026-12-26T16:44Z"
  },
  {
   "game": "OKC@MIN",
   "away": "Oklahoma City Thunder",
   "home": "Minnesota Timberwolves",
-  "state": "in",
-  "away_pts": null,
-  "home_pts": null,
-  "provider": "Draft Kings",
+  "state": "post",
+  "away_pts": 114,
+  "home_pts": 107,
+  "provider": "DraftKings",
   "open_home_spread": 3.5,
   "close_home_spread": -3.5,
   "open_total": 231.5,
@@ -69,16 +69,16 @@
   "open_away_ml": -170.0,
   "close_home_ml": -173.0,
   "close_away_ml": 145.0,
-  "fetched_at": "2026-12-26T03:24Z"
+  "fetched_at": "2026-12-26T16:44Z"
  },
  {
   "game": "DEN@GSW",
   "away": "Denver Nuggets",
   "home": "Golden State Warriors",
-  "state": "pre",
-  "away_pts": null,
-  "home_pts": null,
-  "provider": "Draft Kings",
+  "state": "post",
+  "away_pts": 116,
+  "home_pts": 108,
+  "provider": "DraftKings",
   "open_home_spread": 2.5,
   "close_home_spread": 3.5,
   "open_total": 233.5,
@@ -87,6 +87,6 @@
   "open_away_ml": -135.0,
   "close_home_ml": 131.0,
   "close_away_ml": -156.0,
-  "fetched_at": "2026-12-26T03:24Z"
+  "fetched_at": "2026-12-26T16:44Z"
  }
 ]
