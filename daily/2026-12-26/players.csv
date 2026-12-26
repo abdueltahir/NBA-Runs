@@ -1,0 +1,70 @@
+game,team,player,gp,pts,reb,ast,status
+NOP@BKN,NOP,Zion Williamson,28,22.5,5.5,3.0,active
+NOP@BKN,NOP,Trey Murphy III,16,17.3,4.8,2.8,active
+NOP@BKN,NOP,Jalen Green,9,16.3,3.4,3.6,active
+NOP@BKN,NOP,Michael Porter Jr.,7,16.3,7.1,2.0,active
+NOP@BKN,NOP,Jeremiah Fears,32,15.2,4.5,5.3,active
+NOP@BKN,NOP,Saddiq Bey,32,14.1,4.3,2.3,active
+NOP@BKN,NOP,Dejounte Murray,9,13.4,4.6,4.4,active
+NOP@BKN,BKN,Julius Randle,30,22.1,6.7,4.3,active
+NOP@BKN,BKN,Mikel Brown Jr.,25,14.9,2.3,3.9,active
+NOP@BKN,BKN,Nolan Traore,14,12.9,1.6,2.7,out
+NOP@BKN,BKN,Egor Demin,23,11.5,2.2,2.8,active
+NOP@BKN,BKN,Day'Ron Sharpe,29,9.0,7.9,3.9,active
+NOP@BKN,BKN,Danny Wolf,25,9.0,5.6,2.1,active
+TOR@ORL,TOR,Scottie Barnes,20,28.1,6.8,5.6,out
+TOR@ORL,TOR,Kawhi Leonard,2,19.5,7.5,1.5,out
+TOR@ORL,TOR,RJ Barrett,21,19.3,5.9,4.1,active
+TOR@ORL,TOR,Immanuel Quickley,27,17.8,3.7,7.0,active
+TOR@ORL,TOR,Collin Murray-Boyles,24,11.4,5.5,2.1,active
+TOR@ORL,TOR,Ja'Kobe Walter,30,11.1,3.8,2.0,active
+TOR@ORL,TOR,Jakob Poeltl,25,10.6,7.2,1.7,Q
+TOR@ORL,ORL,Franz Wagner,23,24.7,6.8,7.7,out
+TOR@ORL,ORL,Paolo Banchero,2,24.5,6.5,7.5,out
+TOR@ORL,ORL,Desmond Bane,26,18.8,3.6,3.1,active
+TOR@ORL,ORL,Tristan Da Silva,25,14.2,3.6,1.6,active
+TOR@ORL,ORL,Anthony Black,23,13.1,5.0,5.1,active
+TOR@ORL,ORL,Jalen Suggs,19,12.9,5.7,4.7,active
+TOR@ORL,ORL,Wendell Carter Jr.,26,11.9,8.8,1.4,active
+DET@CHI,DET,Cade Cunningham,15,24.2,5.1,8.3,out
+DET@CHI,DET,Duncan Robinson,21,15.4,2.0,2.3,active
+DET@CHI,DET,Daniss Jenkins,28,15.3,3.3,4.4,active
+DET@CHI,DET,Isaiah Joe,17,13.6,2.5,2.9,active
+DET@CHI,DET,John Collins,28,12.5,5.7,1.0,active
+DET@CHI,DET,Jalen Duren,3,12.3,7.0,2.3,out
+DET@CHI,DET,Ausar Thompson,27,11.4,8.6,5.6,active
+DET@CHI,DET,Paul Reed,22,11.0,6.8,2.0,active
+DET@CHI,CHI,Norman Powell,17,21.0,2.6,2.2,active
+DET@CHI,CHI,Caleb Wilson,10,18.9,6.2,1.9,active
+DET@CHI,CHI,Matas Buzelis,27,15.7,4.7,2.0,active
+DET@CHI,CHI,Jalen Smith,24,12.8,7.5,2.4,out
+DET@CHI,CHI,Tre Jones,27,12.1,2.4,4.6,active
+DET@CHI,CHI,Josh Giddey,25,10.8,6.6,8.8,active
+DET@CHI,CHI,Buddy Hield,25,10.8,3.2,2.0,active
+PHX@DAL,PHX,Devin Booker,28,26.0,3.0,5.0,active
+PHX@DAL,PHX,Dillon Brooks,27,17.3,3.4,2.3,out
+PHX@DAL,PHX,Miles Bridges,28,15.1,6.7,2.9,active
+PHX@DAL,PHX,Jalen Green,20,13.1,3.6,3.0,active
+PHX@DAL,PHX,Collin Gillespie,25,10.4,3.3,3.9,Q
+PHX@DAL,PHX,Khaman Maluach,27,8.1,6.6,0.9,active
+PHX@DAL,DAL,Cooper Flagg,26,26.6,6.8,7.7,active
+PHX@DAL,DAL,Kyrie Irving,20,19.4,3.7,5.0,out
+PHX@DAL,DAL,P.J. Washington,22,14.0,6.7,1.2,out
+PHX@DAL,DAL,Naji Marshall,24,10.5,2.5,2.9,active
+PHX@DAL,DAL,Daniel Gafford,27,10.4,6.1,1.9,active
+PHX@DAL,DAL,Zaccharie Risacher,27,9.3,4.4,1.1,active
+PHX@DAL,DAL,Walter Clayton Jr.,26,7.6,2.1,2.8,active
+MEM@LAC,MEM,Ty Jerome,19,21.9,3.4,4.8,out
+MEM@LAC,MEM,Cedric Coward,29,17.7,7.9,3.4,active
+MEM@LAC,MEM,Cameron Boozer,16,16.6,9.2,5.3,active
+MEM@LAC,MEM,Cam Spencer,30,13.8,3.4,5.9,active
+MEM@LAC,MEM,Jerami Grant,20,10.8,1.7,1.8,active
+MEM@LAC,MEM,Isaiah Stewart,24,10.5,4.3,0.6,active
+MEM@LAC,MEM,Jaylen Wells,30,10.1,3.4,1.2,active
+MEM@LAC,LAC,Darius Garland,27,19.5,2.1,7.0,out
+MEM@LAC,LAC,Brandon Ingram,12,16.3,4.8,4.0,active
+MEM@LAC,LAC,Rui Hachimura,22,14.0,6.2,1.6,active
+MEM@LAC,LAC,Brook Lopez,28,13.0,4.9,1.6,active
+MEM@LAC,LAC,Aaron Gordon,1,13.0,7.0,1.0,active
+MEM@LAC,LAC,Keaton Wagler,28,11.2,3.4,2.4,active
+MEM@LAC,LAC,Derrick Jones Jr.,24,10.8,4.4,1.1,active
