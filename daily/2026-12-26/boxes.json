@@ -1,0 +1,107 @@
+[
+ {
+  "team": "BKN",
+  "player": "Julius Randle",
+  "pts": 33,
+  "reb": 9,
+  "ast": 3
+ },
+ {
+  "team": "BKN",
+  "player": "Mikel Brown Jr.",
+  "pts": 23,
+  "reb": 6,
+  "ast": 4
+ },
+ {
+  "team": "BKN",
+  "player": "Tyler Bilodeau",
+  "pts": 9,
+  "reb": 5,
+  "ast": 1
+ },
+ {
+  "team": "BKN",
+  "player": "Egor Demin",
+  "pts": 9,
+  "reb": 0,
+  "ast": 2
+ },
+ {
+  "team": "BKN",
+  "player": "Day'Ron Sharpe",
+  "pts": 6,
+  "reb": 8,
+  "ast": 5
+ },
+ {
+  "team": "BKN",
+  "player": "Grant Nelson",
+  "pts": 1,
+  "reb": 6,
+  "ast": 2
+ },
+ {
+  "team": "BKN",
+  "player": "Joshua Jefferson",
+  "pts": 3,
+  "reb": 1,
+  "ast": 0
+ },
+ {
+  "team": "BKN",
+  "player": "Jordan Poole",
+  "pts": 2,
+  "reb": 0,
+  "ast": 0
+ },
+ {
+  "team": "BKN",
+  "player": "Danny Wolf",
+  "pts": 0,
+  "reb": 4,
+  "ast": 3
+ },
+ {
+  "team": "BKN",
+  "player": "Moritz Wagner",
+  "pts": 0,
+  "reb": 1,
+  "ast": 2
+ },
+ {
+  "team": "BKN",
+  "player": "Noah Clowney",
+  "pts": 0,
+  "reb": 0,
+  "ast": 0
+ },
+ {
+  "team": "DAL",
+  "player": "Cooper Flagg",
+  "pts": 41,
+  "reb": 7,
+  "ast": 15
+ },
+ {
+  "team": "DAL",
+  "player": "Santi Aldama",
+  "pts": 18,
+  "reb": 3,
+  "ast": 2
+ },
+ {
+  "team": "DAL",
+  "player": "Caleb Martin",
+  "pts": 13,
+  "reb": 4,
+  "ast": 3
+ },
+ {
+  "team": "DAL",
+  "player": "Daniel Gafford",
+  "pts": 11,
+  "reb": 7,
+  "ast": 0
+ }
+]
