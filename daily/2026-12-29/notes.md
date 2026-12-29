@@ -1,0 +1,11 @@
+# Run notes 2026-12-29
+- Run started ~5:21 PM ET. 9-game slate (first tip 7:00 PM ET), all scored.
+- Grading 12/28: results.json from ESPN lines Action. Market 3-1, v3 winner 3-1 (MIN won at DEN). No v3 leans/judgment plays on 12/28.
+- Top perf 12/28: Tatum PICK miss, close (37.5 vs Pritchard 39.25; George 39.0) per CBS box. Booker lean hit (39.25) per bbntimes box; Booker 32 confirmed by azfamily/ESPN recap headlines, Murray/Bridges lines single-source.
+- Lines: dispatched lines Action for 2026-12-29 (ESPN/DraftKings 22:28Z). Moves: ORL@CHA flipped +1.5 -> -1.5 CHA, LAC@IND -6.5 -> -8.5, SAS@MEM 5.5 -> 3.5 (Wemby Q/Fox out), BKN@POR -6.5 -> -9.5. Home: ESPN tags + FantasyData + RotoWire order.
+- Team stats: champsorchumps W/L/PPG/OPP through 12/28; shooting/reb/ast from ESPN 2026-27 team stats (stored copy 12/28, through 12/27; 8 teams that played 12/28 are 1 game stale there, none on tonight's slate).
+- Injuries: RotoWire lineups 12/29 + Covers 12/29. J. Brown (PHI) Out on RotoWire, Q on Covers -> used out. A. Mitchell (OKC) out for season per Covers (ACL).
+- Rest: no B2B tonight; CHI and DAL 3 days.
+- v3 leans: SAC +8.5 (+1.11), HOU -1.5 (-1.13). Judgment: both taken lean-size; injury uncertainty (PHI trio, Doncic) only helps the lean side, lines unmoved.
+- Top perf v2 player stats: ESPN team pages via WebFetch stored copies (MIA/DAL/SAS/MIL/OKC/HOU/LAC 12/29, LAL/ATL 12/27, IND 12/26, ORL 12/23, CHI 12/20); BKN/PHI/CHA/MEM/POR/SAC from repo 12/27 cache (fresher than ESPN copies found today). Skipped Wemby and Doncic (questionable #1).
+- Store: ledger_days/2026-12-28 v1->v2, 2026-12-29 created (v1). datasets/ledger v60 -> v61 /_blob/94460dba7241e09cebfdd2611b1f439f; old blob 501e3343... deleted.

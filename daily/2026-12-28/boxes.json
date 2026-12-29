@@ -1,0 +1,128 @@
+[
+ {
+  "team": "BOS",
+  "player": "Jayson Tatum",
+  "pts": 22,
+  "reb": 4,
+  "ast": 7
+ },
+ {
+  "team": "BOS",
+  "player": "Paul George",
+  "pts": 20,
+  "reb": 8,
+  "ast": 6
+ },
+ {
+  "team": "BOS",
+  "player": "Neemias Queta",
+  "pts": 16,
+  "reb": 7,
+  "ast": 1
+ },
+ {
+  "team": "BOS",
+  "player": "Derrick White",
+  "pts": 12,
+  "reb": 3,
+  "ast": 7
+ },
+ {
+  "team": "BOS",
+  "player": "Jordan Walsh",
+  "pts": 8,
+  "reb": 3,
+  "ast": 1
+ },
+ {
+  "team": "BOS",
+  "player": "Payton Pritchard",
+  "pts": 28,
+  "reb": 3,
+  "ast": 5
+ },
+ {
+  "team": "BOS",
+  "player": "Mitchell Robinson",
+  "pts": 10,
+  "reb": 6,
+  "ast": 0
+ },
+ {
+  "team": "BOS",
+  "player": "Baylor Scheierman",
+  "pts": 7,
+  "reb": 4,
+  "ast": 4
+ },
+ {
+  "team": "BOS",
+  "player": "Sam Hauser",
+  "pts": 6,
+  "reb": 2,
+  "ast": 1
+ },
+ {
+  "team": "BOS",
+  "player": "Luka Garza",
+  "pts": 3,
+  "reb": 1,
+  "ast": 1
+ },
+ {
+  "team": "BOS",
+  "player": "Hugo Gonzalez",
+  "pts": 2,
+  "reb": 1,
+  "ast": 0
+ },
+ {
+  "team": "PHX",
+  "player": "Devin Booker",
+  "pts": 32,
+  "reb": 1,
+  "ast": 4
+ },
+ {
+  "team": "PHX",
+  "player": "Dejounte Murray",
+  "pts": 23,
+  "reb": 2,
+  "ast": 6
+ },
+ {
+  "team": "PHX",
+  "player": "Miles Bridges",
+  "pts": 21,
+  "reb": 9,
+  "ast": 2
+ },
+ {
+  "team": "PHX",
+  "player": "Ryan Dunn",
+  "pts": 13,
+  "reb": 7,
+  "ast": 3
+ },
+ {
+  "team": "PHX",
+  "player": "Collin Gillespie",
+  "pts": 11,
+  "reb": 0,
+  "ast": 2
+ },
+ {
+  "team": "PHX",
+  "player": "Khaman Maluach",
+  "pts": 2,
+  "reb": 9,
+  "ast": 2
+ },
+ {
+  "team": "PHX",
+  "player": "Jordan Goodwin",
+  "pts": 1,
+  "reb": 5,
+  "ast": 3
+ }
+]
