@@ -6,7 +6,7 @@
   "state": "post",
   "away_pts": 95,
   "home_pts": 108,
-  "provider": "DraftKings",
+  "provider": "Draft Kings",
   "open_home_spread": -5.5,
   "close_home_spread": -4.5,
   "open_total": 223.5,
@@ -15,7 +15,7 @@
   "open_away_ml": 195.0,
   "close_home_ml": -179.0,
   "close_away_ml": 150.0,
-  "fetched_at": "2026-12-29T04:58Z"
+  "fetched_at": "2026-12-29T18:27Z"
  },
  {
   "game": "CLE@BOS",
@@ -24,7 +24,7 @@
   "state": "post",
   "away_pts": 120,
   "home_pts": 134,
-  "provider": "DraftKings",
+  "provider": "Draft Kings",
   "open_home_spread": -10.5,
   "close_home_spread": -10.5,
   "open_total": 222.5,
@@ -33,7 +33,7 @@
   "open_away_ml": 326.0,
   "close_home_ml": -394.0,
   "close_away_ml": 311.0,
-  "fetched_at": "2026-12-29T04:58Z"
+  "fetched_at": "2026-12-29T18:27Z"
  },
  {
   "game": "GSW@PHX",
@@ -42,7 +42,7 @@
   "state": "post",
   "away_pts": 107,
   "home_pts": 110,
-  "provider": "DraftKings",
+  "provider": "Draft Kings",
   "open_home_spread": -8.5,
   "close_home_spread": -8.5,
   "open_total": 218.5,
@@ -51,16 +51,16 @@
   "open_away_ml": 291.0,
   "close_home_ml": -326.0,
   "close_away_ml": 263.0,
-  "fetched_at": "2026-12-29T04:58Z"
+  "fetched_at": "2026-12-29T18:27Z"
  },
  {
   "game": "MIN@DEN",
   "away": "Minnesota Timberwolves",
   "home": "Denver Nuggets",
-  "state": "in",
-  "away_pts": null,
-  "home_pts": null,
-  "provider": "DraftKings",
+  "state": "post",
+  "away_pts": 113,
+  "home_pts": 101,
+  "provider": "Draft Kings",
   "open_home_spread": -5.5,
   "close_home_spread": -6.5,
   "open_total": 230.5,
@@ -69,6 +69,6 @@
   "open_away_ml": 169.0,
   "close_home_ml": -250.0,
   "close_away_ml": 206.0,
-  "fetched_at": "2026-12-29T04:58Z"
+  "fetched_at": "2026-12-29T18:27Z"
  }
 ]

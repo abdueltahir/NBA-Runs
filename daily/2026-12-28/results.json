@@ -1,0 +1,26 @@
+[
+ {
+  "away": "New Orleans Pelicans",
+  "home": "Toronto Raptors",
+  "away_pts": 95,
+  "home_pts": 108
+ },
+ {
+  "away": "Cleveland Cavaliers",
+  "home": "Boston Celtics",
+  "away_pts": 120,
+  "home_pts": 134
+ },
+ {
+  "away": "Golden State Warriors",
+  "home": "Phoenix Suns",
+  "away_pts": 107,
+  "home_pts": 110
+ },
+ {
+  "away": "Minnesota Timberwolves",
+  "home": "Denver Nuggets",
+  "away_pts": 113,
+  "home_pts": 101
+ }
+]
