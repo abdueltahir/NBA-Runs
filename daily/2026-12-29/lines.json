@@ -6,7 +6,7 @@
   "state": "post",
   "away_pts": 111,
   "home_pts": 112,
-  "provider": "DraftKings",
+  "provider": "Draft Kings",
   "open_home_spread": -4.5,
   "close_home_spread": -5.5,
   "open_total": 231.5,
@@ -15,7 +15,7 @@
   "open_away_ml": 159.0,
   "close_home_ml": -216.0,
   "close_away_ml": 180.0,
-  "fetched_at": "2026-12-30T03:45Z"
+  "fetched_at": "2026-12-30T22:58Z"
  },
  {
   "game": "ORL@CHA",
@@ -24,7 +24,7 @@
   "state": "post",
   "away_pts": 79,
   "home_pts": 102,
-  "provider": "DraftKings",
+  "provider": "Draft Kings",
   "open_home_spread": 1.5,
   "close_home_spread": -1.5,
   "open_total": 205.5,
@@ -33,7 +33,7 @@
   "open_away_ml": -110.0,
   "close_home_ml": -112.0,
   "close_away_ml": -106.0,
-  "fetched_at": "2026-12-30T03:45Z"
+  "fetched_at": "2026-12-30T22:58Z"
  },
  {
   "game": "LAC@IND",
@@ -42,7 +42,7 @@
   "state": "post",
   "away_pts": 118,
   "home_pts": 120,
-  "provider": "DraftKings",
+  "provider": "Draft Kings",
   "open_home_spread": -6.5,
   "close_home_spread": -8.5,
   "open_total": 224.5,
@@ -51,16 +51,16 @@
   "open_away_ml": 217.0,
   "close_home_ml": -343.0,
   "close_away_ml": 275.0,
-  "fetched_at": "2026-12-30T03:45Z"
+  "fetched_at": "2026-12-30T22:58Z"
  },
  {
   "game": "MIA@DAL",
   "away": "Miami Heat",
   "home": "Dallas Mavericks",
-  "state": "in",
-  "away_pts": null,
-  "home_pts": null,
-  "provider": "DraftKings",
+  "state": "post",
+  "away_pts": 99,
+  "home_pts": 115,
+  "provider": "Draft Kings",
   "open_home_spread": 1.5,
   "close_home_spread": 2.5,
   "open_total": 230.5,
@@ -69,7 +69,7 @@
   "open_away_ml": -105.0,
   "close_home_ml": 110.0,
   "close_away_ml": -130.0,
-  "fetched_at": "2026-12-30T03:45Z"
+  "fetched_at": "2026-12-30T22:58Z"
  },
  {
   "game": "SAS@MEM",
@@ -78,7 +78,7 @@
   "state": "post",
   "away_pts": 123,
   "home_pts": 104,
-  "provider": "DraftKings",
+  "provider": "Draft Kings",
   "open_home_spread": 5.5,
   "close_home_spread": 5.5,
   "open_total": 217.5,
@@ -87,7 +87,7 @@
   "open_away_ml": -197.0,
   "close_home_ml": 196.0,
   "close_away_ml": -237.0,
-  "fetched_at": "2026-12-30T03:45Z"
+  "fetched_at": "2026-12-30T22:58Z"
  },
  {
   "game": "MIL@OKC",
@@ -96,7 +96,7 @@
   "state": "post",
   "away_pts": 104,
   "home_pts": 116,
-  "provider": "DraftKings",
+  "provider": "Draft Kings",
   "open_home_spread": -12.5,
   "close_home_spread": -12.5,
   "open_total": 224.5,
@@ -105,16 +105,16 @@
   "open_away_ml": 450.0,
   "close_home_ml": -593.0,
   "close_away_ml": 441.0,
-  "fetched_at": "2026-12-30T03:45Z"
+  "fetched_at": "2026-12-30T22:58Z"
  },
  {
   "game": "BKN@POR",
   "away": "Brooklyn Nets",
   "home": "Portland Trail Blazers",
-  "state": "in",
-  "away_pts": null,
-  "home_pts": null,
-  "provider": "DraftKings",
+  "state": "post",
+  "away_pts": 118,
+  "home_pts": 132,
+  "provider": "Draft Kings",
   "open_home_spread": -6.5,
   "close_home_spread": -10.5,
   "open_total": 222.5,
@@ -123,16 +123,16 @@
   "open_away_ml": 198.0,
   "close_home_ml": -405.0,
   "close_away_ml": 319.0,
-  "fetched_at": "2026-12-30T03:45Z"
+  "fetched_at": "2026-12-30T22:58Z"
  },
  {
   "game": "PHI@SAC",
   "away": "Philadelphia 76ers",
   "home": "Sacramento Kings",
-  "state": "in",
-  "away_pts": null,
-  "home_pts": null,
-  "provider": "DraftKings",
+  "state": "post",
+  "away_pts": 128,
+  "home_pts": 85,
+  "provider": "Draft Kings",
   "open_home_spread": 8.5,
   "close_home_spread": 10.5,
   "open_total": 226.5,
@@ -141,16 +141,16 @@
   "open_away_ml": -332.0,
   "close_home_ml": 367.0,
   "close_away_ml": -477.0,
-  "fetched_at": "2026-12-30T03:45Z"
+  "fetched_at": "2026-12-30T22:58Z"
  },
  {
   "game": "HOU@LAL",
   "away": "Houston Rockets",
   "home": "Los Angeles Lakers",
-  "state": "in",
-  "away_pts": null,
-  "home_pts": null,
-  "provider": "DraftKings",
+  "state": "post",
+  "away_pts": 113,
+  "home_pts": 131,
+  "provider": "Draft Kings",
   "open_home_spread": 1.5,
   "close_home_spread": 1.5,
   "open_total": 225.5,
@@ -159,6 +159,6 @@
   "open_away_ml": -125.0,
   "close_home_ml": 104.0,
   "close_away_ml": -123.0,
-  "fetched_at": "2026-12-30T03:45Z"
+  "fetched_at": "2026-12-30T22:58Z"
  }
 ]
