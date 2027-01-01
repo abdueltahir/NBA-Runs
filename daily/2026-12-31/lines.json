@@ -15,7 +15,7 @@
   "open_away_ml": -364.0,
   "close_home_ml": 286.0,
   "close_away_ml": -358.0,
-  "fetched_at": "2027-01-01T04:04Z"
+  "fetched_at": "2027-01-01T18:41Z"
  },
  {
   "game": "MIL@ATL",
@@ -33,7 +33,7 @@
   "open_away_ml": 333.0,
   "close_home_ml": -517.0,
   "close_away_ml": 393.0,
-  "fetched_at": "2027-01-01T04:04Z"
+  "fetched_at": "2027-01-01T18:41Z"
  },
  {
   "game": "LAC@CLE",
@@ -51,7 +51,7 @@
   "open_away_ml": 407.0,
   "close_home_ml": -465.0,
   "close_away_ml": 359.0,
-  "fetched_at": "2027-01-01T04:04Z"
+  "fetched_at": "2027-01-01T18:41Z"
  },
  {
   "game": "ORL@IND",
@@ -69,7 +69,7 @@
   "open_away_ml": 117.0,
   "close_home_ml": -119.0,
   "close_away_ml": 101.0,
-  "fetched_at": "2027-01-01T04:04Z"
+  "fetched_at": "2027-01-01T18:41Z"
  },
  {
   "game": "DEN@MIN",
@@ -87,7 +87,7 @@
   "open_away_ml": -122.0,
   "close_home_ml": 119.0,
   "close_away_ml": -140.0,
-  "fetched_at": "2027-01-01T04:04Z"
+  "fetched_at": "2027-01-01T18:41Z"
  },
  {
   "game": "BKN@SAC",
@@ -105,7 +105,7 @@
   "open_away_ml": -191.0,
   "close_home_ml": 170.0,
   "close_away_ml": -204.0,
-  "fetched_at": "2027-01-01T04:04Z"
+  "fetched_at": "2027-01-01T18:41Z"
  },
  {
   "game": "LAL@NOP",
@@ -123,7 +123,7 @@
   "open_away_ml": -610.0,
   "close_home_ml": 465.0,
   "close_away_ml": -640.0,
-  "fetched_at": "2027-01-01T04:04Z"
+  "fetched_at": "2027-01-01T18:41Z"
  },
  {
   "game": "MIA@OKC",
@@ -141,15 +141,15 @@
   "open_away_ml": 106.0,
   "close_home_ml": -141.0,
   "close_away_ml": 119.0,
-  "fetched_at": "2027-01-01T04:04Z"
+  "fetched_at": "2027-01-01T18:41Z"
  },
  {
   "game": "NYK@PHX",
   "away": "New York Knicks",
   "home": "Phoenix Suns",
-  "state": "in",
-  "away_pts": null,
-  "home_pts": null,
+  "state": "post",
+  "away_pts": 102,
+  "home_pts": 121,
   "provider": "DraftKings",
   "open_home_spread": 2.5,
   "close_home_spread": 1.5,
@@ -159,6 +159,6 @@
   "open_away_ml": -131.0,
   "close_home_ml": 105.0,
   "close_away_ml": -124.0,
-  "fetched_at": "2027-01-01T04:04Z"
+  "fetched_at": "2027-01-01T18:41Z"
  }
 ]
